@@ -2,8 +2,8 @@
   "topic": "Musik",
   "description": "Nya album, konserter, festivaler, svensk musik och musikbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 134,
+  "last_updated": "2026-11-29",
+  "item_count": 140,
   "items": [
     {
       "id": "madonna-confessions-ii-slapp-2026",
@@ -1612,6 +1612,78 @@
       "url": "https://www.eventworld.com/chelsea-wolfe-the-dark-world-tour-stockholm-tickets-28-11-2026/event/470178",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "zara-larsson-robyn-grammy-2027-nominerade",
+      "title": "Zara Larsson och Robyn nominerade till Grammy Awards 2027",
+      "category": "Nyhet",
+      "date": "2026-11-16",
+      "location": "",
+      "summary": "Zara Larsson är nominerad för låten 'Blue Moon' i kategorin Best Dance Pop Recording, medan Robyn tävlar om Best Dance/Electronic Album med 'Sexistential'. Prisgalan hålls den 7 februari 2027 i Los Angeles.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/zara-larsson-och-robyn-ar-nominerade-till-grammy-awards-2027",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "lykke-li-p3-guld-2027-nomineringar",
+      "title": "Lykke Li flest nomineringar till P3 Guld 2027",
+      "category": "Nyhet",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "Lykke Li toppar nomineringarna till P3 Guld 2027 med fyra chanser att vinna pris, följd av bland andra Zara Larsson, Swedish House Mafia och Robyn. Galan hålls i januari på Cirkus i Stockholm.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/embargo-nomineringarna-till-p3-guld-slappta-kan-bli-guldregn-over-lykke-li",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "melodifestivalen-2027-andra-chansen-slopas",
+      "title": "SVT slopar Andra chansen i Melodifestivalen 2027",
+      "category": "Nyhet",
+      "date": "2026-11-17",
+      "location": "",
+      "summary": "SVT tar bort den kritiserade omtävlingen Andra chansen och det efterföljande finalkvalet inför Melodifestivalen 2027. Istället går två bidrag direkt vidare från varje deltävling, medan de två sista finalplatserna avgörs av röststarkaste tredjeplatserna.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/embargo-720-kritiserade-finalkvalet-i-melodifestivalen-gors-om",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "svensk-spotify-rapport-svart-sla-igenom-2026",
+      "title": "Ny rapport: svårare för nya svenska artister att slå igenom på Spotify",
+      "category": "Nyhet",
+      "date": "2026-11-24",
+      "location": "",
+      "summary": "Musikbranschforskaren Daniel Johansson har granskat tio års svensk Spotify-data och visar att äldre musik dominerar lyssnandet, samtidigt som allt fler svenskar blir artister. Samtidigt streamas svensk musik i allt högre grad utanför Sverige.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/ny-rapport-svarare-for-nya-svenska-artister-att-sla-igenom",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "edvin-tornblom-evigt-edvin-turne-2026",
+      "title": "Edvin Törnblom avslutar turnén Evigt Edvin i Uppsala och Kalmar",
+      "category": "Konsert",
+      "date": "2026-11-28",
+      "location": "Kalmar",
+      "summary": "Edvin Törnblom spelar sina sista konserter på höstens turné Evigt Edvin, med spelningar i Uppsala den 27 november och Kalmar den 28 november.",
+      "source": "Live Nation",
+      "url": "https://www.livenation.com/artist/K8vZ917hoh0/edvin-tornblom-events",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "roger-pontare-mitt-hjartas-land-kyrkturne-2026",
+      "title": "Roger Pontaré avslutar kyrkturnén Mitt hjärtas land",
+      "category": "Konsert",
+      "date": "2026-11-22",
+      "location": "Gävleborg",
+      "summary": "Roger Pontaré rundar av sin åtta konserter långa kyrkturné Mitt hjärtas land med spelningar i Västernorrland och Gävleborg, ackompanjerad av pianisten Lennart Palm.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/roger-pontare-mitt-hjartas-land-2026/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

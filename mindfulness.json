@@ -2,8 +2,8 @@
   "topic": "Mindfulness",
   "description": "Forskning om meditation, metoder, appar, retreater och mindfulness i vardagen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 112,
+  "last_updated": "2026-11-29",
+  "item_count": 117,
   "items": [
     {
       "id": "sju-dagars-meditation-forandrar-hjarnan-2026",
@@ -1348,6 +1348,66 @@
       "url": "https://mindfulnessinschools.org/course/teach-paws-b-nov-2026/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "app-mindfulness-tandlakaroro-studieprotokoll-2026",
+      "title": "App-baserad mindfulness testas mot oro inför tandläkarbesök",
+      "category": "Forskning",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "En randomiserad studie undersöker om fyra veckors app-baserad mindfulnessträning kan minska ångest hos patienter inför tandkirurgi. Studien är en av flera som nu testar korta, riktade mindfulness-insatser mot specifika typer av medicinsk oro.",
+      "source": "JMIR Research Protocols",
+      "url": "https://mhealth.jmir.org/2026/1/e79366/XML",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "mindfulness-app-minskar-diskrimineringsstress-2026",
+      "title": "Självguidad mindfulness-app minskade stress kopplad till diskriminering",
+      "category": "Forskning",
+      "date": "2026-10-10",
+      "location": "",
+      "summary": "En fyra veckor lång studie av en självguidad mindfulness-app visar lovande resultat för att minska stress relaterad till diskriminering hos rasifierade och etniska minoritetsgrupper, med låg avhoppsfrekvens bland deltagarna.",
+      "source": "JMIR",
+      "url": "https://www.jmir.org/2026/1/e84328/PDF",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "mindfulness-coach-appen-minskar-angest-2026",
+      "title": "Mindfulness Coach-appen minskade ångestsymtom mer än kontrollgrupp",
+      "category": "Forskning",
+      "date": "2025-05-01",
+      "location": "",
+      "summary": "En studie presenterad vid Association for Psychological Science visar att användare av appen Mindfulness Coach fick en större minskning av ångestsymtom än en kontrollgrupp, medan ingen tydlig skillnad syntes för symtom på nedstämdhet.",
+      "source": "Association for Psychological Science",
+      "url": "https://www.psychologicalscience.org/conventions/archive/2026annual/paper/58620/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "metaanalys-mindfulness-appar-mattlig-effekt-2026",
+      "title": "Metaanalys: mindfulness-appar ger måttlig men tydlig effekt mot oro och nedstämdhet",
+      "category": "Forskning",
+      "date": "2025-09-01",
+      "location": "",
+      "summary": "En sammanställning av flera studier visar små men statistiskt säkra effekter av mindfulness-appar på symtom av depression och ångest jämfört med att inte göra något alls, medan skillnaden mot aktiv terapi är mindre tydlig och understuderad.",
+      "source": "Metaanalys",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12333550/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "healthy-minds-jamfort-traditionell-meditation-2026",
+      "title": "Healthy Minds Program ger liknande effekt som traditionell appmeditation",
+      "category": "Forskning",
+      "date": "2026-10-05",
+      "location": "",
+      "summary": "En studie med 686 vuxna med lindrig till måttlig ångest eller nedstämdhet visar att appen Healthy Minds Program gav ungefär samma nytta som andra meditationsappar, medan transcendental meditation gav något lägre ångestnivåer efter insatsen.",
+      "source": "JMIR Mental Health",
+      "url": "https://mental.jmir.org/2026/1/e98056",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Personlig utveckling",
   "description": "Tekniker, vanor och tankesätt för personlig utveckling och produktivitet. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 160,
+  "last_updated": "2026-11-29",
+  "item_count": 165,
   "items": [
     {
       "id": "pomodoro-tekniken",
@@ -1924,6 +1924,66 @@
       "url": "https://schoolsweek.co.uk/how-can-we-help-students-to-commit-to-action-then-act-on-their-commitment",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "flexibla-rutiner-haller-battre-google-2026",
+      "title": "Flexibla rutiner håller bättre än strikta dagliga vanor, visar forskning",
+      "category": "Forskning",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Ny forskning som uppmärksammats av Fast Company visar att vanor som får variera lite från dag till dag - en \"nästan-daglig\" ansats - är mer hållbara över tid än regler som kräver exakt samma beteende varje enskild dag.",
+      "source": "Fast Company",
+      "url": "https://www.fastcompany.com/section/habits",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "partiell-digital-detox-nastan-samma-effekt-2026",
+      "title": "Delvisa digitala detoxer kan ge nästan samma effekt som att lägga bort mobilen helt",
+      "category": "Forskning",
+      "date": "2026-01-05",
+      "location": "",
+      "summary": "Forskaren Kostadin Kushlev vid Georgetown visar att kortare, återkommande pauser från mobilen kan ge liknande vinster för välmåendet som en total digital detox - vilket gör dem lättare att faktiskt hålla fast vid i vardagen.",
+      "source": "Georgetown University",
+      "url": "https://www.georgetown.edu/news/life-hacks-research-to-start-2026-happier-focused-and-less-anxious/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "ekonomisk-mindfulness-kreditbetyg-2026",
+      "title": "Ekonomisk mindfulness kopplas till bättre kreditbetyg och lägre vardagsoro",
+      "category": "Forskning",
+      "date": "2026-01-05",
+      "location": "",
+      "summary": "Georgetown-forskaren Simon Blanchard visar att personer som är mer medvetna om sin ekonomi tenderar att ha högre kreditbetyg, och föreslår enkla månatliga pengavanor som ett sätt att minska den dagliga ekonomiska oron.",
+      "source": "Georgetown University",
+      "url": "https://www.georgetown.edu/news/life-hacks-research-to-start-2026-happier-focused-and-less-anxious/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "fran-viljestyrka-till-konkreta-strategier-2026",
+      "title": "Forskningen rör sig från \"viljestyrka\" till konkreta strategier för självdisciplin",
+      "category": "Forskning",
+      "date": "2026-03-01",
+      "location": "",
+      "summary": "Psykologer beskriver ett skifte inom forskningen om självkontroll: från idén om ren viljestyrka till fokus på specifika knep och vanor som gör det lättare att hålla fast vid självdisciplin i vardagen.",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/how-to-build-self-control-according-to-psychologists/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "vana-tar-55-66-dagar-metaanalys-2026",
+      "title": "En ny vana tar i snitt 55-66 dagar att etablera, enligt metaanalys",
+      "category": "Forskning",
+      "date": "2024-06-01",
+      "location": "",
+      "summary": "En metaanalys av vanebildning visar att det i genomsnitt tar mellan 55 och 66 dagar innan en ny vana sitter, även om variationen mellan individer är stor. Det praktiska rådet är att sätta en tydlig plan, upprepa beteendet regelbundet och följa upp framstegen.",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/the-secrets-of-self-improvement/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

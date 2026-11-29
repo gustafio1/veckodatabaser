@@ -2,8 +2,8 @@
   "topic": "Ledarskap – John Maxwell",
   "description": "Ledarskapsprinciper och lärdomar från John C. Maxwell, inklusive De 21 oeftergivliga ledarskapslagarna. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 183,
+  "last_updated": "2026-11-29",
+  "item_count": 189,
   "items": [
     {
       "id": "lockets-lag",
@@ -2200,6 +2200,78 @@
       "url": "https://www.goodreads.com/work/quotes/860073",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "maxwell-bok-the-resilient-leader-2026",
+      "title": "Ny bok: Den motståndskraftiga ledaren (The Resilient Leader)",
+      "category": "Bok",
+      "date": "2026-07-21",
+      "location": "",
+      "summary": "I \"The Resilient Leader\" utgår Maxwell från motgångar och misslyckanden som en del av processen snarare än ett slutresultat, och kopplar samman personlig motståndskraft med förmågan att forma en sund organisationskultur.",
+      "source": "HarperCollins Leadership",
+      "url": "https://www.harpercollinsleadership.com/9781400351060/the-resilient-leader",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "maxwell-bok-great-leaders-of-the-bible-2026",
+      "title": "Ny bok: Bibelns stora ledare (Great Leaders of the Bible)",
+      "category": "Bok",
+      "date": "2026-11-29",
+      "location": "",
+      "summary": "I \"Great Leaders of the Bible\" går Maxwell igenom ett antal bibliska gestalter och drar ut en ledarskapsprincip ur varje berättelse, kompletterad med en bön - en bok riktad till läsare som vill förena tro och ledarskap.",
+      "source": "FaithWords / Hachette Book Group",
+      "url": "https://www.hachettebookgroup.com/titles/john-c-maxwell/great-leaders-of-the-bible/9781546009559/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "maxwell-bok-the-problem-solving-leader-2026",
+      "title": "Ny bok: Den problemlösande ledaren (The Problem-Solving Leader)",
+      "category": "Bok",
+      "date": "2026-11-29",
+      "location": "",
+      "summary": "\"The Problem-Solving Leader\" bygger vidare på Maxwells tidigare bästsäljare och samlar hans tankar om hur ledare bör angripa problem - som ett återkommande hantverk snarare än enstaka krislösning.",
+      "source": "FaithWords / Hachette Book Group",
+      "url": "https://www.hachettebookgroup.com/titles/john-c-maxwell/the-problem-solving-leader/9781546009535/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "maxwell-princip-lagarna-galler-oavsett-2026",
+      "title": "Princip: Maxwells ledarskapslagar gäller oavsett om du känner till dem",
+      "category": "Princip",
+      "date": "2026-11-29",
+      "location": "",
+      "summary": "Maxwell beskriver sina 21 lagar som \"oeftergivliga\" i den meningen att de inte är råd eller riktlinjer utan grundvillkor som styr utfallet oavsett om ledaren medvetet tillämpar dem eller inte - att lära känna dem ger bara ett försprång i att använda dem rätt.",
+      "source": "The 21 Irrefutable Laws of Leadership",
+      "url": "https://leaders.com/articles/leadership/21-irrefutable-laws-of-leadership/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "maxwell-princip-fyra-grundideer-2026",
+      "title": "Princip: Fyra grundidéer bakom de 21 oeftergivliga lagarna",
+      "category": "Princip",
+      "date": "2026-11-29",
+      "location": "",
+      "summary": "Maxwell har beskrivit fyra bärande idéer bakom sitt lagverk: lagarna kan läras, de står på egna ben men samverkar, de har konsekvenser oavsett om de följs, och de är grunden som andra ledarskapsfärdigheter byggs på.",
+      "source": "John C. Maxwell (2007)",
+      "url": "https://www.manula.com/manuals/mcafee-institute/mcafee-learnings/1.2018/en/topic/certified-executive-leader",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "maxwell-princip-motstandskraft-ar-ett-svar-2026",
+      "title": "Princip: Motståndskraft handlar om hur du svarar på motgång, inte om att undvika den",
+      "category": "Princip",
+      "date": "2026-11-29",
+      "location": "",
+      "summary": "En central tanke i Maxwells senare skrifter om motståndskraft är att ledare inte kan välja bort svårigheter, bara forma sitt gensvar på dem - och att det gensvaret, upprepat över tid, är det som bygger både ledarens karaktär och organisationens kultur.",
+      "source": "HarperCollins Leadership",
+      "url": "https://www.harpercollinsleadership.com/9781400351060/the-resilient-leader",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Relationer",
   "description": "Forskning om kärlek, familj, dejting och social gemenskap. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 111,
+  "last_updated": "2026-11-29",
+  "item_count": 116,
   "items": [
     {
       "id": "oarlighet-parforhallanden-forskning-2026",
@@ -1336,6 +1336,66 @@
       "url": "https://gcn.com/kinsey-institute-singles-relationship-milestones/22255/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "tron-pa-den-enda-ratta-utbredd-unga-kvinnor-2026",
+      "title": "Tron på \"den enda rätta\" partnern fortfarande mycket utbredd bland unga kvinnor",
+      "category": "Forskning",
+      "date": "2026-11-13",
+      "location": "",
+      "summary": "En turkisk studie visar att föreställningen om ett enda ödesbestämt kärlekspar fortfarande är den mest spridda romantiska myten bland unga kvinnor, trots att tidigare forskning länkat tron till lägre relationstillfredsställelse.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/young-women-widely-believe-that-each-person-has-a-single-ideal-romantic-partner-destined-for-them-turkish-study-finds/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kinsey-singlar-omdefinierar-milstolpar-2026",
+      "title": "Kinsey-undersökning: singlar omdefinierar vilka milstolpar som räknas i en relation",
+      "category": "Forskning",
+      "date": "2026-11-05",
+      "location": "",
+      "summary": "En ny Kinsey Institute-undersökning visar att fler amerikanska singlar räknar om vad som utgör viktiga steg i en relation, och att fler i dag kan tänka sig ett långvarigt samboförhållande utan planer på äktenskap.",
+      "source": "Kinsey Institute / GCN",
+      "url": "https://gcn.com/kinsey-institute-singles-relationship-milestones/22255/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "fler-an-halften-singlar-lyckligare-ensamma-2026",
+      "title": "Fler än hälften av amerikanska singlar säger sig lyckligare ensamma än i tidigare relationer",
+      "category": "Forskning",
+      "date": "2026-10-20",
+      "location": "",
+      "summary": "En Kinsey Institute-studie finner att över hälften av tillfrågade singlar upplever sig lyckligare som ensamma nu än de var i sina tidigare parrelationer, vilket forskarna tolkar som ett tecken på att synen på singelliv som ett misslyckande håller på att luckras upp.",
+      "source": "Kinsey Institute / GCN",
+      "url": "https://gcn.com/more-than-singles-happier-alone-kinsey/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "dejting-utbrandhet-inte-samma-som-karlek-tar-slut-2026",
+      "title": "Dejting-utbrändhet är inte samma sak som att kärleken tar slut, säger experter",
+      "category": "Forskning",
+      "date": "2026-02-10",
+      "location": "",
+      "summary": "Relationsforskare beskriver hur appbaserad dejting kan leda till en särskild form av utmattning som lätt förväxlas med att känslorna svalnat. Experterna betonar att utbrändhet i en relation kräver andra lösningar än att bara lämna den.",
+      "source": "University of New Hampshire / University of Minnesota",
+      "url": "https://d.umn.edu/news/expert-alert-relationships-valentines-day-and-state-love-2026",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "brist-pa-relationsklarhet-leder-till-ensamhet-mcgill-2026",
+      "title": "Brist på klarhet i dejtingrelationer leder till ensamhet - inte tvärtom",
+      "category": "Forskning",
+      "date": "2026-03-01",
+      "location": "",
+      "summary": "En McGill-studie av unga vuxna som aktivt dejtar visar att det är osäkerhet om relationens status som driver fram känslor av ensamhet, snarare än att redan ensamma personer skapar otydliga relationer. Resultatet bygger på upprepade mätningar över tid.",
+      "source": "McGill University",
+      "url": "https://www.mcgill.ca/newsroom/node/329825",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

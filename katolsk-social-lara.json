@@ -2,8 +2,8 @@
   "topic": "Katolska kyrkans sociala lära",
   "description": "Den katolska kyrkans sociala lära – principerna och temana som vägleder ett rättvist samhälle. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 166,
+  "last_updated": "2026-11-29",
+  "item_count": 172,
   "items": [
     {
       "id": "liv-och-vardighet",
@@ -1996,6 +1996,78 @@
       "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_10021880_arcanum.html",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "varldsdagen-fattiga-2026-herren-tillflykt",
+      "title": "Tionde världsdagen för de fattiga firades under temat \"Herren är de fattigas tillflykt\"",
+      "category": "Tillämpning",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "Den 15 november 2026 firades världsdagen för de fattiga utifrån påvens budskap från juni, där han manade kristna att se människor i fattigdom som bröder och systrar snarare än mottagare av allmosor. Påvens almosenär firade mässa i Peterskyrkan medan påven själv befann sig i Peru.",
+      "source": "Vatican News / AsiaNews",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/papal-almoner-celebrates-mass-vatican-world-day-poor.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "leo-xiv-sydamerikaresa-sociallara-2026",
+      "title": "Leo XIV:s Sydamerikaresa satte sociallärans principer i praktiken",
+      "category": "Tillämpning",
+      "date": "2026-11-17",
+      "location": "Uruguay, Argentina, Peru",
+      "summary": "Under en tolv dagar lång resa till Uruguay, Argentina och Peru i november 2026 besökte påven utsatta stadsdelar och ett hem för personer med funktionsnedsättning, och talade om en ekonomi som ska tjäna människan och värna de mest sårbara. Resan tolkades av bedömare som ett återvändande till sociallärans grundtankar om ekonomins syfte.",
+      "source": "EWTN News / Buenos Aires Herald",
+      "url": "https://www.opb.org/article/2026/11/07/pope-leo-xiv-s-south-american-homecoming-uruguay-argentina-and-peru/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "subsidiaritet-ai-styrning-magnifica-humanitas-2026",
+      "title": "Subsidiaritetsprincipen lyfts som ram för styrning av artificiell intelligens",
+      "category": "Princip",
+      "date": "2026-05-29",
+      "location": "",
+      "summary": "Med utgångspunkt i encyklikan Magnifica Humanitas har katolska tankesmedjor under 2026 argumenterat för att beslut om AI bör fattas så nära de berörda som möjligt, i linje med subsidiaritetsprincipens krav att högre nivåer bara ska ingripa när lägre nivåer inte räcker till.",
+      "source": "Martens Centre / CAPP-USA",
+      "url": "https://www.martenscentre.eu/?p=14029",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "dicasteriet-sviluppo-umano-nya-undersekreterare-2026",
+      "title": "Nya undersekreterare utsedda till Dicasteriet för integral mänsklig utveckling",
+      "category": "Dokument",
+      "date": "2026-11-05",
+      "location": "Vatikanstaten",
+      "summary": "Påve Leo XIV utsåg i början av november 2026 jesuitpater Avelino Chicoma Bundo Chico och professor Claudia Leal Luna till undersekreterare i dicasteriet som ansvarar för att sprida kyrkans sociala lära och integrera omsorgen om skapelsen, fattiga och migranter.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/pope-appoints-undersecretaries-dicastery-integral-development.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "varldsfiskedagen-budskap-smerilli-2026",
+      "title": "Världsfiskedagens budskap 2026: \"Se, skydda, stå nära\"",
+      "category": "Tillämpning",
+      "date": "2026-11-09",
+      "location": "",
+      "summary": "Dicasteriets prefekt syster Alessandra Smerilli publicerade i november 2026 ett budskap till världsfiskedagen med uppmaningen att se, skydda och stå nära de som arbetar inom fiskenäringen, en tillämpning av sociallärans omsorg om arbetares värdighet och skapelsen.",
+      "source": "Dicastery for Promoting Integral Human Development",
+      "url": "https://www.humandevelopment.va/en/news/2026.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "migration-kyrkans-svar-europa-afrika-2026",
+      "title": "Vatikandokument om kyrkans svar på migration i Europa och Afrika",
+      "category": "Dokument",
+      "date": "2026-11-12",
+      "location": "",
+      "summary": "Dicasteriet för integral mänsklig utveckling publicerade i november 2026 ett dokument om hur lokalkyrkor i Europa och Afrika möter migranter och flyktingar, med fokus på solidaritet och skydd av människans värdighet oavsett ursprung.",
+      "source": "Dicastery for Promoting Integral Human Development",
+      "url": "https://www.humandevelopment.va/en/taglist.documenti.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

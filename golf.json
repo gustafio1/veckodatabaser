@@ -3,7 +3,7 @@
   "description": "Majors och tourtävlingar, svenska golfare, tävlingar och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-11-29",
-  "item_count": 124,
+  "item_count": 129,
   "items": [
     {
       "id": "ryan-fox-vinner-the-open-royal-birkdale-2026",
@@ -1478,6 +1478,66 @@
       "summary": "Den kommande Qi4D-serien dök upp på USGA:s lista över godkända klubbor i mitten av november, ett tydligt tecken på att lanseringen närmar sig.",
       "source": "Golf.com (via Inkl)",
       "url": "https://www.inkl.com/news/new-2026-drivers-what-we-know-so-far-and-who-s-using-them",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "mcilroy-atonde-race-to-dubai-titel-2026",
+      "title": "Rory McIlroy tog sin åttonde Race to Dubai-titel – delar rekordet",
+      "category": "Tävling",
+      "date": "2026-11-15",
+      "location": "Dubai",
+      "summary": "McIlroy säkrade säsongstiteln på poäng trots att Tyrrell Hatton vann själva DP World Tour Championship. Det var hans femte raka Race to Dubai-titel och delar rekordet med Colin Montgomerie.",
+      "source": "Golf Digest",
+      "url": "https://www.golfdigest.com/story/rory-mcilroy-clinches-a-historic-eighth-race-to-dubai-title-dp-world-tour",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "katarina-vangdal-lamnar-forbundskapten-golf-2026",
+      "title": "Katarina Vangdal lämnar som förbundskapten för landslaget efter 14 år",
+      "category": "Nyhet",
+      "date": "2026-11-13",
+      "location": "Sverige",
+      "summary": "Vangdal kliver av uppdraget inom Svenska Golfförbundet och tillträder under våren en tjänst som sportchef på Sveriges Olympiska Kommitté.",
+      "source": "Golf.se",
+      "url": "https://golf.se/pressrum/arkiv?nav=open",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "marcus-norman-generalsekreterare-sgf-2026",
+      "title": "Marcus Norman blir ny generalsekreterare på Svenska Golfförbundet",
+      "category": "Nyhet",
+      "date": "2026-11-10",
+      "location": "Sverige",
+      "summary": "Norman, tidigare sportchef i förbundet, efterträder Gunnar Håkansson som går i pension efter 18 år på posten vid årsskiftet 2026/2027.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4530899/marcus-norman-blir-ny-generalsekreterare-pa-svenska-golfforbundet?publisherId=3237066",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "golfsverige-medlemsrekord-2026",
+      "title": "Golfsverige slog medlemsrekord igen under 2026",
+      "category": "Nyhet",
+      "date": "2026-11-20",
+      "location": "Sverige",
+      "summary": "Svensk golf noterade nya rekord inom fyra kategorier samtidigt: totalt antal medlemskap, antal golfspelare, juniormedlemskap och pojkjuniorer, enligt Svenska Golfförbundet.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4606332/golfsverige-slar-medlemsrekord-igen?lang=sv",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "andrew-novak-mexico-open-seger-2026",
+      "title": "Andrew Novak tog sin första soloseger på PGA Tour i Mexico Open",
+      "category": "Tävling",
+      "date": "2026-11-01",
+      "location": "Vallarta",
+      "summary": "Amerikanen vann VidantaWorld Mexico Open med fem slags marginal efter en avslutande runda på 69 slag, sin första individuella PGA Tour-titel.",
+      "source": "PGA Tour",
+      "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/11/01/round-4-recap-vidantaworld-mexico-open-vidanta-vallarta-scores-leaderboard-results-tom-kim-blades-brown-ben-griffin",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
     }

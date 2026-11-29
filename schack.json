@@ -3,7 +3,7 @@
   "description": "Stora turneringar, elitspelare, onlineschack, svenskt schack och talanger. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-11-29",
-  "item_count": 121,
+  "item_count": 126,
   "items": [
     {
       "id": "sindarov-vinner-kandidatturneringen-2026",
@@ -1440,6 +1440,66 @@
       "summary": "Stormästaren Pranesh M vann den nyinrättade turneringen Chola Chess Open i Chennai med 7 poäng av 9 möjliga, i en turnering som lyfte fram flera unga indiska talanger.",
       "source": "ChessBase",
       "url": "https://en.chessbase.com/post/chola-chess-open-2026-final-report",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "vm-match-gukesh-sindarov-format-prispengar-2026",
+      "title": "VM-matchen i Genève avgörs över upp till 14 klassiska partier",
+      "category": "Tävling",
+      "date": "2026-11-24",
+      "location": "Genève",
+      "summary": "Mästerskapsmatchen mellan regerande världsmästaren Gukesh och utmanaren Javokhir Sindarov spelas med viloda efter var tredje parti och ett totalt prispengar på 2,5 miljoner dollar. Blir det 7–7 avgörs titeln i tiebreak i mitten av december.",
+      "source": "World Chess",
+      "url": "https://worldchess.com/news/gukesh-vs-sindarov-everything-you-need-to-know-about-the-2026-world-chess-championship",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "junior-vm-schack-caracas-2026",
+      "title": "Junior-VM i schack inledde i Caracas med 136 spelare från 32 länder",
+      "category": "Tävling",
+      "date": "2026-11-18",
+      "location": "Caracas",
+      "summary": "Mästerskapet i öppen klass och flickklass spelas över 11 ronder till och med 27 november, med ett stort internationellt startfält samlat i den venezuelanska huvudstaden.",
+      "source": "ChessBase",
+      "url": "https://en.chessbase.com/post/upcoming-tournaments-and-events-5",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "norway-chess-flyttar-oslo-carlsen-2026",
+      "title": "Norway Chess flyttar till Oslo efter 13 år i Stavanger",
+      "category": "Nyhet",
+      "date": "2026-11-10",
+      "location": "Oslo",
+      "summary": "Den anrika elitturneringen byter värdstad efter 13 raka år i Stavanger, och Magnus Carlsen är redan bekräftad för kommande upplaga i huvudstaden.",
+      "source": "Chess.com",
+      "url": "https://www.chess.com/news/view/norway-chess-changes-location-carlsen-confirmed",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "xtx-london-chess-classic-super-rapid-2026",
+      "title": "Öppen supersnabbschack-turnering i London ger amatörer chans mot Carlsen",
+      "category": "Tävling",
+      "date": "2026-12-05",
+      "location": "London",
+      "summary": "XTX Markets London Chess Classic Super Rapid är öppen för allmänheten, vilket innebär att vem som helst som anmäler sig kan få möjligheten att möta Magnus Carlsen över brädet.",
+      "source": "ChessBase",
+      "url": "https://en.chessbase.com/post/like-to-play-magnus-in-london",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "tepe-sigeman-2026-carlsen-erdogmus-forsta-motet",
+      "title": "Carlsen och tonåringen Erdogmus möttes för första gången i klassiskt schack på TePe Sigeman",
+      "category": "Tävling",
+      "date": "2026-05-01",
+      "location": "Malmö",
+      "summary": "Vid TePe Sigeman i Malmö ställdes Magnus Carlsen mot den unga stjärnskottet Yagiz Kaan Erdogmus i deras första inbördes klassiska parti, i en turnering Carlsen senare vann.",
+      "source": "ChessBase",
+      "url": "https://en.chessbase.com/newsroom/post/tepe-sigeman-2026-preview?page=0",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
     }

@@ -3,7 +3,7 @@
   "description": "Vandringsleder, friluftsutrustning, naturvård, allemansrätt och äventyr. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-11-29",
-  "item_count": 124,
+  "item_count": 128,
   "items": [
     {
       "id": "pusselleden-invigd-sigtuna-2026",
@@ -1476,6 +1476,54 @@
       "summary": "Svenska Turistföreningens fjällstation i Grövelsjön öppnar den 22 december för besökare som vill fira jul och nyår med skidåkning och vinterfjäll inpå knuten, ett återkommande inslag i stationens vinterprogram.",
       "source": "Svenska Turistföreningen",
       "url": "https://www.svenskaturistforeningen.se/app/uploads/2023/05/grovelsjon-jul-och-nyar-informationsblad-2026.pdf",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "silva-seek-pannlampor-2026",
+      "title": "Silva lanserade två nya pannlampor i Seek-serien",
+      "category": "Utrustning",
+      "date": "2026-08-20",
+      "location": "",
+      "summary": "Det svenska märket utökade sin Seek-serie med Seek 600 Recharge och Seek 450 Cord Recharge, där den starkaste modellen beskrivs som seriens mest kraftfulla hittills – praktiskt för mörka höst- och vinterturer.",
+      "source": "Mynewsdesk (Primus/Silva)",
+      "url": "https://www.mynewsdesk.com/se/primus-silva/pressreleases/silva-expands-the-seek-series-with-seek-600-recharge-and-seek-450-cord-recharge-3460041",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "idre-fjall-kabdalis-sasongspremiar-sparad-sno-2026",
+      "title": "Idre Fjäll och Kåbdalis öppnade säsongen tidigt på sparad snö",
+      "category": "Nyhet",
+      "date": "2026-10-19",
+      "location": "Idre och Kåbdalis",
+      "summary": "Båda anläggningarna körde igång sina första nedfarter för säsongen 2026/27 redan i oktober, med hjälp av snö som samlats och sparats sedan föregående vinter.",
+      "source": "Unofficial Networks",
+      "url": "https://unofficialnetworks.com/2026/10/19/swedish-ski-resort-opens-snow-saved-last-winter/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "svenskt-friluftsliv-kampanj-allemansratten-valet-2026",
+      "title": "Svenskt Friluftsliv krävde att nästa regering värnar allemansrätten",
+      "category": "Nyhet",
+      "date": "2026-06-01",
+      "location": "Sverige",
+      "summary": "Inför riksdagsvalet drev organisationen en kampanj med krav på att skydda allemansrätten och strandskyddet, med en namninsamling som samlat över 57 000 signaturer samt krav på skolundervisning om rätten.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4529485/allemansrattens-dag-nasta-regering-maste-forsvara-allas-tillgang-till-naturen?publisherId=3237056",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "friluftsbarometern-2025-allemansratten-viktig",
+      "title": "Friluftsbarometern: 96 procent anser allemansrätten viktig",
+      "category": "Forskning",
+      "date": "2025-12-01",
+      "location": "Sverige",
+      "summary": "Den årliga undersökningen Friluftsbarometern visade ett brett stöd för allemansrätten bland svenskarna, vilket lyfts fram som argument i debatten om att värna rätten i lagstiftningen.",
+      "source": "Naturvårdsverket",
+      "url": "https://www.naturvardsverket.se/vagledning-och-stod/allemansratten/allemansratten-for-markagare/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
     }

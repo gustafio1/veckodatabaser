@@ -3,7 +3,7 @@
   "description": "Proffscykling, svenska cyklister, motionslopp, mountainbike och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-11-29",
-  "item_count": 121,
+  "item_count": 126,
   "items": [
     {
       "id": "pogacar-gula-trojan-etapp-3-2026",
@@ -1442,6 +1442,66 @@
       "summary": "U23-världsmästaren Jakob Söderqvist vann SM-tempot i Bälinge norr om Uppsala med nästan tre minuters marginal och säkrade sitt tredje raka svenska mästerskap i tempolopp.",
       "source": "Svenska Cykelförbundet (TT)",
       "url": "https://via.tt.se/pressmeddelande/4466893/u23-varldsmastaren-om-hur-man-snittar-54-kilometer-i-timmen-pa-ett-sm?lang=sv",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "team-flanders-baloise-laggs-ner-efter-2026",
+      "title": "Team Flanders-Baloise läggs ner efter 33 år när finansieringen tog slut",
+      "category": "Nyhet",
+      "date": "2026-11-20",
+      "location": "Belgien",
+      "summary": "Det belgiska continentallaget avslutar verksamheten efter säsongen 2026 sedan den flamländska regionregeringen dragit sig ur som huvudpartner. Femton av lagets tjugo ryttare står nu utan kontrakt för 2027.",
+      "source": "Domestique Cycling",
+      "url": "https://www.domestiquecycling.com/en/news/team-flanders-baloise-to-close-after-33-years/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kern-pharma-forlorar-titelsponsor-2027",
+      "title": "Equipo Kern Pharma förlorar sin titelsponsor efter sju år",
+      "category": "Nyhet",
+      "date": "2026-11-15",
+      "location": "Spanien",
+      "summary": "Läkemedelsföretaget bekräftade att det avslutar sponsringen av det spanska proteamet vid säsongens slut. Laget har ansökt om UCI-licens för 2027 men saknar fortfarande en ny huvudsponsor.",
+      "source": "Cycling Up To Date",
+      "url": "https://cyclinguptodate.com/cycling/kern-pharma-disappears-from-peloton-at-the-end-of-this-season",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "jenny-rissveds-mountain-bike-world-series-titel-2026",
+      "title": "Jenny Rissveds vann den totala cross-country-titeln i Mountain Bike World Series",
+      "category": "Tävling",
+      "date": "2026-10-01",
+      "location": "Lake Placid",
+      "summary": "Den svenska mountainbikeprofilen säkrade årets övergripande XC-titel i världsserien, som avgjordes med final i Lake Placid i USA.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/racing/jenny-rissveds-and-luca-martin-secure-2026-mountain-bike-world-series-overall-cross-country-titles/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "casper-casserstedt-vm-silver-xce-2026",
+      "title": "Casper Casserstedt tog VM-silver i XCE i Barcelona",
+      "category": "Tävling",
+      "date": "2026-04-01",
+      "location": "Barcelona",
+      "summary": "Den svenske mountainbikeåkaren, som tidigare tagit världscupbrons som junior, körde starka starter till ett silver i eliminator-grenen XCE vid VM i Barcelona.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4336609/casper-casserstedts-grymma-starter-grundade-for-fantastiskt-vm-silver-i-xce?lang=sv",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "tour-de-france-2027-rutt-storbritannien-2026",
+      "title": "Tour de France 2027 startar i Edinburgh – rekordmycket tempo i rutten",
+      "category": "Nyhet",
+      "date": "2026-10-22",
+      "location": "Paris",
+      "summary": "Rutten presenterades i Paris och innehåller en Grand Départ i Storbritannien med etapper i Skottland, England och Wales innan loppet fortsätter i Frankrike. Totalt ingår 71 kilometer tempolopp, mest sedan 2012.",
+      "source": "Cyclingweekly",
+      "url": "https://www.cyclingweekly.com/racing/tour-de-france-2027-route-revealed",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
     }

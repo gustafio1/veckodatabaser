@@ -2,8 +2,8 @@
   "topic": "Golf",
   "description": "Majors och tourtävlingar, svenska golfare, tävlingar och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 117,
+  "last_updated": "2026-11-29",
+  "item_count": 124,
   "items": [
     {
       "id": "ryan-fox-vinner-the-open-royal-birkdale-2026",
@@ -1396,6 +1396,90 @@
       "url": "https://linksmagazine.com/15-new-golf-clubs-that-debuted-in-2026/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "tyrrell-hatton-dp-world-tour-championship-2026",
+      "title": "Tyrrell Hatton vann sin första DP World Tour Championship",
+      "category": "DP World Tour",
+      "date": "2026-11-15",
+      "location": "Dubai",
+      "summary": "Engelsmannen avgjorde säsongsfinalen på Jumeirah Golf Estates med en avslutande 66 och vann fem slag före Rory McIlroy, sin första titel i tävlingen efter flera tidigare nära missar.",
+      "source": "The National News",
+      "url": "https://www.thenationalnews.com/sport/2026/11/15/tyrrell-hatton-wins-maiden-dp-world-tour-championship/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "mcilroy-attonde-race-to-dubai-titel-2026",
+      "title": "Rory McIlroy säkrade sin åttonde Race to Dubai-titel",
+      "category": "DP World Tour",
+      "date": "2026-11-15",
+      "location": "Dubai",
+      "summary": "Trots en andraplats i själva säsongsfinalen tog McIlroy hem den samlade Race to Dubai-titeln för åttonde gången, vilket jämnar hans eget rekord i tourens historia.",
+      "source": "Khaleej Times",
+      "url": "https://www.khaleejtimes.com/sports/golf/mcilroy-wins-record-equalling-eighth-race-to-dubai-title-2",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "blades-brown-yngste-pga-tour-vinnaren-95-ar-2026",
+      "title": "19-åring blev yngste PGA Tour-vinnaren på 95 år",
+      "category": "PGA Tour",
+      "date": "2026-11-09",
+      "location": "Mexiko",
+      "summary": "Blades Brown, 19 år, vann World Wide Technology Championship i Mexiko efter att ha vänt ett sju slags underläge och avgjort i sudden death, den yngsta PGA Tour-segraren sedan 1931.",
+      "source": "AJC",
+      "url": "https://www.ajc.com/news/2026/11/teenager-blades-brown-wins-in-mexico-to-become-youngest-pga-tour-winner-in-95-years/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "dechambeau-dp-world-tour-2027",
+      "title": "Bryson DeChambeau ansluter till DP World Tour för 2027",
+      "category": "PGA Tour",
+      "date": "2026-11-17",
+      "location": "",
+      "summary": "Efter LIV Golfs nedläggning väljer amerikanen att spela på DP World Tour under 2027 som en brygga mot en eventuell framtida återkomst på PGA Tour.",
+      "source": "Golf.com",
+      "url": "https://golf.com/news/offseason-quiet-stories-monday-finish",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "tiger-woods-hero-world-challenge-2026",
+      "title": "Tiger Woods trappar upp träningen inför ny tävlingscomeback",
+      "category": "PGA Tour",
+      "date": "2026-11-17",
+      "location": "",
+      "summary": "Woods har ökat sin tävlingsbelastning i träningen men har ännu inte bekräftat om han ställer upp i Hero World Challenge, enligt uppgifter kring hans planerade återkomst.",
+      "source": "RotoBaller",
+      "url": "https://www.rotoballer.com/?p=1996376",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "ludvig-aberg-uteblir-tour-november-2026",
+      "title": "Ludvig Åberg uteblir från tourspel i november",
+      "category": "Svensk golf",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "Svensken har inte spelat sedan hösten och fanns inte med i fältet när DP World Tour Championship avgjordes i Dubai, utan att någon officiell förklaring bekräftats.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/?p=48129",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "taylormade-qi4d-usga-godkanda-2026",
+      "title": "Taylormades nya Qi4D-drivrar klarade USGA:s regelkontroll",
+      "category": "Utrustning",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "Den kommande Qi4D-serien dök upp på USGA:s lista över godkända klubbor i mitten av november, ett tydligt tecken på att lanseringen närmar sig.",
+      "source": "Golf.com (via Inkl)",
+      "url": "https://www.inkl.com/news/new-2026-drivers-what-we-know-so-far-and-who-s-using-them",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

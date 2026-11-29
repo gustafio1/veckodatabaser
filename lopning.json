@@ -2,8 +2,8 @@
   "topic": "Löpning",
   "description": "Lopp och maraton, svensk löparelit, träningsforskning och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 120,
+  "last_updated": "2026-11-29",
+  "item_count": 125,
   "items": [
     {
       "id": "stockholm-marathon-kiptoo-vinner-2026",
@@ -1426,6 +1426,66 @@
       "url": "https://marathonhandbook.com/fall-2026-super-shoe-forecast/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "julklapp-nummerlapp-svensk-friidrott-2026",
+      "title": "Svensk Friidrott uppmanar: ge bort en nummerlapp i jul",
+      "category": "Svensk löpning",
+      "date": "2026-11-18",
+      "location": "",
+      "summary": "Svenska Friidrottsförbundet drog i november igång en julkampanj som uppmanar allmänheten att ge bort startplatser i motionslopp som julklapp. Generalsekreterare David Fridell lyfter gåvan som socialt meningsfull och ett sätt att stötta klubbarnas verksamhet.",
+      "source": "TT/Svensk Friidrott",
+      "url": "https://via.tt.se/pressmeddelande/4646754/ge-bort-en-nummerklapp-i-jul-lopningen-ar-het?publisherId=3235470",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "strava-year-in-sport-2025-lopning-trend",
+      "title": "Stravas årsrapport: löpning starkast när gen Z söker gemenskap bortom skärmen",
+      "category": "Nyhet",
+      "date": "2025-12-02",
+      "location": "",
+      "summary": "Stravas årliga trendrapport för perioden september 2024–augusti 2025 pekar ut löpning som plattformens mest populära sport, med en tydlig ökning av både lopp-deltagande och nya löpklubbar. Rapporten lyfter särskilt att yngre användare i allt högre grad söker rörelse och gemenskap istället för skärmtid.",
+      "source": "Endurance Sportswire",
+      "url": "https://www.endurancesportswire.com/strava-releases-12th-annual-year-in-sport-trend-report-revealing-that-doomscrolling-is-out-movement-is-in/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "zelpio-gps-klockor-jamforelse-test-2026",
+      "title": "Oberoende test: GPS-noggrannheten hos sju löparklockor jämförd i skog och stad",
+      "category": "Utrustning",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Testsajten Zelpio jämförde GPS-noggrannheten hos sju populära löparklockor i stads-, skogs- och tävlingsmiljö. Skillnaderna mellan de ledande modellerna från Garmin, Coros och Apple visade sig vara mycket små, medan en budgetklocka från Kiprun hamnade klart efter i skogsterräng.",
+      "source": "Zelpio",
+      "url": "https://zelpio.com/sv/blog/gps-running-watch-accuracy-test/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "lidingoloppet-world-athletics-cross-country-tour-2026-2027",
+      "title": "Lidingöloppet deltävling i World Athletics Cross Country Tour 2026–2027",
+      "category": "Tävlingar",
+      "date": "2026-09-23",
+      "location": "Lidingö",
+      "summary": "Lidingöloppets terränglopp ingår som en av deltävlingarna i World Athletics Cross Country Tour för säsongen 2026–2027, där bland andra burundiern Rodrigue Ntakarutimana lyfts fram som namn att hålla koll på. Touren ger löpare poäng över en rad internationella terränglopp under vintersäsongen.",
+      "source": "World Athletics",
+      "url": "https://worldathletics.org/competitions/world-athletics-cross-country-tour/news/ntakarutimana-niyomukunzi-2026-2027-cross-country-tour-lidingoloppet",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "ultravasan-sommarvecka-2027-anmalan-oppen",
+      "title": "Anmälan öppen till Vasaloppets sommarvecka 2027 med Ultravasan och Trailvasan",
+      "category": "Ultralöpning",
+      "date": "2026-11-24",
+      "location": "Sälen",
+      "summary": "Anmälan har öppnat till Vasaloppets sommarvecka 2027, som bland annat omfattar ultralöppen Ultravasan 90 och Ultravasan 45 samt Trailvasan 30 och stafetten Vasastafetten, med start den 21 augusti 2027 i Sälen. Avgifterna stiger i perioder fram mot loppdagen, vilket gör tidig anmälan förmånligare för deltagarna.",
+      "source": "Vasaloppet",
+      "url": "https://vasaloppet.se/en/registration-for-vasaloppets-summer-week-2027/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

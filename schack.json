@@ -2,8 +2,8 @@
   "topic": "Schack",
   "description": "Stora turneringar, elitspelare, onlineschack, svenskt schack och talanger. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 116,
+  "last_updated": "2026-11-29",
+  "item_count": 121,
   "items": [
     {
       "id": "sindarov-vinner-kandidatturneringen-2026",
@@ -1382,6 +1382,66 @@
       "url": "https://www.chess.com/news/view/praggnanandhaa-wins-2026-grand-chess-tour",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "giri-leder-total-chess-final-budapest-2026",
+      "title": "Giri tog ledningen i Total Chess-finalen i Budapest",
+      "category": "Turnering",
+      "date": "2026-11-20",
+      "location": "Budapest",
+      "summary": "Anish Giri vann den första finaldagen i pilotturneringen Total Chess mot Alireza Firouzja med 11–9 poäng. Firouzja måste vinna fredagens omgång för att tvinga fram en avgörande armageddonmatch.",
+      "source": "FIDE",
+      "url": "https://www.fide.com/?p=51838",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "nakamura-vinner-speed-chess-mot-erdogmus-2026",
+      "title": "Nakamura slog unge Erdogmus i Speed Chess Championship",
+      "category": "Online",
+      "date": "2026-11-16",
+      "location": "",
+      "summary": "Hikaru Nakamura vann sin match mot 14-årige stortalangen Yagiz Erdogmus i onlineturneringen Speed Chess Championship och gick vidare i turneringsträdet.",
+      "source": "Chess.com",
+      "url": "https://www.chess.com/news/view/tabatabaei-wins-titled-tuesday-november-17-2026",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "esports-nations-cup-schack-riyadh-2026",
+      "title": "Schack var en del av Esports Nations Cup i Riyadh",
+      "category": "Online",
+      "date": "2026-11-08",
+      "location": "Riyadh",
+      "summary": "Omkring 128 spelare tävlade i schackgrenen när Esports Nations Cup arrangerades i Riyadh i början av november, ett tecken på schackets fortsatta väg in i e-sportvärlden.",
+      "source": "Esports Insider",
+      "url": "https://esportsinsider.com/se/?p=6524",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "varldsjuniormasterskapet-schack-caracas-2026",
+      "title": "VM för juniorer i schack inlett i Caracas med 136 spelare",
+      "category": "Ungdom",
+      "date": "2026-11-18",
+      "location": "Caracas",
+      "summary": "FIDE:s världsmästerskap för juniorer (U20) startade i Caracas med 136 spelare från 32 länder som möter varandra i elva ronder klassiskt schack fram till den 27 november.",
+      "source": "FIDE",
+      "url": "https://www.fide.com/?p=51823",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "pranesh-vinner-chola-chess-open-2026",
+      "title": "20-årige Pranesh vann debuterande Chola Chess Open",
+      "category": "Resultat",
+      "date": "2026-11-07",
+      "location": "Chennai",
+      "summary": "Stormästaren Pranesh M vann den nyinrättade turneringen Chola Chess Open i Chennai med 7 poäng av 9 möjliga, i en turnering som lyfte fram flera unga indiska talanger.",
+      "source": "ChessBase",
+      "url": "https://en.chessbase.com/post/chola-chess-open-2026-final-report",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

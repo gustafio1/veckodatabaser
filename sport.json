@@ -2,8 +2,8 @@
   "topic": "Sport – Fotboll, Tennis & Bordtennis",
   "description": "Nyheter inom fotboll, tennis och bordtennis med svenskt fokus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 160,
+  "last_updated": "2026-11-29",
+  "item_count": 166,
   "items": [
     {
       "id": "allsvenskan-sommaruppehall-2026",
@@ -1908,6 +1908,78 @@
       "url": "https://hurbra.se/michael-maze-forbundskapten-bordtennis/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "kallberg-slog-ut-moregardh-wtt-frankfurt-2026",
+      "title": "Anton Källberg tog revansch och slog ut Truls Möregårdh i WTT Champions Frankfurt",
+      "category": "Nyhet",
+      "date": "2026-11-05",
+      "location": "Frankfurt",
+      "summary": "Källberg vann med 3–0 i set mot landslagskamraten Möregårdh, samma siffror som Möregårdh vunnit med i Montpellier veckan innan. Mötet kom redan i första omgången av världstourturneringen.",
+      "source": "SVT Sport",
+      "url": "https://www.svt.se/sport/bordtennis/anton-kallbergs-skona-revansch-slog-ut-truls-moregardh",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "lin-shidong-vinner-wtt-frankfurt-final-kallberg-2026",
+      "title": "Lin Shidong besegrade Anton Källberg i finalen av WTT Champions Frankfurt",
+      "category": "Tävling",
+      "date": "2026-11-08",
+      "location": "Frankfurt",
+      "summary": "Källberg nådde final efter sin starka vecka i Frankfurt men fick se sig besegrad med 4–1 i set av kinesen Lin Shidong, som tog hem titeln.",
+      "source": "NW.de",
+      "url": "https://www.nw.de/sport/sport_nachrichten/23979352_Lin-Shidong-gewinnt-Frankfurter-Tischtennis-Turnier.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "leo-walta-klar-swansea-city-lan-kopoption-2026",
+      "title": "Leo Walta klar för Swansea City efter lysande säsong i Sirius",
+      "category": "Nyhet",
+      "date": "2026-02-02",
+      "location": "Wales",
+      "summary": "Mittfältaren lämnade IK Sirius för Swansea City på ett lån med obligatorisk köpoption, en affär som beskrivits som en av klubbens största genom tiderna. Walta gjorde 16 mål och tre assist på 30 allsvenska matcher 2025.",
+      "source": "Fotbolldirekt",
+      "url": "https://fotbolldirekt.se/?p=364900",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "davis-cup-final-8-bologna-slutspel-2026",
+      "title": "Davis Cup-finalveckan avgjordes i Bologna med åtta nationer på plats",
+      "category": "Tävling",
+      "date": "2026-11-27",
+      "location": "Bologna",
+      "summary": "Italien, Österrike, Kanada, Tjeckien, Tyskland, Storbritannien, Sydkorea och Spanien möttes i Final 8-formatet på SuperTennis Arena, med semifinaler på fredagen och final på söndagen.",
+      "source": "ATP Tour",
+      "url": "https://www.atptour.com/en/scores/current/bologna/8099/live-scores",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kulusevski-tillbaka-startelvan-tottenham-knaskada-2026",
+      "title": "Kulusevski tillbaka i Tottenhams startelva efter långdragen knäskada",
+      "category": "Nyhet",
+      "date": "2026-10-19",
+      "location": "London",
+      "summary": "Efter en komplicerad skada i den högra knäskålen gjorde den svenske mittfältaren comeback i Tottenhams startelva mot Coventry City i Ligacupen, drygt 500 dagar efter skadan.",
+      "source": "Livescore",
+      "url": "https://www.livescore.com/en/news/football/premier-league/tottenham-are-not-out-of-the-woods-with-the-dejan-kulusevski-injury-hotspur-hq/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "allsvenskan-sista-omgangen-guldstriden-2026",
+      "title": "Allsvenskans sista omgång avgjorde SM-guldet för säsongen 2026",
+      "category": "Tävling",
+      "date": "2026-11-29",
+      "location": "Sverige",
+      "summary": "Säsongen som inleddes i april avslutades den 29 november med flera lag i guldstrid, bland annat i mötena Halmstad–Mjällby och Västerås–Hammarby i den sista omgången.",
+      "source": "SVT Sport",
+      "url": "https://www.svt.se/sport/fotboll/allsvenskan-2026-spelschema-lagen-sandande-tv-kanal",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Rymden",
   "description": "Raketuppskjutningar, rymdsonder, astronomiska upptäckter och rymdindustri. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 134,
+  "last_updated": "2026-11-29",
+  "item_count": 140,
   "items": [
     {
       "id": "ariane-6-amazon-leo-tyngsta-lasten-2026",
@@ -1612,6 +1612,78 @@
       "url": "https://www.astronomy.com/whats-launching-this-week/south-korea-eyes-rocket-debut-and-china-lines-up-four-launches/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "ula-vulcan-amazon-leo-misslyckande-2026-11",
+      "title": "ULA:s Vulcan-raket fallerade – 40 Amazon Leo-satelliter gick förlorade",
+      "category": "Uppskjutning",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "United Launch Alliances Vulcan Centaur-raket drabbades av en anomali cirka tio minuter efter uppskjutningen från Cape Canaveral, och alla 40 Amazon Leo-bredbandssatelliter gick förlorade. Det är ULA:s första totala uppdragsförlust och den andra Vulcan-missen på fyra flygningar, och alla kommande uppskjutningar pausas i väntan på utredning.",
+      "source": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/amazon-leo-satellites-lost-ula-vulcan-failure-1832388",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "rocket-lab-neutron-forsenad-2027",
+      "title": "Rocket Lab skjuter upp Neutron-raketens jungfruflygning till 2027",
+      "category": "Uppskjutning",
+      "date": "2026-10-15",
+      "location": "",
+      "summary": "Rocket Lab meddelar att den delvis återanvändbara Neutron-raketens första flygning flyttas från fjärde kvartalet 2026 till någon gång under 2027. Orsaken är hålrum som upptäckts i förstastegets kolfiberdomtank, vilket tvingat bolaget att göra om produktionen av tanken.",
+      "source": "SatelliteToday",
+      "url": "https://www.satellitetoday.com/launch/2026/10/15/rocket-labs-neutron-debut-now-delayed-to-2027/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "rubin-observatoriet-dvargplanetskandidat-ed138-2026",
+      "title": "Rubinobservatoriet hittar möjlig ny dvärgplanet bortom Pluto",
+      "category": "Upptäckt",
+      "date": "2026-10-29",
+      "location": "",
+      "summary": "Vera C. Rubin-observatoriet har identifierat objektet 2026 ED138, en transneptunsk kropp omkring 46 astronomiska enheter från solen som uppskattas vara mellan 600 och 1 500 kilometer i diameter. Om storleken bekräftas med infraröda observationer skulle det bli solsystemets sjätte erkända dvärgplanet.",
+      "source": "Sci.News",
+      "url": "https://sci.news/astronomy/vera-rubin-observatory-possible-new-dwarf-planet-15166.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "blue-origin-new-glenn-forsenad-januari-2027",
+      "title": "Blue Origin skjuter upp New Glenns återkomst till januari 2027",
+      "category": "Industri",
+      "date": "2026-11-09",
+      "location": "",
+      "summary": "Blue Origin uppger att nästa flygning med New Glenn-raketen flyttas till tidigast januari 2027, efter explosionen vid ett motortest i maj som allvarligt skadade bolagets enda startplatta på Cape Canaveral. Nästa uppdrag ska bära 48 Amazon Leo-satelliter samt stötta månlandaren Blue Moon inom Nasas Artemis-program.",
+      "source": "TheNextWeb",
+      "url": "https://thenextweb.com/news/blue-origin-new-glenn-return-to-flight-delayed-january",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "tess-1000-planeter-milstolpe-2026",
+      "title": "Nasas TESS passerar 1 000 bekräftade exoplaneter",
+      "category": "Forskning",
+      "date": "2026-10-09",
+      "location": "",
+      "summary": "En ny omgång av 70 planeter förde antalet exoplaneter som bekräftats med data från rymdteleskopet TESS över gränsen 1 000, samtidigt som det totala antalet kända exoplaneter steg till 6 445. Ytterligare omkring 4 800 TESS-kandidater väntar fortfarande på bekräftelse.",
+      "source": "Astrobiology.com",
+      "url": "https://astrobiology.com/2026/10/09/more-than-one-thousand-tess-planets/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "elias-2-24b-yngsta-exoplaneten-2026",
+      "title": "Astronomer bekräftar den yngsta exoplaneten som setts – fortfarande under bildning",
+      "category": "Upptäckt",
+      "date": "2026-09-17",
+      "location": "",
+      "summary": "Forskare har med data från Keck-observatoriets arkiv direktavbildat Elias 2-24 b, en jupiterliknande planet runt en ung stjärna cirka 450 ljusår bort som uppskattas vara under en miljon år gammal. Det gör den till den yngsta exoplanet som hittills bekräftats, och den tycks ha bildats betydligt snabbare än vad gängse modeller förutspår.",
+      "source": "Space.com",
+      "url": "https://space.com/astronomy/exoplanets/scientists-find-youngest-exoplanet-on-record-a-newborn-named-elias",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Matlagning",
   "description": "Livsmedelsvetenskap, tekniker, jäsning och smakforskning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 74,
+  "last_updated": "2026-11-29",
+  "item_count": 79,
   "items": [
     {
       "id": "tillagningsmetoder-mineraler-lever-2026",
@@ -892,6 +892,66 @@
       "url": "https://www.mdpi.com/2072-6643/18/8/1299",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "svampjasning-arom-vaxtprotein-aberystwyth-2026",
+      "title": "Svampjäsning kan ge växtbaserade proteinlivsmedel bättre doft",
+      "category": "Forskning",
+      "date": "2026-06-10",
+      "location": "",
+      "summary": "Forskare vid Aberystwyth University jäste brödskorpor tillsammans med protein från engelskt rajgräs och identifierade över 150 aromämnen. Olika svamparter gav helt skilda doftprofiler, från alkoholiska till ostliknande och jordiga, vilket öppnar nya vägar för smakrikare växtbaserade proteinprodukter.",
+      "source": "Aberystwyth University / npj Science of Food",
+      "url": "https://www.aber.ac.uk/en/news/archive/2026/06/title-287640-en.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "fermenterad-vaxtmat-precisionsnutrition-penn-2026",
+      "title": "Fermenterad växtbaserad mat kan bli skräddarsydd för mun- och tarmhälsa",
+      "category": "Forskning",
+      "date": "2026-07-16",
+      "location": "",
+      "summary": "Forskare vid University of Pennsylvania argumenterar för att fermenterade växtbaserade livsmedel kan utvecklas till en form av precisionsnutrition för både munhåla och tarm. Man efterlyser mer kunskap om exakt vilka mikroorganismer och ämnen i jäsningen som ger de hälsoeffekter som observerats.",
+      "source": "University of Pennsylvania School of Dental Medicine",
+      "url": "https://www.dental.upenn.edu/news-events/2026/07/16/turning-fermented-plant-based-foods-into-precision-nutrition-for-oral-and-gut-health/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kakaogel-sockerreduktion-choklad-2026",
+      "title": "Gel av kakaofruktens rester kan göra choklad sötare med mindre tillsatt socker",
+      "category": "Teknik",
+      "date": "2026-07-28",
+      "location": "",
+      "summary": "Genom att göra en söt gel av kakaofruktens massa, saft och skal och blanda in den med kakaobönorna lyckades forskare ersätta en stor del av det tillsatta sockret i choklad. Med gelén utgörande cirka 20 procent av blandningen fick chokladen en konsistens och sötma som liknar vanlig mörk choklad.",
+      "source": "Realtid / TT",
+      "url": "https://www.realtid.se/samhalle-hallbarhet/nytt-satt-att-gora-choklad-nyttigare-och-mer-hallbart/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "sous-vide-kott-molekylmekanism-oversikt-2025",
+      "title": "Forskningsöversikt kartlägger varför sous vide förändrar köttets smak och konsistens",
+      "category": "Forskning",
+      "date": "2025-08-26",
+      "location": "",
+      "summary": "En forskningsöversikt om sous vide-tillagning av kött pekar ut partiell proteindenaturering som den avgörande mekanismen bakom förändringar i konsistens. Översikten visar också att vissa av köttets egna enzymer förblir aktiva vid den låga och jämna temperaturen, till skillnad från vid traditionell tillagning.",
+      "source": "Vetenskaplig översiktsartikel (PMC)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12428365",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "vaxtbaserad-ost-smak-textur-utmaning-2025",
+      "title": "Smak och textur – fortfarande de största hindren för växtbaserad ost",
+      "category": "Forskning",
+      "date": "2025-09-01",
+      "location": "",
+      "summary": "En konsumentstudie i Journal of Food Science visar att smak och konsistens, både kall och smält, är de två kvarstående problemen för växtbaserad cheddar- och mozzarellaost. Mejeriost rankades fortfarande högre på smak och textur, medan den växtbaserade varianten uppfattades som mer hållbar, etisk och hälsosam.",
+      "source": "Journal of Food Science",
+      "url": "https://doi.org/10.1111/1750-3841.70460",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

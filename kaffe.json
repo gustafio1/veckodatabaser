@@ -2,8 +2,8 @@
   "topic": "Kaffe",
   "description": "Forskning om kaffe och hälsa, bryggning, koffein, smak och odling. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 71,
+  "last_updated": "2026-11-29",
+  "item_count": 77,
   "items": [
     {
       "id": "kaffe-timing-mortalitet-ckm-2026",
@@ -856,6 +856,78 @@
       "url": "https://www.sciencedaily.com/releases/2018/11/181101085137.htm",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "kaffe-global-rekordskord-prisfall-2026",
+      "title": "Rekordstor global skörd väntas pressa ner kaffepriserna",
+      "category": "Marknad",
+      "date": "2026-11-20",
+      "location": "",
+      "summary": "Stora exportökningar från Brasilien och Vietnam har fått robustapriserna att falla till sin lägsta nivå på nästan tre år, medan analytiker pekar på en global skördrekordökning som väntas ge ett utbudsöverskott.",
+      "source": "Ukragroconsult",
+      "url": "https://ukragroconsult.com/en/news/global-coffee-prices-plunge-amid-expectations-of-record-production/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kaffe-hemmabryggare-datadriven-precision-2026",
+      "title": "Hemmabryggare med labbmätning gör extraktionen mer exakt",
+      "category": "Teknik",
+      "date": "2026-05-21",
+      "location": "",
+      "summary": "Nya uppkopplade bryggare som Cosoris Juni och Melittas Senz-V för in verktyg från den professionella kaffevärlden i hemmet, bland annat justerbar omrörning och mätning av lösta ämnen i koppen, vilket gör bryggning mer datadriven än känslobaserad.",
+      "source": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/2026/05/21/cosori-shakes-up-automated-home-pourovers-with-the-juni-brewer/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kaffe-etiopien-mikroklimat-skuggtrad-2026",
+      "title": "Mikroklimat och skuggträd avgörande för kaffekvaliteten i Etiopien",
+      "category": "Forskning",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "En ny forskningsgenomgång från november 2026 visar hur uppvärmning, markfuktighet och sammansättningen av skuggträd tillsammans styr hur kaffebönor utvecklas i Etiopiens odlingsområden, med direkt påverkan på slutlig smak och kvalitet.",
+      "source": "IntechOpen",
+      "url": "https://www.intechopen.com/online-first/1256676",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kaffe-njurhalsa-oversikt-2026",
+      "title": "Måttligt kaffedrickande kan skydda njurarna, visar ny genomgång",
+      "category": "Forskning",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "En sammanställning i tidskriften Nutrients kopplar minst två koppar kaffe om dagen till ungefär 15 procent lägre risk för både akuta och kroniska njurproblem, men forskarna påpekar att det rör sig om observationsdata som inte visar orsakssamband.",
+      "source": "VnExpress International",
+      "url": "https://e.vnexpress.net/news/life/wellness/what-happens-to-your-kidneys-when-you-drink-coffee-regularly-5081993.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kaffe-cancerrisk-blandad-bild-oversikt-2025",
+      "title": "Kaffe kan skydda mot flera cancerformer men möjligen öka risken för lungcancer",
+      "category": "Forskning",
+      "date": "2025-08-19",
+      "location": "",
+      "summary": "En stor genomgång av tidigare studier kopplar kaffedrickande till lägre risk för bland annat hud-, lever-, prostata- och livmodercancer, men samma sammanställning pekar samtidigt på ett återkommande samband med högre risk för lungcancer, vilket forskarna tror kan bero på att rökning och kaffe ofta hänger ihop.",
+      "source": "News-Medical.net",
+      "url": "https://www.news-medical.net/news/20250819/Review-finds-coffee-linked-to-longer-life-and-lower-disease-risk.aspx",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kaffe-usa-koffeinmarkning-fda-2026",
+      "title": "Amerikanska myndigheter förbereder tydligare koffeinmärkning på mat och dryck",
+      "category": "Nyhet",
+      "date": "2026-11-06",
+      "location": "",
+      "summary": "Amerikanska läkemedelsmyndigheten FDA arbetar på ett förslag om tydligare märkning av tillsatt koffein i mat och dryck, och i november 2026 låg utkastet hos Vita husets granskning. Syftet är att konsumenter lättare ska kunna se hur mycket koffein olika kaffe- och energidrycker innehåller.",
+      "source": "Daily Coffee News",
+      "url": "https://dailycoffeenews.com/2026/07/17/fda-eyes-caffeine-labeling-as-a-2026-priority/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

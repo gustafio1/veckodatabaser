@@ -2,8 +2,8 @@
   "topic": "Träning",
   "description": "Forskning om styrka, kondition, hälsoeffekter och återhämtning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 76,
+  "last_updated": "2026-11-29",
+  "item_count": 81,
   "items": [
     {
       "id": "rest-pause-vs-drop-sets-styrketraning-2026",
@@ -916,6 +916,66 @@
       "url": "https://www.psypost.org/lifting-weights-can-slow-down-biological-brain-aging-in-older-adults/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "nsca-styrketraning-kvinnor-livscykel-2026",
+      "title": "NSCA uppdaterar riktlinjer för styrketräning hos kvinnliga idrottare",
+      "category": "Forskning",
+      "date": "2026-06-12",
+      "location": "",
+      "summary": "Den amerikanska branschorganisationen NSCA har publicerat nya positionsdokument om styrketräning för kvinnor, uppdelade i en del om livscykel och skaderisk och en del om träningsanpassning och programdesign. Det är den första stora uppdateringen av den här typen av riktlinjer sedan slutet av 1980-talet.",
+      "source": "National Strength and Conditioning Association / Cardiff Metropolitan University",
+      "url": "https://pure.cardiffmet.ac.uk/en/publications/national-strength-and-conditioning-association-position-statement-3/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kombinerad-traning-dodlighet-45-procent-2026",
+      "title": "Styrka och kondition tillsammans ger betydligt lägre dödsrisk än var för sig",
+      "category": "Forskning",
+      "date": "2026-08-08",
+      "location": "",
+      "summary": "En sammanställning av studier visar att personer som kombinerar regelbunden styrketräning med konditionsträning har omkring 45 procent lägre risk att dö i förtid jämfört med inaktiva, en klart större effekt än av endera träningsformen ensam.",
+      "source": "ScienceDaily",
+      "url": "https://sciencedaily.com/releases/2026/08/260808234959.htm",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "kvallstraning-somnkvalitet-monash-2025",
+      "title": "Hårt träningspass sent på kvällen kan störa sömnen, visar studie på 15 000 personer",
+      "category": "Forskning",
+      "date": "2025-04-15",
+      "location": "",
+      "summary": "Forskare vid Monash University följde nästan 15 000 fysiskt aktiva personer under ett år med hjälp av bärbara sensorer och fann att sen och ansträngande träning var kopplad till senare insomning, kortare sömn och sämre sömnkvalitet. Pass som avslutades minst fyra timmar före sänggåendet påverkade inte sömnen negativt.",
+      "source": "Monash University",
+      "url": "https://www.monash.edu/medicine/news/latest/2025-articles/exercise-before-bed-is-linked-with-disrupted-sleep-study",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "styrketraning-barn-unga-primar-aktivitet-2025",
+      "title": "Forskare vill ge styrketräning högre prioritet i barns och ungas fysiska aktivitet",
+      "category": "Forskning",
+      "date": "2025-05-26",
+      "location": "",
+      "summary": "En artikel i Sports Medicine argumenterar för att styrketräning bör ses som en grundläggande del av barns och ungdomars fysiska aktivitet snarare än ett tillägg till konditionsträning, med hänvisning till bättre benhälsa, lägre skaderisk och möjliga psykiska vinster.",
+      "source": "Sports Medicine (Chaabene m.fl.)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12476322/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "bfr-ocklusionstryck-ungdomsfotboll-styrka-2026",
+      "title": "Träning med blodflödesrestriktion gav styrkevinster hos unga fotbollsspelare",
+      "category": "Forskning",
+      "date": "2026-09-01",
+      "location": "",
+      "summary": "I en sex veckor lång studie fick unga manliga fotbollsspelare träna med lätt belastning kombinerat med blodflödesrestriktion vid två olika trycknivåer. Båda nivåerna gav ökad muskelmassa och styrka i knäböj jämfört med lätt träning utan restriktion, men ingen effekt syntes på sprinthastighet.",
+      "source": "Journal of Sports Science and Medicine",
+      "url": "https://www.jssm.org/jssm-25-606.xml-Fulltext",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

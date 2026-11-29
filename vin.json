@@ -2,8 +2,8 @@
   "topic": "Vin",
   "description": "Forskning om vinframställning, odling, smak och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 80,
+  "last_updated": "2026-11-29",
+  "item_count": 87,
   "items": [
     {
       "id": "arom-ekologiskt-vs-konventionellt-vitt-vin-2026",
@@ -964,6 +964,90 @@
       "url": "https://www.mdpi.com/2304-8158/15/3/504",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "vin-alkohol-syra-arom-italiensk-studie-2026",
+      "title": "Hög alkoholhalt och syra formar rödvinets arom, visar italiensk studie",
+      "category": "Forskning",
+      "date": "2026-11-18",
+      "location": "",
+      "summary": "En italiensk undersökning av rödvinets smakrymd fann att vissa aromämnen framträder tydligast i viner med både hög alkoholhalt och stark syra. Forskarna menar att enbart syrning inte räcker för att kompensera obalanser som uppstår av värme under mognaden.",
+      "source": "IVES Technical Reviews",
+      "url": "https://ives-openscience.eu/65140/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "bordeaux-varmestrategi-omprovas-2026",
+      "title": "Bordeaux omprövar sin värmestrategi efter varma skördar som ändå blev friska",
+      "category": "Nyhet",
+      "date": "2026-10-23",
+      "location": "Bordeaux, Frankrike",
+      "summary": "Vinmakare i Bordeaux rapporterar att de senaste varma årgångarna, till skillnad från den extrema hettan 2003, gett förhållandevis få viner med kokta fruktoner trots låg syra. Det får producenterna att ompröva vilka åtgärder som verkligen behövs mot värme.",
+      "source": "Vinetur",
+      "url": "https://www.vinetur.com/en/20261023109615/bordeaux-winemakers-rethink-heat-strategy-after-hot-vintage-wines-stay-fresh-despite-low-acidity.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "chardonnay-pinot-noir-torkstress-klimat-2026",
+      "title": "Chardonnay klarar torka bättre än pinot noir, visar stor druvstudie",
+      "category": "Forskning",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Forskare undersökte 80 vingårdar i 13 regioner i Europa och Argentina för att se hur chardonnay och pinot noir reagerar på två graders uppvärmning. Resultatet pekar på att chardonnay anpassar sig gradvis till vattenbrist, medan pinot noir visade fler oroväckande förändringar i aromförstadier.",
+      "source": "ScienceAlert / Food Chemistry: X",
+      "url": "https://www.sciencealert.com/?p=213489",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "global-kartlaggning-klimatforandring-vinregioner-2026",
+      "title": "Global kartläggning visar hur klimatförändringen flyttar vinodlingens gränser",
+      "category": "Forskning",
+      "date": "2026-10-22",
+      "location": "",
+      "summary": "En genomgång av över 250 vetenskapliga studier har sammanställts till en global karta över hur odlingsbar mark för vin väntas krympa i vissa regioner och växa i andra, bland annat längre norrut och på högre höjd. Resultatet pekar på stora regionala skillnader snarare än en enhetlig effekt.",
+      "source": "Lab Manager",
+      "url": "https://www.labmanager.com/a-global-map-of-how-climate-change-is-changing-wine-growing-regions-31990",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "vin-hjarthalsa-ukbiobank-340000-2026",
+      "title": "Måttligt vindrickande kopplat till lägre hjärtdödlighet i stor brittisk studie",
+      "category": "Forskning",
+      "date": "2026-11-16",
+      "location": "Storbritannien",
+      "summary": "En analys av över 340 000 vuxna i UK Biobank, följda i genomsnitt 13 år, fann att måttliga vindrickare hade omkring 21 procent lägre risk att dö av hjärt-kärlsjukdom jämfört med dem som sällan eller aldrig drack. Forskarna betonar att studien är observationell och inte bevisar att vin orsakar effekten, och avråder från att börja dricka av hälsoskäl.",
+      "source": "ScienceDaily",
+      "url": "https://sciencedaily.com/releases/2026/11/261116015104.htm",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "hanseniaspora-cofermentation-arom-fargstabilitet-2026",
+      "title": "Samjäsning med vild jäst gav rödvin både bättre arom och stabilare färg",
+      "category": "Forskning",
+      "date": "2026-10-15",
+      "location": "",
+      "summary": "Kinesiska forskare testade att samjäsa utvalda stammar av jästen Hanseniaspora occidentalis tillsammans med vanlig vinjäst i rödvin. Kombinationen förbättrade både aromprofilen och färgens stabilitet, men forskarna påpekar att effekten i större, kommersiell skala ännu inte är bekräftad.",
+      "source": "Vinetur",
+      "url": "https://www.vinetur.com/en/pdf/108190/selected-native-yeasts-improved-wine-aroma-in-co-fermentation-trials.pdf",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "svenskt-vin-kaviar-sensorisk-studie-2026",
+      "title": "Forskare undersöker vad som händer i munnen när svenskt vin möter kaviar",
+      "category": "Forskning",
+      "date": "2026-11-05",
+      "location": "Helsingborg",
+      "summary": "I ett samarbete mellan tre lärosäten, däribland SLU, har forskare studerat de kemiska och sensoriska reaktionerna som uppstår när svenskt vin kombineras med kaviar. Studien belyser hur smakkombinationer kan analyseras vetenskapligt snarare än bara bedömas efter smak och tycke.",
+      "source": "SVT Nyheter Helsingborg",
+      "url": "https://www.svt.se/nyheter/lokalt/helsingborg/ny-forskning-vad-hander-i-munnen-nar-svenskt-vin-moter-kaviar",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

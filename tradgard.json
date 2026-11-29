@@ -2,8 +2,8 @@
   "topic": "Trädgård",
   "description": "Forskning om odling, biologisk mångfald, jord, pollinatörer och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 76,
+  "last_updated": "2026-11-29",
+  "item_count": 81,
   "items": [
     {
       "id": "naturbaserad-rorelse-psykisk-halsa-2026",
@@ -915,6 +915,66 @@
       "source": "Eos / Ecology Letters",
       "url": "https://eos.org/articles/gardens-are-good-for-the-neighborhood",
       "added_on": "2026-11-22",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "lund-horisontskanning-pollinatorer-lagstiftning-2026",
+      "title": "Lagstiftning pekas ut som nyckeln för Europas vilda pollinatörer",
+      "category": "Forskning",
+      "date": "2026-07-15",
+      "location": "",
+      "summary": "En kontinentövergripande horisontskanning med forskare från bland annat Lunds universitet identifierar tio prioriterade hot och möjligheter för vilda pollinatörer i Europa de kommande tio åren. För första gången lyfts lagstiftning, särskilt EU:s naturrestaureringsförordning, fram som den mest lovande möjligheten att vända utvecklingen.",
+      "source": "Scientific Reports / Lunds universitet",
+      "url": "https://portal.research.lu.se/en/publications/horizon-scanning-for-european-wild-pollinators-identifies-world-l/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "soilguard-markliv-200-platser-elva-lander-2026",
+      "title": "EU-projekt kartlade markens liv på över 200 platser i elva länder",
+      "category": "Forskning",
+      "date": "2026-04-15",
+      "location": "",
+      "summary": "Forskningsprojektet SOILGUARD har undersökt markorganismer på drygt 200 platser i elva europeiska länder och visar att jordens hälsa måste bedömas utifrån lokala förhållanden snarare än en generell mall. Slutsatserna kan hjälpa både trädgårdsägare och lantbrukare att sköta jorden mer träffsäkert.",
+      "source": "IUCN",
+      "url": "https://iucn.org/story/202604/beneath-our-feet-why-soil-biodiversity-key-europes-future",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "helsingfors-novo-nordisk-markbiologisk-mangfald-finansiering-2026",
+      "title": "Tiomiljonersanslag ska klargöra länken mellan markliv och jordhälsa",
+      "category": "Forskning",
+      "date": "2026-07-10",
+      "location": "",
+      "summary": "Helsingfors universitet leder ett nytt sexårigt forskningsprojekt, finansierat med motsvarande tio miljoner euro från Novo Nordisk Foundation, som ska klargöra hur den biologiska mångfalden i marken påverkar jordens hälsa, produktivitet och motståndskraft. Fältförsök, experiment och modellering ska kombineras tillsammans med forskare från bland annat Lunds universitet.",
+      "source": "Helsingfors universitet",
+      "url": "https://www.helsinki.fi/en/news/life-sciences/significant-funding-investigate-links-between-biodiversity-and-soil-health",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "paris-stadsodling-vild-biologisk-mangfald-synergier-2026",
+      "title": "Stadsodling av grönsaker i Paris gynnade även vild biologisk mångfald",
+      "category": "Forskning",
+      "date": "2026-09-07",
+      "location": "",
+      "summary": "En fransk studie av odlingslotter i Paris, sammanfattad av EU-kommissionen, visar att privatpersoners grönsaksodling kan samexistera med en rikare vild biologisk mångfald i staden. Resultatet stärker argumenten för att väva in stadsodling som en naturlig del av grönyteplaneringen.",
+      "source": "Europeiska kommissionen",
+      "url": "https://environment.ec.europa.eu/news/urban-vegetable-gardening-brings-synergies-wild-biodiversity-finds-paris-study-2026-09-07_en",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "csic-vilda-bin-minskar-honungsbin-okar-2026",
+      "title": "Vilda bin minskar medan honungsbin blir fler, visar ny europeisk data",
+      "category": "Forskning",
+      "date": "2026-05-07",
+      "location": "",
+      "summary": "Forskare vid det spanska forskningsrådet CSIC pekar på en paradox: medan antalet honungsbin ökar i Europa fortsätter de vilda binas populationer att minska, och drygt en tiondel av Europas beskrivna biarter är hotade. Honungsbin kan dessutom konkurrera med vilda bin om samma föda i trädgårdar och landskap.",
+      "source": "CSIC",
+      "url": "https://www.ebd.csic.es/en/outreach/news/pollinator-crisis-loss-accelerated-beekeeping-and-intensive-farming",
+      "added_on": "2026-11-29",
       "collected_week": "2026-W48"
     }
   ]

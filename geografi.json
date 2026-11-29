@@ -2,8 +2,8 @@
   "topic": "Geografi",
   "description": "Kartor och kartografi, upptäckter, klimat- och landskapsförändringar och platser. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 101,
+  "last_updated": "2026-11-29",
+  "item_count": 106,
   "items": [
     {
       "id": "sanborn-kartor-webbtjanst-2026",
@@ -1216,6 +1216,66 @@
       "url": "https://nautiluslive.org/cruise/NA179",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "irland-havsbottenkarta-utokad-5000m-2026",
+      "title": "Irlands havsbottenkarta utökad till 5 000 meters djup",
+      "category": "Kartor",
+      "date": "2026-10-01",
+      "location": "Irland",
+      "summary": "Marine Institute och University College Cork har tagit fram en ny geomorfologisk karta som utökar klassificeringen av Irlands havsbotten från 200 till omkring 5 000 meters djup, baserad på över 25 års insamlad kartläggningsdata.",
+      "source": "University College Cork",
+      "url": "https://www.ucc.ie/en/sustainability-institute/storiesofimpact/ucc-researchers-help-uncover-irelands-underwater-landscape.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "sgu-riddarhyttan-3d-modeller-malm-2026",
+      "title": "Nya 3D-modeller visar potential för mer malm i Riddarhyttan",
+      "category": "Kartor",
+      "date": "2026-03-01",
+      "location": "Riddarhyttan, Sverige",
+      "summary": "Sveriges geologiska undersökning har tagit fram 3D-geologiska modeller över malmfältet vid Riddarhyttan i Bergslagen, vilket förbättrar den tidigare kartan från 1980-talet och pekar ut områden där nya malmfyndigheter kan finnas.",
+      "source": "SGU",
+      "url": "https://www.sgu.se/en/about-sgu/news-from-sgu/2026/mars/unika-3d-modeller-visar-potential-for-mer-malm-i-riddarhyttan/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "ruby-seamount-forandrad-kartlaggning-2026",
+      "title": "Omkartläggning av undervattensvulkanen Ruby Seamount avslöjar stora förändringar",
+      "category": "Upptäckter",
+      "date": "2026-03-01",
+      "location": "Stilla havet",
+      "summary": "När forskare vid USGS kartlade undervattensvulkanen Ruby Seamount i Stilla havet på nytt upptäckte de jordskred, färska vulkaniska avlagringar och en helt ny krater vid toppen, förändringar som ingen tidigare observerat.",
+      "source": "USGS",
+      "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-ruby-seamount-a-glimpse-secret-life-a-submarine-volcano",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "power-lines-politiska-kartor-bok-2026",
+      "title": "Ny bok samlar nästan 100 politiska kartor som format världsbilden",
+      "category": "Böcker",
+      "date": "2026-05-28",
+      "location": "",
+      "summary": "I boken Power Lines samlar författaren Peter Keating nära 100 av historiens mest inflytelserika politiska kartor, från Tordesillaslinjen till kalla krigets propagandakartor, och visar hur kartografi använts för att dra gränser och hävda makt.",
+      "source": "Hachette",
+      "url": "https://www.hachette.co.uk/titles/peter-keating/power-lines/9781579658779",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "gu-landskapsforandringar-satellit-dronare-2026",
+      "title": "Göteborgsforskare kartlägger landskapsförändringar med satellit och drönare",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "Göteborg, Sverige",
+      "summary": "Vid Göteborgs universitet används satellitdata och drönare för att följa hur permafrost, tundra och glaciära landformer förändras i ett varmare klimat, vilket ger ny kunskap om landskapets känslighet för klimatförändringar.",
+      "source": "Göteborgs universitet",
+      "url": "https://www.gu.se/geovetenskaper/var-forskning/processer-pa-jordens-yta-landskap-och-ekosystem-i-ett-forandrat-klimat",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

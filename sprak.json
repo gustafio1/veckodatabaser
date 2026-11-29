@@ -2,8 +2,8 @@
   "topic": "Språk",
   "description": "Forskning om språkinlärning, svenskan, språkteknik och flerspråkighet. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 107,
+  "last_updated": "2026-11-29",
+  "item_count": 112,
   "items": [
     {
       "id": "onskvarda-svarigheter-glosinlarning-2026",
@@ -1288,6 +1288,66 @@
       "url": "https://language-data-space.ec.europa.eu/system/files/2024-09/4_KB-labb.pdf",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "konversations-ai-sprakinlarning-skolan-2026",
+      "title": "Konversations-AI kan underlätta språkinlärning i svenska skolor",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "Sverige",
+      "summary": "En studie vid Göteborgs universitet visar att svenska högstadieelever som övat muntlig engelska och andra moderna språk med konversations-AI fått stöd i sin språkutveckling, samtidigt som forskarna betonar att sådana AI-system ännu inte är etablerade i svenska skolor.",
+      "source": "Göteborgs universitet",
+      "url": "https://www.gu.se/nyheter/konversations-ai-underlattar-sprakinlarning-i-skolan",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "sverige-egen-ai-sprakmodell-svenska-2026",
+      "title": "Sverige satsar på en egen AI-språkmodell för svenska",
+      "category": "Språkteknik",
+      "date": "2026-02-23",
+      "location": "Sverige",
+      "summary": "Sverige planerar att utveckla en inhemsk AI-språkmodell anpassad för svenska, med ambitionen att färdigställa huvuddelen av träningen under året, för att minska beroendet av utländska språkmodeller.",
+      "source": "The Star",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/02/23/sweden-to-develop-home-grown-ai-model-in-swedish",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "ai-king-of-babel-sallsynta-sprak-2026",
+      "title": "AI-modeller blir allt bättre på sällsynta och obskyra språk",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "Ny forskning visar att stora språkmodeller snabbt förbättras även för språk med mycket begränsad mängd digitalt textmaterial, vilket forskarna beskriver som ett potentiellt genombrott för flerspråkig AI.",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/a-transformative-moment-research-shows-ai-could-become-the-king-of-babel-as-llms-master-rare-obscure-languages",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "google-atlas-400-sprak-ai-traningsmetod-2026",
+      "title": "Google har tagit fram en metod för att träna AI på över 400 språk",
+      "category": "Språkteknik",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "Googles forskare presenterar en ny träningsmetod, Atlas, som gör det möjligt att bygga fungerande AI-system för mer än 400 språk, vilket kan gynna flerspråkiga användare i länder med många mindre talade språk.",
+      "source": "eWeek",
+      "url": "https://www.eweek.com/de/news/google-atlas-multilingual-ai-training-neuron/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "skanska-ungdomar-ny-dialekt-gu-2026",
+      "title": "Unga formar en ny sorts skånska, visar avhandling",
+      "category": "Forskning",
+      "date": "2026-06-05",
+      "location": "Skåne, Sverige",
+      "summary": "En avhandling vid Göteborgs universitet om gymnasieelever i nordvästra Skåne visar att vissa unga talare använder flera dialektdrag medan andra nästan inga, och lanserar idén om \"den unga skånskan\" som en egen språklig variant.",
+      "source": "Göteborgs universitet",
+      "url": "https://www.gu.se/nyheter/unga-formar-en-ny-sorts-skanska",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

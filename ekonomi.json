@@ -2,8 +2,8 @@
   "topic": "Ekonomi & börs",
   "description": "Forskning om börs, makroekonomi, räntor och hushållens ekonomi. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-22",
-  "item_count": 128,
+  "last_updated": "2026-11-29",
+  "item_count": 134,
   "items": [
     {
       "id": "skuldkvot-mot-aktievardering-debt-equity-spread-2026",
@@ -1540,6 +1540,78 @@
       "url": "https://www.ekonomifakta.se/Fakta/Ekonomi/Hushallens-ekonomi/Hushallens-skulder/",
       "added_on": "2026-11-22",
       "collected_week": "2026-W47"
+    },
+    {
+      "id": "swedbank-outlook-aterhamtning-vaxlar-ned-2026",
+      "title": "Swedbank: svensk återhämtning växlar ned efter stark höst",
+      "category": "Makroekonomi",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Swedbanks konjunkturprognos i november visar att den svenska ekonomin återhämtade sig snabbare än väntat under 2026, men att tillväxttakten nu bedöms mattas av under kommande kvartal.",
+      "source": "Swedbank",
+      "url": "https://www.swedbank.se/om-oss/press/newsroom.details.swedbank-economic-outlook:-svensk-ekonomi-v%C3%A4xlar-ned-efter-stark-%C3%A5terh%C3%A4mtning.DAFFCD5B18DB6FF3.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "nobelpriset-ekonomi-2026-hall-woodford",
+      "title": "Nobelpriset i ekonomi 2026 till forskning om förväntningar och konsumtion",
+      "category": "Forskning",
+      "date": "2026-10-12",
+      "location": "",
+      "summary": "Årets ekonomipris till Alfred Nobels minne gick till Robert E. Hall och Michael Woodford för deras arbete med ny-keynesianska modeller som visar hur hushållens förväntningar om framtida inkomster styr deras konsumtion.",
+      "source": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/uploads/2026/10/popular-economicsciencesprize2026-swedish-1.pdf",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "swedbank-hushallens-ekonomi-forbattras-2027",
+      "title": "Swedbank: hushållens ekonomi ljusnar inför 2027",
+      "category": "Hushåll",
+      "date": "2026-11-13",
+      "location": "",
+      "summary": "Enligt Swedbank stärks hushållens köpkraft under 2027 tack vare sänkt matmoms och lägre barnomsorgsavgifter, men flera tillfälliga skattelättnader som nu upphör kan dämpa effekten på kort sikt.",
+      "source": "Swedbank",
+      "url": "https://www.swedbank.se/om-oss/press/newsroom.details.sm%C3%A5-effekter-av-%C3%B6verg%C3%A5ngsbudgeten-%E2%80%93-men-tidigare-reformer-m%C3%A4rks-i-pl%C3%A5nboken.97D7B8E4796B8E64.html",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "fpr-konsumtionsbenagenhet-inkomstfordelning-2026",
+      "title": "Ny studie: konsumtionsbenägenheten skiljer sig mellan inkomstgrupper",
+      "category": "Forskning",
+      "date": "2026-11-01",
+      "location": "",
+      "summary": "En rapport från Finanspolitiska rådet av Hemlin och Vestman undersöker hur svenska hushåll anpassar sin konsumtion efter inkomstförändringar, och visar att benägenheten att konsumera extra inkomst skiljer sig tydligt mellan inkomstgrupper.",
+      "source": "Finanspolitiska rådet",
+      "url": "https://www.fpr.se/download/18.3d552e5d19e43b781506caf/1779346349940/2026-2%20Hemlin,%20Vestman%20-%20Konsumtionsben%C3%A4genheter%20i%20den%20svenska%20inkomstf%C3%B6rdelningen.pdf",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "scb-kpi-inflation-oktober-0-9-procent-2026",
+      "title": "Inflationen i Sverige föll till 0,9 procent i oktober",
+      "category": "Statistik",
+      "date": "2026-11-05",
+      "location": "",
+      "summary": "Statistiska centralbyrån rapporterar att konsumentprisindex steg med 0,9 procent i årstakt i oktober, en nedgång från septembers 1,1 procent och lägre än vad analytikerna räknat med.",
+      "source": "SCB",
+      "url": "https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/konsumentprisindex-kpi-oktober-2026/",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
+    },
+    {
+      "id": "stockholmsborsen-rekordniva-november-2026",
+      "title": "Storbolagsindexet handlades nära rekordnivå i november",
+      "category": "Börs",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Stockholmsbörsens storbolagsindex OMXS30 handlades i mitten av november nära sin rekordnivå, med gruvbolag och verkstadsaktier bland de som drev uppgången under veckan.",
+      "source": "Placera",
+      "url": "https://www.placera.se/telegram/borsen-storbolagsindexet-handlas-runt-rekordniva-omxs30-1-0-20261110",
+      "added_on": "2026-11-29",
+      "collected_week": "2026-W48"
     }
   ]
 }

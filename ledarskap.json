@@ -2,8 +2,8 @@
   "topic": "Ledarskap – John Maxwell",
   "description": "Ledarskapsprinciper och lärdomar från John C. Maxwell, inklusive De 21 oeftergivliga ledarskapslagarna. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 189,
+  "last_updated": "2026-12-06",
+  "item_count": 198,
   "items": [
     {
       "id": "lockets-lag",
@@ -2272,6 +2272,114 @@
       "url": "https://www.harpercollinsleadership.com/9781400351060/the-resilient-leader",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "karisma-ledaregenskap",
+      "title": "Karisma (Charisma)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: karisma är inte medfödd magnetism utan förmågan att få andra att känna sig värdefulla, och den kan tränas genom att visa genuint intresse för människor man möter.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "kommunikation-ledaregenskap",
+      "title": "Kommunikation (Communication)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: utan förmågan att förenkla budskapet, se publiken och leva som man lär förblir en ledares goda idéer overksamma.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "kompetens-ledaregenskap",
+      "title": "Kompetens (Competence)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: kompetenta ledare visar upp sig genom att dyka upp, hålla sig skärpta, fortsätta förbättra sig och sträva efter excellens varje dag, inte bara prata om det.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "fokus-ledaregenskap",
+      "title": "Fokus (Focus)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: ju högre upp en ledare kommer, desto mer måste hen välja bort för att kunna koncentrera sig på de få saker som verkligen ger resultat.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "relationsformaga-ledaregenskap",
+      "title": "Relationsförmåga (Relationships)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: ledare som förstår, älskar och förknippar sig med människor utan att manipulera dem bygger det förtroende som allt inflytande vilar på.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "tjanarhjarta-ledaregenskap",
+      "title": "Tjänarhjärta (Servanthood)",
+      "category": "Princip",
+      "date": "1999-01-01",
+      "location": "",
+      "summary": "Ur De 21 oumbärliga egenskaperna hos en ledare: sann storhet i ledarskap visar sig genom villigheten att sätta andras bästa före sin egen status, inte genom titel eller position.",
+      "source": "John C. Maxwell, The 21 Indispensable Qualities of a Leader",
+      "url": "https://www.goodreads.com/book/show/183553.The_21_Indispensable_Qualities_of_a_Leader",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "self-improvement-101",
+      "title": "Självutveckling 101 (Self-Improvement 101)",
+      "category": "Bok",
+      "date": "2003-01-01",
+      "location": "",
+      "summary": "Del av Maxwells '101'-serie om att ständigt investera i sin egen tillväxt genom att läsa, reflektera och omsätta nya insikter i konkret handling varje dag.",
+      "source": "John C. Maxwell",
+      "url": "https://www.goodreads.com/search?q=Self-Improvement+101+John+Maxwell",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "success-101",
+      "title": "Framgång 101 (Success 101)",
+      "category": "Bok",
+      "date": "2003-01-01",
+      "location": "",
+      "summary": "Del av Maxwells '101'-serie som omdefinierar framgång som en resa mot sin fulla potential snarare än ett fast mål, och ger korta principer för att mäta sin egen utveckling längs vägen.",
+      "source": "John C. Maxwell",
+      "url": "https://www.goodreads.com/search?q=Success+101+John+Maxwell",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "teamwork-101",
+      "title": "Lagarbete 101 (Teamwork 101)",
+      "category": "Bok",
+      "date": "2003-01-01",
+      "location": "",
+      "summary": "Del av Maxwells '101'-serie med en kortfattad introduktion till varför inget betydelsefullt uppnås ensam, och hur man bygger de första grundstenarna i ett fungerande team.",
+      "source": "John C. Maxwell",
+      "url": "https://www.goodreads.com/search?q=Teamwork+101+John+Maxwell",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Psykologi – Vänskap",
   "description": "Ny forskning och insikter om vänskap, relationer och social anknytning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 163,
+  "last_updated": "2026-12-06",
+  "item_count": 169,
   "items": [
     {
       "id": "vanskap-folkhalsotillgang-2026",
@@ -1960,6 +1960,78 @@
       "url": "https://www.scientificamerican.com/podcast/episode/the-science-of-friendship-and-loneliness/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "positiva-drag-viktigare-an-likhet-vanskap-2026",
+      "title": "Positiva personlighetsdrag spår vänskapsnöjdhet bättre än likhet",
+      "category": "Vänskap",
+      "date": "2026-07-15",
+      "location": "",
+      "summary": "En studie med 1484 deltagare visar att vänner tenderar att vara något lika varandra i personlighet, men det är graden av positiva drag – inte likheten i sig – som avgör hur nöjda man är med vänskapen. Deltagarna överskattade också hur lika de och deras vänner faktiskt var.",
+      "source": "PsyPost / Social Psychological and Personality Science",
+      "url": "https://www.psypost.org/new-psychology-study-challenges-a-major-assumption-about-why-we-bond-with-our-friends/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "vanskap-som-forsakring-riskdelning-2026",
+      "title": "Vänskap fungerar mer som försäkring än som en kontobok av tjänster",
+      "category": "Vänskap",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "Forskare vid The Human Generosity Project menar att nära vänskap fungerar som riskdelning – ett skyddsnät som aktiveras när man verkligen behöver hjälp – snarare än ett system där tjänst ska vägas mot tjänst. Modellen utmanar den klassiska teorin om socialt utbyte.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/beyond-transactions-what-new-psychology-research-reveals-about-true-friendship/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "konsskillnad-vanskap-drivs-av-vita-man-2026",
+      "title": "Vänskapsklyftan mellan könen drivs främst av vita män, inte alla grupper",
+      "category": "Vänskap",
+      "date": "2026-05-02",
+      "location": "",
+      "summary": "En studie i Sex Roles med 1765 deltagare visar att det är framför allt vita män som rapporterar mindre emotionell närhet till vänner än vita kvinnor – svarta och latinamerikanska män och kvinnor skilde sig betydligt mindre åt. Skillnaden kvarstod även när man tog hänsyn till hur ofta och om vad man pratade med sina vänner.",
+      "source": "PsyPost / Sex Roles",
+      "url": "https://www.psypost.org/the-gender-friendship-gap-is-driven-primarily-by-white-men-not-a-universal-difference-across-groups/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "queer-van-delad-identitet-livstillfredsstallelse-2026",
+      "title": "Vänner med samma hbtq-identitet höjer livstillfredsställelse – men bilden är nyanserad",
+      "category": "Vänskap",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "Forskare vid Michigan State University och University of Kentucky fann att hbtq-personer med minst en vän som delar deras sexuella identitet rapporterar högre livstillfredsställelse och något mindre ensamhet. Vänner med en liknande men inte identisk identitet gav också högre tillfredsställelse, men samtidigt högre ensamhet – vänskap för hbtq-personer ger alltså både vinster och baksidor.",
+      "source": "LGBTQ+ Family",
+      "url": "https://msutoday.msu.edu/news/2025/msu-study-friendships-between-queer-people-can-improve-well-being-but-there-is-nuance",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "manga-vanner-anda-ensam-stabilitet-2026",
+      "title": "Många vänner räcker inte – stabilitet och trygghet i vardagen väger tyngre mot ensamhet",
+      "category": "Vänskap",
+      "date": "2026-10-20",
+      "location": "",
+      "summary": "En studie på nästan 5000 amerikaner visar att unga vuxna med stora vänskapsnätverk ändå kan känna sig ensamma, eftersom de saknar stabilitet och trygghet i vardagen. Uppskjutna livsmilstolpar som eget boende, giftermål eller familjebildning verkar försvaga känslan av tillhörighet, trots att vännerna firar framgångarna tillsammans med dem.",
+      "source": "Dagens PS / Earth.com",
+      "url": "https://www.dagensps.se/halsa/ny-forskning-manga-vanner-anda-ensam/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "onskade-vanner-sallan-verkliga-vanner-2026",
+      "title": "Unga vill bli vän med de populära – men bara 5 procent av önskade vänskaper besvaras",
+      "category": "Vänskap",
+      "date": "2026-07-23",
+      "location": "",
+      "summary": "En studie i Journal of Social and Personal Relationships visar att unga tonåringar ofta vill bli vänner med populära och attraktiva klasskamrater, men att dessa önskade vänskaper sällan blir verklighet – bara ungefär 5 procent besvarades. Skälet verkar vara att de redan har mer gemensamt med sina befintliga vänner än med de önskade.",
+      "source": "PsyPost / Journal of Social and Personal Relationships",
+      "url": "https://www.psypost.org/new-research-reveals-friends-students-want-versus-the-friends-they-actually-make/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

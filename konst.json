@@ -2,8 +2,8 @@
   "topic": "Konst & design",
   "description": "Konstutställningar, design, arkitektur, auktioner och konstvärlden. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 129,
+  "last_updated": "2026-12-06",
+  "item_count": 134,
   "items": [
     {
       "id": "moderna-museet-nisabas-hus-maleri-2026",
@@ -1552,6 +1552,66 @@
       "url": "https://www.dezeen.com/2026/09/08/daniel-libeskind-2026-praemium-imperiale-architecture-news/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "bukowskis-important-winter-sale-2026",
+      "title": "Bukowskis vinterauktion med Chagall, Warhol och Munch",
+      "category": "Auktion",
+      "date": "2026-12-09",
+      "location": "Stockholm",
+      "summary": "Bukowskis håller sin stora vinterauktion \"Important Winter Sale\" den 9–11 december med internationell konst av bland andra Marc Chagall, Andy Warhol, Lucio Fontana och grafik av Edvard Munch. Förhandsvisning hölls i Berzelii Park innan auktionen flyttade till Arsenalsgatan.",
+      "source": "Bukowskis/TT",
+      "url": "https://via.tt.se/pressmeddelande/4654050/det-basta-av-det-basta-pa-important-winter-sale?publisherId=3236798",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sigtuna-arkitekturpris-studiokyrka-2026",
+      "title": "Sigtunas arkitekturpris 2026 till tillbyggd studiokyrka",
+      "category": "Arkitektur",
+      "date": "2026-11-24",
+      "location": "Sigtuna",
+      "summary": "Sigtuna kommuns arkitekturpris 2026 gick till tillbyggnaden av Olov Hartmans studiokyrka, som stod över konkurrenten Orionparken i Steninge. Priset delades ut vid en ceremoni invid Mariakyrkan i Sigtuna stad.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4648998/vinnaren-av-arkitekturpriset-2026-ar-utsedd?lang=sv",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sveriges-arkitekter-nytt-avtal-priser-2026",
+      "title": "Sveriges Arkitekter säkrar prisverksamheten efter pausår",
+      "category": "Nyhet",
+      "date": "2026-11-20",
+      "location": "",
+      "summary": "Efter ett pausår 2026 har Sveriges Arkitekter ingått ett nytt samarbetsavtal med Structorstiftelsen som tryggar finansieringen av arkitekturpriserna, däribland Kasper Salin-priset och Guldstolen, för flera år framöver. Prisutdelningarna väntas återupptas hösten 2027.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4563197/nytt-avtal-sakrar-sveriges-arkitekters-priser",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "skovde-konstmuseum-next-generation-2026",
+      "title": "Nordiskt samarbete bakom \"Next Generation\" på Skövde Konstmuseum",
+      "category": "Utställning",
+      "date": "2026-12-12",
+      "location": "Skövde",
+      "summary": "Skövde Konstmuseum öppnar den 12 december utställningen \"Next Generation\", byggd på ett nordiskt samarbete mellan konstakademier och konstinstitutioner i Norge, Danmark och Sverige. Utställningen visar ung samtidskonst och pågår till 14 februari 2027.",
+      "source": "Västsverige.com",
+      "url": "https://www.vastsverige.com/skovde/evenemang/vernissage-next-generation/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cedric-fauq-curator-moderna-museet-2026",
+      "title": "Cédric Fauq ny curator för internationell samtidskonst på Moderna Museet",
+      "category": "Nyhet",
+      "date": "2026-12-01",
+      "location": "Stockholm",
+      "summary": "Moderna Museet har utsett Cédric Fauq till ny curator för internationell samtidskonst, med tillträde den 1 december 2026. Fauq är sedan tidigare känd för curatorarbete på internationella biennaler och förväntas sätta sin prägel på museets kommande samtidskonstprogram.",
+      "source": "e-flux",
+      "url": "https://www.e-flux.com/announcements/6788177/c-dric-fauq-appointed-curator-of-contemporary-international-art",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

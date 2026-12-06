@@ -2,8 +2,8 @@
   "topic": "Film & TV",
   "description": "Biopremiärer, streaming, TV-serier, svensk film och filmfestivaler. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 134,
+  "last_updated": "2026-12-06",
+  "item_count": 139,
   "items": [
     {
       "id": "sju-biopremiarer-juli-2026",
@@ -1612,6 +1612,66 @@
       "url": "https://www.moviezine.se/nyheter/kevlarsjal-bland-3-svenska-filmer-som-vann-pris-i-lubeck",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "bron-alla-sasonger-viaplay-2026",
+      "title": "\"Bron\" tillbaka på Viaplay – alla fyra säsonger samlade",
+      "category": "Streaming",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Samtliga 38 avsnitt av den hyllade dansk-svenska kriminalserien Bron, som ursprungligen sändes 2011–2018, finns nu samlade på Viaplay. Succén med Saga Norén väntas locka en ny generation tittare inför julhelgerna.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/bron-viaplay-8-december-2026/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "viaplay-december-2026-100-filmer-julpremiarer",
+      "title": "Viaplay fyller december med över 100 filmer inför julen",
+      "category": "Streaming",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Viaplay laddar upp med ett stort julutbud i december, bland annat James Bond-samlingen och flera klassiska julfilmer tillsammans med nya serier. Satsningen är en av tjänstens största inför julhelgerna.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/kommande-filmer-serier-viaplay-sverige-december-2026",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "linda-mutawi-producers-on-the-move-2026",
+      "title": "Svensk producent representerar Sverige i Producers on the Move 2026",
+      "category": "Branschnyhet",
+      "date": "2026-12-02",
+      "location": "Stockholm",
+      "summary": "Linda Mutawi, grundare av produktionsbolaget Fikra, har utsetts av Svenska Filminstitutet att representera Sverige i det europeiska nätverksprogrammet Producers on the Move 2026, som samlar lovande producenter inför filmfestivalen i Cannes.",
+      "source": "Svenska Filminstitutet",
+      "url": "https://www.mynewsdesk.com/svenska-filminstitutet/pressreleases/linda-mutawi-named-producer-on-the-move-3445716",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cliff-booth-netflix-fincher-tarantino-premiar-2026",
+      "title": "Tarantino och Finchers Hollywood-uppföljare \"Cliff Booth\" till Netflix i jul",
+      "category": "Streaming",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "Efter två veckors exklusiv biopremiär i Imax från 25 november har David Finchers uppföljare till \"Once Upon a Time in Hollywood\", med Brad Pitt tillbaka som Cliff Booth, premiär på Netflix den 23 december. Filmen bygger på ett manus av Quentin Tarantino och blir Finchers sista film inom det nuvarande Netflix-avtalet.",
+      "source": "Moviezine",
+      "url": "https://www.netflix.com/tudum/articles/david-fincher-new-film-release-date",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "stockholms-filmfestival-2026-vinnare-chronovisor-club-kid",
+      "title": "\"Chronovisor\" och \"Club Kid\" vann på Stockholms filmfestival 2026",
+      "category": "Pris",
+      "date": "2026-11-22",
+      "location": "Stockholm",
+      "summary": "När Stockholms filmfestival avslutades i november tog neo-noir-thrillern \"Chronovisor\" hem priset för bästa film, medan queera familjedramat \"Club Kid\" belönades i en annan kategori. Festivalens 37:e upplaga bjöd på över 130 filmpremiärer.",
+      "source": "Screen Daily",
+      "url": "https://www.screendaily.com/news/chronovisor-jordan-firstman-among-winners-at-stockholm-film-festival/5222718.article",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

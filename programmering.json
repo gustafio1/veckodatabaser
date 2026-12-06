@@ -2,8 +2,8 @@
   "topic": "Programmering",
   "description": "Nyheter för utvecklare: språk, ramverk, verktyg, AI-kodning och öppen källkod. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 138,
+  "last_updated": "2026-12-06",
+  "item_count": 143,
   "items": [
     {
       "id": "typescript-7-nativ-kompilator-2026",
@@ -1660,6 +1660,66 @@
       "url": "https://code.visualstudio.com/updates/v1_148",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "claude-code-2-1-334-release-2026-12",
+      "title": "Claude Code 2.1.334 släpps med nytt hook-event och skills från MCP-servrar",
+      "category": "AI-kodning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Anthropics kodningsverktyg Claude Code fick version 2.1.334 med över 280 ändringar, bland annat ett nytt hook-event och stöd för att hämta skills direkt från MCP-servrar. Uppdateringen ändrar även när automatisk kontextkomprimering triggas för modeller med miljontokensfönster.",
+      "source": "Anthropic / VentureBeat",
+      "url": "https://code.claude.com/docs/en/changelog",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "react-native-0-88-lansering-2026-10",
+      "title": "React Native 0.88 byter till webbaserad händelsehantering utan brytande ändringar",
+      "category": "Ramverk",
+      "date": "2026-10-19",
+      "location": "",
+      "summary": "React Native 0.88 inför W3C:s EventTarget-API som standard för händelsehantering och lägger till stöd för variabla typsnitt samt iOS SceneDelegate. Uppgraderingen från version 0.87 kräver inga kodändringar enligt utvecklarteamet.",
+      "source": "React Native Blog",
+      "url": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sveltekit-3-stabil-lansering-2026-10",
+      "title": "SvelteKit 3 lanseras stabilt med enklare konfiguration",
+      "category": "Ramverk",
+      "date": "2026-10-01",
+      "location": "",
+      "summary": "Svelteteamet har släppt den stabila versionen av SvelteKit 3, som flyttar konfigurationen från svelte.config.js till Vite-konfigurationen och kräver Vite 8 samt Svelte 5. En migreringskommando (sv migrate) hjälper utvecklare att uppgradera befintliga projekt.",
+      "source": "Netlify Changelog",
+      "url": "https://www.netlify.com/changelog/2026-10-01-sveltekit-3/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "stack-overflow-developer-survey-2026-resultat",
+      "title": "Stack Overflows utvecklarundersökning 2026: två tredjedelar använder AI-kodningsverktyg dagligen",
+      "category": "Nyhet",
+      "date": "2026-10-06",
+      "location": "",
+      "summary": "Årets stora utvecklarundersökning visar att 66 procent av de svarande använder AI-assistenter eller agenter för kodning, och att tre fjärdedelar av dem gör det dagligen. Samtidigt säger nästan hälften att de bara litar på AI:ns svar när de lätt kan verifiera dem själva.",
+      "source": "Stack Overflow Blog",
+      "url": "https://stackoverflow.blog/2026/10/06/the-results-of-the-2026-developer-survey-are-here/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "go-1-28-funktionsfrys-2026-11",
+      "title": "Go 1.28 går in i funktionsfrys inför vinterns release",
+      "category": "Språk",
+      "date": "2026-11-25",
+      "location": "",
+      "summary": "Nästa stora version av Go-språket har enligt utvecklarrapporter nått funktionsfrys, med en första release candidate väntad i december och den slutgiltiga lanseringen i februari 2027. Bland nyheterna nämns strängare typkonverteringar och en ny minnesprofileringstyp.",
+      "source": "BestHub (Go-förhandstitt)",
+      "url": "https://www.besthub.dev/articles/go-1-28-preview-language-simplifications-memory-profiling-and-new-standard-library-tools-fdcef311ac34",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Golf",
   "description": "Majors och tourtävlingar, svenska golfare, tävlingar och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 129,
+  "last_updated": "2026-12-06",
+  "item_count": 135,
   "items": [
     {
       "id": "ryan-fox-vinner-the-open-royal-birkdale-2026",
@@ -1540,6 +1540,78 @@
       "url": "https://www.pgatour.com/article/news/daily-wrapup/2026/11/01/round-4-recap-vidantaworld-mexico-open-vidanta-vallarta-scores-leaderboard-results-tom-kim-blades-brown-ben-griffin",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "stenson-debut-world-champions-cup-2026",
+      "title": "Henrik Stenson gjorde debut när Europa tog ledningen i World Champions Cup",
+      "category": "Seniortour",
+      "date": "2026-12-04",
+      "location": "Clearwater, Florida, USA",
+      "summary": "Henrik Stenson spelade sin första Skechers World Champions Cup och hjälpte tillsammans med Alex Cejka och Soren Kjeldsen Team Europa till en ledning på fyra och ett halvt poäng efter första tävlingsdagen på Feather Sound Country Club. Jesper Parnevik fanns också med i den europeiska truppen, men i rollen som assisterande lagkapten åt Darren Clarke.",
+      "source": "Field Level Media / PGA Tour Champions",
+      "url": "https://fieldlevelmedia.com/champions_tour/europe-leads-us-in-last-after-day-1-of-skechers-world-champions-cup/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "nedbank-golf-challenge-svenskar-field-2026",
+      "title": "Lagergren och Lindberg i stjärnspäckat fält när Nedbank Golf Challenge avgjordes",
+      "category": "DP World Tour",
+      "date": "2026-12-03",
+      "location": "Sun City, Sydafrika",
+      "summary": "Joakim Lagergren och Mikael Lindberg var de två svenska namnen i fältet när DP World Tour spelade Nedbank Golf Challenge i honour of Gary Player på Gary Player Country Club, i ett 66 man stort startfält utan cut som bland annat inkluderade Wyndham Clark, Justin Rose och Bryson DeChambeau. Lagergren låg efter inledande rundan bland de bästa tio, medan Lindberg startade med en rond på 71 slag.",
+      "source": "The Golf News Net / hurbra.se",
+      "url": "https://thegolfnewsnet.com/golfnewsnetteam/2026/11/28/2026-nedbank-golf-challenge-field-dp-world-tour-players-rankings-145738/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "tiger-woods-ny-caddie-lacava-jr-2026",
+      "title": "Joe LaCava Jr tog över bagen när Tiger Woods gjorde comeback",
+      "category": "PGA Tour",
+      "date": "2026-12-03",
+      "location": "Albany, Bahamas",
+      "summary": "Inför sin tävlingscomeback vid Hero World Challenge, sin första start sedan Royal Troon för två och ett halvt år sedan, valde Tiger Woods att låta Joe LaCava Jr bära bagen. Han är son till Joe LaCava, som caddiade för Woods mellan 2011 och 2023, vilket gav veckans comeback en extra symbolisk twist.",
+      "source": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/tiger-woods-turns-to-son-of-former-full-time-caddie-for-comeback-at-hero-world-challenge",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "australian-open-niemann-ledning-kingston-heath-2026",
+      "title": "Niemann tog ledningen in i slutrundan av Australian Open med Norén i fältet",
+      "category": "DP World Tour",
+      "date": "2026-12-05",
+      "location": "Kingston Heath, Melbourne, Australien",
+      "summary": "Joaquin Niemann gick in i söndagens avslutande runda av Capital.com Australian Open på Kingston Heath Golf Club med en slags ledning, i ett fält som bland andra inkluderade Rory McIlroy, Adam Scott, Cameron Smith och svensken Alex Norén. Tävlingen gav även i år en plats i nästa års Masters till vinnaren.",
+      "source": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/australian-open-2026-tee-times-round-three",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cobra-callaway-3d-printade-titandrivers-usga-2026",
+      "title": "Cobras och Callaways 3D-printade titandrivers godkända av USGA",
+      "category": "Utrustning",
+      "date": "2026-11-30",
+      "location": "",
+      "summary": "Cobras nya SVT-familj, med fyra modeller som alla har ett 3D-printat titanslagyta, hamnade på USGA:s godkända klubblista i slutet av november och väntas lanseras i butik i januari 2027. Samtidigt dök flera av Callaways nya Quantum 2-drivers upp på samma lista, vilket gör 3D-printad titanteknik till en av golfutrustningens stora trender inför säsongen 2027.",
+      "source": "Golf Digest / MyGolfSpy",
+      "url": "https://www.golfdigest.com/story/3d-printed-drivers-callaway-quantum-2-cobra-svt-usga-conforming-list",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "johanna-kulti-idrottschef-sgf-2026",
+      "title": "Johanna Kulti blir ny idrottschef på Svenska Golfförbundet",
+      "category": "Förbundsnytt",
+      "date": "2026-11-09",
+      "location": "Sverige",
+      "summary": "Svenska Golfförbundet har efter en rekryteringsprocess med hjälp av rekryteringsfirman Needo utsett 41-åriga Johanna Kulti till ny idrottschef, en roll med övergripande ansvar för förbundets idrottsavdelning med femton medarbetare. Kulti kommer närmast från en tjänst som klubbchef på Djursholms Golfklubb och tillträder sin nya tjänst under 2027, samtidigt som nuvarande idrottschefen Marcus Norman tar över som generalsekreterare.",
+      "source": "TT / Svenska Golfförbundet",
+      "url": "https://via.tt.se/pressmeddelande/4633754/johanna-kulti-blir-ny-idrottschef-pa-svenska-golfforbundet?publisherId=3237066",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "description": "Ny forskning inom fysik, medicin, biologi, klimat och nya upptäckter. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-12-06",
-  "item_count": 179,
+  "item_count": 178,
   "items": [
     {
       "id": "kvantljud-kommunikation-2026",
@@ -2042,18 +2042,6 @@
       "summary": "Ett forskarlag från Utrecht, Leiden och München visar i en studie i Science att den elektronparbildning som krävs för supraledning kan finnas kvar vid rumstemperatur, även om fullständig supraledning ännu inte uppnåtts. Fasökänslighet pekas ut som nästa stora hinder.",
       "source": "SciTechDaily",
       "url": "https://scitechdaily.com/scientists-just-found-a-key-ingredient-for-superconductivity-at-room-temperature/",
-      "added_on": "2026-12-06",
-      "collected_week": "2026-W49"
-    },
-    {
-      "id": "tyskland-forhistoria-migration-dna-studie-2026-12",
-      "title": "DNA-studie spårar förhistoriska migrationer genom Tyskland",
-      "category": "Arkeologi",
-      "date": "2026-12-03",
-      "location": "Tyskland",
-      "summary": "Genetiska analyser av gamla skelettfynd kartlägger hur olika befolkningsgrupper rörde sig och blandades i det som i dag är Tyskland under förhistorisk tid, och ger nya ledtrådar om kontakter mellan tidens samhällen.",
-      "source": "Archaeology Magazine",
-      "url": "https://archaeology.org/news/131016-germany-prehistory-migration-dna",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
     },

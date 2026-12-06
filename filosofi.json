@@ -2,8 +2,8 @@
   "topic": "Filosofi",
   "description": "Nya filosofiböcker, debatt, forskning, evenemang och klassiker i nytt ljus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 123,
+  "last_updated": "2026-12-06",
+  "item_count": 130,
   "items": [
     {
       "id": "routledge-basta-filosofibockerna-2026",
@@ -1480,6 +1480,90 @@
       "url": "https://www.hachette.co.uk/titles/tania-lombrozo/why-we-ask-why/9781035419180/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "thomas-nagel-berggruen-priset-2026",
+      "title": "Thomas Nagel tilldelas Berggruenpriset 2026",
+      "category": "Pris",
+      "date": "2026-11-17",
+      "location": "",
+      "summary": "Berggruen Institute har utsett den amerikanske filosofen Thomas Nagel till årets mottagare av det miljondollarstora Berggruenpriset för filosofi och kultur. Nagel, professor emeritus vid New York University, har främst uppmärksammats för sitt arbete om medvetande, subjektivitet och objektivitetens gränser.",
+      "source": "Daily Nous / Berggruen Institute",
+      "url": "https://dailynous.com/2026/11/17/nagel-wins-berggruen-prize/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "anthropic-medvetande-argument-kritik",
+      "title": "Framstående filosof avvisar Anthropics argument om AI-medvetande",
+      "category": "Debatt",
+      "date": "2026-11-23",
+      "location": "",
+      "summary": "En framstående filosof ifrågasätter i en ny intervju det resonemang för möjlig maskinmedvetande som AI-företaget Anthropic fört fram, och menar att argumentet inte håller filosofiskt. Diskussionen illustrerar hur omtvistat det fortfarande är att avgöra medvetandefrågor hos dagens språkmodeller.",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/11/23/1149569/a-legendary-philosopher-isnt-buying-anthropics-consciousness-argument/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "varldsfilosofidagen-2026-unesco",
+      "title": "Unesco uppmärksammade Världsfilosofidagen med tema om samexistens i kristider",
+      "category": "Evenemang",
+      "date": "2026-11-19",
+      "location": "Paris, Frankrike",
+      "summary": "Unesco firade Världsfilosofidagen den 19 november under temat hur mänskligheten kan samexistera i en värld full av kriser, med fokus på migration, klimat, AI och hälsa. Högtidlighållandet ägde rum vid Unescos högkvarter i Paris med deltagare från filosofivärlden över hela världen.",
+      "source": "Daily Nous / Unesco",
+      "url": "https://dailynous.com/2026/10/26/reminder-world-philosophy-day-coming-up-next-month/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sep-ny-artikel-epistemisk-slutenhet",
+      "title": "Stanford Encyclopedia of Philosophy publicerar helt ny artikel om epistemisk slutenhet",
+      "category": "Forskning",
+      "date": "2026-11-04",
+      "location": "",
+      "summary": "Filosofen Marc Alspector-Kelly har skrivit en helt ny artikel om epistemisk slutenhet (epistemic closure) till det ledande referensverket Stanford Encyclopedia of Philosophy, vilken ersätter den tidigare texten om ämnet. Artikeln går igenom principens roll inom kunskapsteori och i debatten om skepticism.",
+      "source": "Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/closure-epistemic/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "fontaine-platons-forsvarstal-ny-oversattning",
+      "title": "Ny översättning parar Platons försvarstal med antik satir om yttrandefrihet",
+      "category": "Bok",
+      "date": "2026-11-24",
+      "location": "",
+      "summary": "Klassicisten Michael Fontaine har gjort en nyöversättning av Sokrates försvarstal i Platons dialog och ställer den bredvid Lukianos satiriska text om att tala fritt, utgiven som \"How to Speak Freely\" av Princeton University Press. Sammanställningen sätter antika resonemang om yttrandefrihet och civilkurage i ett samtida ljus.",
+      "source": "Princeton University Press",
+      "url": "https://press.princeton.edu/books/hardcover/9780691271460/how-to-speak-freely",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "al-rodhan-bokpris-2026-longlist",
+      "title": "Longlist presenterad för filosofipriset Nayef Al-Rodhan 2026",
+      "category": "Nyhet",
+      "date": "2026-11-01",
+      "location": "London, Storbritannien",
+      "summary": "Royal Institute of Philosophy har offentliggjort longlisten för 2026 års upplaga av Nayef Al-Rodhan-priset, som belönar filosofisk forskning som överskrider traditionella disciplingränser. Prissumman är 20 000 pund, och fjolårets vinnare var Jonathan Birch för en bok om kännande varelsers moraliska gränser.",
+      "source": "Royal Institute of Philosophy",
+      "url": "https://royalinstitutephilosophy.org/news/nayef-al-rodhan-book-prize-transdisciplinary-philosophy-2026/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "centrone-pythagoreanism-plato-studier",
+      "title": "Nya samlade studier belyser pythagoreismens inflytande på Platon",
+      "category": "Bok",
+      "date": "2026-11-30",
+      "location": "",
+      "summary": "Filosofihistorikern Bruno Centrone samlar tio av sina egna uppsatser om kopplingen mellan pythagoreism och Platons filosofi i en ny volym från Cambridge University Press. Boken spänner från Platons metafysik och etik till senare pythagoreiska skrifter, och ger ett forskningsöverblick över ett ämne som länge varit nischat.",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/us/node/10651",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

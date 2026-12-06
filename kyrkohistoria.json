@@ -2,8 +2,8 @@
   "topic": "Kyrkohistoria",
   "description": "Kyrkohistorisk forskning, jubileer, kristen arkeologi, böcker och kulturarv. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 118,
+  "last_updated": "2026-12-06",
+  "item_count": 127,
   "items": [
     {
       "id": "iznik-nicaeakyrkans-lamningar-utgravda-2026",
@@ -1420,6 +1420,114 @@
       "url": "https://mycharisma.com/news/archaeological-site-with-christian-mosaic-to-replace-israeli-prison/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "georgien-1700-ar-kristendom",
+      "title": "Georgien avslutar storskaligt jubileumsår för 1700 år av kristendom",
+      "category": "Jubileum",
+      "date": "2026-10-14",
+      "location": "Tbilisi, Georgien",
+      "summary": "Under hösten 2026 kulminerade Georgiens statsfinansierade jubileumsprogram till minne av att landet för 1700 år sedan gjorde kristendomen till statsreligion, med regeringen och patriarkatet gemensamt arrangerande symposier, utställningar och ett minnesmynt från centralbanken.",
+      "source": "Orthodox Times",
+      "url": "https://orthodoxtimes.com/government-and-patriarchate-of-georgia-gathers-for-1700th-anniversary-of-christianity/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "nicaea-kyrka-iznik-funnen",
+      "title": "Forskare tror sig ha lokaliserat den kyrka där mötet i Nicaea år 325 hölls",
+      "category": "Arkeologi",
+      "date": "2026-08-10",
+      "location": "İznik (antika Nicaea), Turkiet",
+      "summary": "Ett internationellt grävteam i det forna Nicaea menar sig ha funnit grunden till en mindre kyrka under den redan kända basilikan, och utgrävningsledaren Mustafa Şahin hävdar att det var just denna byggnad som var skådeplats för det första ekumeniska konciliet.",
+      "source": "KTVU / Fox News",
+      "url": "https://www.ktvu.com/news/archaeologists-unearth-secret-church-tied-council-nicaea-christianitys-defining-moment",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "oderzo-basilika-fisktorg",
+      "title": "Tidigkristen basilika med mosaikgolv grävs fram under forna fisktorget i Oderzo",
+      "category": "Fynd",
+      "date": "2026-07-15",
+      "location": "Oderzo, Italien",
+      "summary": "Vid en förundersökning inför ett bostadsbygge i Veneto har arkeologer blottlagt en storskalig basilika med tre skepp, gravar och färgsprakande mosaikgolv, ett fynd som kan vara det äldsta kända kristna gudstjänstrummet i den antika staden Opitergium.",
+      "source": "HeritageDaily",
+      "url": "https://www.heritagedaily.com/2026/07/ancient-basilica-found-beneath-former-fish-market/158508",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "dakhla-bysantinsk-kristen-stad",
+      "title": "Bortglömd bysantinsk kristen stad grävs fram i Egyptens västra öken",
+      "category": "Arkeologi",
+      "date": "2026-07-07",
+      "location": "Dakhlaoasen, Egypten",
+      "summary": "I Ain al-Sabil i Dakhlaoasen har egyptiska myndigheter blottlagt en fjärde-århundradesstad med kyrka, bostäder och en diakons residens, tillsammans med guld- och bronsmynt präglade med bysantinska kejsare och koptiska skriftfynd som vittnar om ett blomstrande kristet samhälle.",
+      "source": "Archaeology Magazine (Archaeological Institute of America)",
+      "url": "https://archaeology.org/news/2026/07/07/byzantine-city-uncovered-in-egypts-dakhleh-oasis/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sankt-clara-kloster-roskilde",
+      "title": "Länge förlorat nunnekloster från 1200-talet kartlagt under fotbollsplan i Roskilde",
+      "category": "Arkeologi",
+      "date": "2026-08-14",
+      "location": "Roskilde, Danmark",
+      "summary": "Inför bygget av ett underjordiskt parkeringsgarage har georadarundersökningar avslöjat välbevarade murar, kyrka och korsgång från Sankt Clara kloster, grundat 1256 för klarissorden, som länge antogs vara helt utplånat.",
+      "source": "ArchaeologyMag",
+      "url": "https://archaeologymag.com/2026/08/medieval-monastery-beneath-danish-sports-field/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "kronobacks-klosterruin-rapport",
+      "title": "Ny rapport om amatörarkeologernas undersökningar vid Kronobäcks klosterruin",
+      "category": "Kulturarv",
+      "date": "2026-08-01",
+      "location": "Kalmar län, Sverige",
+      "summary": "Kalmar läns museum har publicerat en rapport om de ideella utgrävningar som klosterruinens vänförening bekostat och genomfört vid Kronobäck, där man under en kort fältsäsong blottlagt konturerna av en källare till en av klosterbyggnaderna.",
+      "source": "Kalmar läns museum",
+      "url": "https://kalmarlansmuseum.se/wp-content/uploads/2026/08/25_46-Kronobacks-klosterruin-2025-Rapport-webb-v2.pdf",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "reading-the-reformation-purvis",
+      "title": "Ny bok kartlägger reformationens osynliga hantverkare: skrivare, kopister och tryckare",
+      "category": "Bok",
+      "date": "2026-11-03",
+      "location": "",
+      "summary": "Kyrkohistorikern Zachary Purvis undersöker i boken \"Reading the Reformation\" hur anonyma avskrivare, annotatörer och boktryckare formade spridningen av reformatorernas texter, och lyfter fram det praktiska bokhantverk som ofta skuggas av berättelsen om själva tryckpressen.",
+      "source": "Baker Academic",
+      "url": "https://bakerpublishinggroup.com/books/reading-the-reformation/422391",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "richard-rolle-manuskript-skolbibliotek",
+      "title": "Unikt manuskript av medeltidsengelsk mystiker identifierat i skolbibliotek",
+      "category": "Fynd",
+      "date": "2026-02-15",
+      "location": "Storbritannien",
+      "summary": "Ett 700 år gammalt handskrivet verk som förvarats i en engelsk skolas bibliotek har bekräftats vara den enda kompletta avskriften av ett betydelsefullt andligt verk av Richard Rolle, en av medeltidens mest inflytelserika engelska kristna författare.",
+      "source": "Arkeonews",
+      "url": "https://arkeonews.net/unique-700-year-old-manuscript-by-medieval-englands-most-influential-christian-writer-found-in-school-library/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "nicholas-love-manuskript-brighton-yale",
+      "title": "Förlorade sidor ur medeltida bästsäljare om Jesu liv kopplade till Yale-handskrift",
+      "category": "Forskning",
+      "date": "2026-09-01",
+      "location": "Brighton, Storbritannien",
+      "summary": "Forskare vid Sussex och Cambridge har visat att sex lösa pergamentblad i arkivet The Keep i Brighton ursprungligen hörde till samma handskrift av Nicholas Loves \"Mirror of the Blessed Life of Jesus Christ\" som idag förvaras vid Yale, en upptäckt publicerad i tidskriften Notes and Queries.",
+      "source": "University of Sussex",
+      "url": "https://www.sussex.ac.uk/broadcast/read/71276",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

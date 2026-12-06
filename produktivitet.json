@@ -2,8 +2,8 @@
   "topic": "Produktivitet",
   "description": "Produktivitetsmetoder, verktyg, forskning om fokus, arbetsliv och AI. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 117,
+  "last_updated": "2026-12-06",
+  "item_count": 122,
   "items": [
     {
       "id": "fyradagarsvecka-bevisen-vaxer-2026",
@@ -1408,6 +1408,66 @@
       "url": "https://www.uctoday.com/productivity-automation/ai-productivity-reports-2026/",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "gallup-ai-produktivitet-individniva-2026",
+      "title": "Gallup: AI ger produktivitetslyft, men bara på individnivå",
+      "category": "Forskning",
+      "date": "2026-05-20",
+      "location": "",
+      "summary": "65 procent av anställda på arbetsplatser som infört AI upplever ett positivt produktivitetslyft, men Gallup konstaterar att vinsterna hittills stannar vid enskilda uppgifter snarare än hela arbetsflöden. Bara 36 procent upplever att cheferna aktivt stöttar AI-användningen.",
+      "source": "Gallup",
+      "url": "https://www.gallup.com/workplace/713063/ai-workplace-productivity.aspx",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "activtrak-fragmenterat-fokus-ai-anvandare-2026",
+      "title": "Flitiga AI-användare har kortare fokuspass och byter app oftare",
+      "category": "Forskning",
+      "date": "2026-11-01",
+      "location": "",
+      "summary": "Ny data från ActivTrak visar att medarbetare som använder AI mest har omkring 22 procent kortare sammanhängande fokustid än lågintensiva användare, och växlar mellan appar betydligt oftare. Resultatet går på tvärs mot tidigare rapporter om att AI gör jobbet smidigare.",
+      "source": "HR Executive / ActivTrak",
+      "url": "https://hrexecutive.com/focus-time-hit-a-three-year-low-the-hidden-costs-of-your-workplace-ai-rollout/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "ai-botsitting-halverar-tidsvinst-2026",
+      "title": "\"Botsitting\" äter upp mer än halva tidsvinsten från AI",
+      "category": "Forskning",
+      "date": "2026-06-12",
+      "location": "",
+      "summary": "Forskare beskriver hur anställda som sparar tid med AI-verktyg tvingas lägga en stor del av den vinsten på att kvalitetssäkra, rätta och granska AI:ns svar - kallat \"botsitting\". Enligt en undersökning går över en tredjedel av de uppskattade tidsvinsterna tillbaka in i omarbete.",
+      "source": "Fast Company",
+      "url": "https://www.fastcompany.com/91519557/managing-ai-has-become-its-own-job",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cambridge-nio-typer-skjuta-upp-2026",
+      "title": "Cambridgeforskare kartlägger nio typer av att skjuta upp saker",
+      "category": "Forskning",
+      "date": "2026-07-20",
+      "location": "",
+      "summary": "Beteendeforskaren Itamar Shatz vid Cambridge har sammanställt hundratals studier och delat in procrastinerare i nio typer, bland andra \"Drömmaren\", \"Zigzaggaren\" och \"Rebellen\". Han menar att rätt motåtgärd beror på vilken typ man känner igen sig i, snarare än ett enda standardtrick.",
+      "source": "University of Cambridge",
+      "url": "https://www.cam.ac.uk/stories/itamar-shatz-solving-procrastination",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "superhuman-go-ai-assistent-expanderar-2026",
+      "title": "Superhuman gör sin AI-agent Go till en personlig assistent för hela arbetsdagen",
+      "category": "Verktyg",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "E-postappen Superhuman har utökat sin AI-agent Go till en personlig assistent som nu fungerar genomgående i mejl, dokument och möten, med stöd för över tjugo samarbetande agenter. Tjänsten har redan en miljon aktiva användare enligt bolaget.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/19/superhuman-pushes-its-go-assistant-everywhere/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

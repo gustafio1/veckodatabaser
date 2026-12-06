@@ -3,7 +3,7 @@
   "description": "Boksläpp, litterära priser, författarnyheter och förlagsbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-12-06",
-  "item_count": 132,
+  "item_count": 136,
   "items": [
     {
       "id": "taiwan-travelogue-international-booker-2026",
@@ -1586,6 +1586,54 @@
       "summary": "Det svenska förlaget Legenda meddelar att de ger ut en svensk översättning av M. John Harrisons roman, som i år vann det brittiska Bookerpriset.",
       "source": "TT",
       "url": "https://via.tt.se/pressmeddelande/4645561/legenda-ger-ut-arets-bookerprisvinnare?publisherId=3236311",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "adlibrispriset-2026-rostning-avslutas",
+      "title": "Adlibrispriset 2026 – röstningen om årets bästa böcker avslutas",
+      "category": "Pris",
+      "date": "2026-12-07",
+      "location": "",
+      "summary": "Röstningen till Adlibrispriset 2026, där läsarna själva utser vinnarna i kategorier som årets roman och årets debut, stänger den 7 december. Bland de nominerade i årets roman finns Tone Schunnessons Ultravåld och Ruth Kvarnström-Jones Systrarna på Sophiahemmet.",
+      "source": "TT/Adlibris",
+      "url": "https://via.tt.se/pressmeddelande/4625895/ultravald-carola-och-andreas-almgren-de-ar-nominerade-till-adlibrispriset-2026",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "nobelpriset-litteratur-2026-anne-carson-nobelvecka",
+      "title": "Anne Carson hyllas i Stockholm när Nobelpriset i litteratur delas ut",
+      "category": "Pris",
+      "date": "2026-12-10",
+      "location": "Stockholm",
+      "summary": "Den kanadensiska poeten och författaren Anne Carson, som i höstas utsågs till årets Nobelpristagare i litteratur för sitt gränsöverskridande och lekfulla förhållande till den klassiska traditionen, tar emot priset vid den högtidliga ceremonin i Stockholm på Nobeldagen.",
+      "source": "Nobelprize.org",
+      "url": "https://www.nobelprize.org/prizes/literature/2026/summary/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "katarina-wennstam-crimetime-hederspris-deckarforfattare-2026",
+      "title": "Katarina Wennstam tilldelas Crimetime Awards hederspris och utses till årets deckarförfattare",
+      "category": "Pris",
+      "date": "2026-09-26",
+      "location": "Göteborg",
+      "summary": "Katarina Wennstam fick både Årets hederspris och titeln Årets svenska deckarförfattare 2026 vid Crimetime Award på Bokmässan i Göteborg. Hederspriset går till en författare som varit nyskapande för svensk deckarlitteratur.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4568071/katarina-wennstam-tilldelas-arets-hederspris-och-arets-svenska-deckarforfattare-2026",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "linda-johansson-barnradions-bokpris-2026",
+      "title": "Linda Johansson vinner Barnradions bokpris 2026 för boken Rök",
+      "category": "Pris",
+      "date": "2026-11-01",
+      "location": "",
+      "summary": "En barnjury i Sveriges Radio har utsett Linda Johanssons bok Rök till årets bästa barnbok för 9–12-åringar. Barnradions bokpris delas ut i samarbete mellan Sveriges Radio och UR och har en prissumma på 30 000 kronor.",
+      "source": "TT/Sveriges Radio",
+      "url": "https://via.tt.se/pressmeddelande/4623566/linda-johansson-vinner-barnradions-bokpris-2026",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
     }

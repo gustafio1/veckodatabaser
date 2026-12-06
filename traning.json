@@ -2,8 +2,8 @@
   "topic": "Träning",
   "description": "Forskning om styrka, kondition, hälsoeffekter och återhämtning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 81,
+  "last_updated": "2026-12-06",
+  "item_count": 85,
   "items": [
     {
       "id": "rest-pause-vs-drop-sets-styrketraning-2026",
@@ -976,6 +976,54 @@
       "url": "https://www.jssm.org/jssm-25-606.xml-Fulltext",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "styrketraning-dodlighet-kohortstudie-2026",
+      "title": "Omfattande kohortstudie: 90–120 minuters styrketräning i veckan kopplas till lägre dödsrisk",
+      "category": "Styrka",
+      "date": "2026-06-02",
+      "location": "",
+      "summary": "En analys av tre långtidsstudier med nästan 150 000 deltagare och upp till tre decenniers uppföljning visar att 90–120 minuters styrketräning per vecka hängde samman med 13 procent lägre risk att dö av någon orsak. Att kombinera styrketräning med konditionsträning gav ännu större effekt, medan mer än 120 minuter i veckan inte gav ytterligare vinst.",
+      "source": "Harvard T.H. Chan School of Public Health",
+      "url": "https://hsph.harvard.edu/news/moderate-amount-of-strength-training-each-week-could-boost-longevity/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "konsskillnader-atertrotthet-styrketraning-2026",
+      "title": "Skiljer sig trötthet och återhämtning efter styrketräning mellan könen?",
+      "category": "Återhämtning",
+      "date": "2026-01-08",
+      "location": "",
+      "summary": "En ny genomgång i PeerJ diskuterar varför studier om trötthet och återhämtning efter styrketräning ger spretiga resultat mellan kvinnor och män. Författarna konstaterar att forskningen om könsskillnader i återhämtning av muskelfunktion fortfarande är mycket begränsad och efterlyser fler riktade studier.",
+      "source": "PeerJ",
+      "url": "https://peerj.com/articles/20542",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "styrketraning-proteinreparation-muskler-2026",
+      "title": "Styrketräning stärker musklernas inbyggda reparationssystem – men effekten försvinner vid uppehåll",
+      "category": "Återhämtning",
+      "date": "2026-08-06",
+      "location": "",
+      "summary": "Regelbunden styrketräning tycks förbättra musklernas egna system för proteinreparation, vilket kan bidra till bättre återhämtning och motståndskraft mot skador. Fördelen verkar dock avta relativt snabbt när träningen pausas, vilket understryker vikten av kontinuitet snarare än enstaka träningsperioder.",
+      "source": "mindbodygreen",
+      "url": "https://www.mindbodygreen.com/articles/resistance-training-has-hidden-benefit-most-people-lose-over-time",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sprintintervaller-blodmolekyler-studie-2026",
+      "title": "Korta maximala sprintintervaller gav starkare molekylär respons i blodet än lugnare cykling",
+      "category": "Kondition",
+      "date": "2026-08-23",
+      "location": "",
+      "summary": "I en studie vid Rockefeller University cyklade en grupp sex 30-sekunders maxsprintar med vila mellan, medan en annan grupp cyklade måttligt i 90 minuter. Sprintgruppen fick en starkare förändring av ämnen i blodet, och fettceller som exponerades för blodet visade förändrad genaktivitet kopplad till ämnesomsättning – resultat som bygger på en liten grupp unga, friska deltagare.",
+      "source": "NPR / Cell Reports Medicine",
+      "url": "https://www.npr.org/2026/08/23/nx-s1-5939943/high-intensity-hiit-heart-health-exercise",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

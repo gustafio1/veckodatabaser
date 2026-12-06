@@ -2,8 +2,8 @@
   "topic": "Vin",
   "description": "Forskning om vinframställning, odling, smak och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 87,
+  "last_updated": "2026-12-06",
+  "item_count": 93,
   "items": [
     {
       "id": "arom-ekologiskt-vs-konventionellt-vitt-vin-2026",
@@ -1048,6 +1048,78 @@
       "url": "https://www.svt.se/nyheter/lokalt/helsingborg/ny-forskning-vad-hander-i-munnen-nar-svenskt-vin-moter-kaviar",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "rodvin-vidgar-lungartarer-labbstudie-2026",
+      "title": "Rödvinsämnen vidgade mänskliga lungartärer kraftigt i labbförsök – utan alkohol",
+      "category": "Hälsa",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "Forskare vid Medicinska universitetet i Graz visade i vävnadsprov från sex patienter att både alkoholhaltigt och alkoholfritt rödvin vidgade mänskliga lungartärer med upp till 80 procent. Effekten kopplas till polyfenoler som resveratrol snarare än till alkoholen, men den lilla studien säger inget om hälsoeffekter av att faktiskt dricka vin.",
+      "source": "Vinetur / ESC Heart Failure",
+      "url": "https://www.vinetur.com/en/20261204112604/red-wine-with-or-without-alcohol-dilated-human-pulmonary-arteries-in-a-lab-study.html",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "rodvinsamnen-hjartmuskelsammandragning-labb-2026",
+      "title": "Isolerade rödvinsämnen fick mänsklig hjärtmuskel att dra ihop sig kraftigare i labbtest",
+      "category": "Hälsa",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "Samma forskargrupp i Graz visade att renframställda ämnen ur rödvin, bland annat kaffesyra och gallussyra, förstärkte sammandragningarna i mänsklig hjärtmuskelvävnad helt utan inblandning av alkohol. Resultaten ger nya ledtrådar till hur vinets polyfenoler kan påverka hjärtat på cellnivå, men kan inte tolkas som ett argument för att dricka vin för hälsans skull.",
+      "source": "Vinetur / ESC Heart Failure",
+      "url": "https://www.vinetur.com/en/20261202112411/red-wine-compounds-boost-heart-muscle-contractions-in-lab-tests-without-alcohol.html",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "genomgang-polyfenoler-vager-inte-upp-alkoholrisk-2026",
+      "title": "Ny forskningsgenomgång: Vinets polyfenoler väger inte upp alkoholens hälsorisker",
+      "category": "Hälsa",
+      "date": "2026-11-26",
+      "location": "",
+      "summary": "En narrativ genomgång av tillgänglig forskning konstaterar att vinets innehåll av polyfenoler inte gör alkoholen i vinet hälsosam eller riskfri. Författarna, som redovisar kopplingar till vinindustrin, menar att alkoholexponeringen alltid måste räknas in när vinets hälsoeffekter bedöms.",
+      "source": "Vinetur",
+      "url": "https://www.vinetur.com/en/20261126111993/review-finds-wine-polyphenols-do-not-cancel-alcohols-health-risks.html",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "vingardens-mikrober-overlever-kommersiell-jast-2026",
+      "title": "Vingårdens egna mikrober sätter sin prägel på vinet trots odlad jäst",
+      "category": "Odling",
+      "date": "2026-09-09",
+      "location": "",
+      "summary": "Amerikanska mikrobiologer visar att vingårdens naturliga mikrobsamhälle fortsätter att påverka jäsningsförlopp och arom även när vinmakare tillsätter kommersiell jäst för att styra processen. Resultatet stärker tanken att mikrober är en del av vinets terroir, även om effekten är mindre än jordmånens och klimatets.",
+      "source": "American Society for Microbiology",
+      "url": "https://asm.org/press-releases/2026/local-microbes-persist-in-wine-despite-commercial-yeast",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "bergsvingardar-sydtyrolen-klimatanpassning-2026",
+      "title": "Nya metoder ska hjälpa bergsvingårdar i Sydtyrolen klara ett varmare klimat",
+      "category": "Odling",
+      "date": "2026-07-29",
+      "location": "",
+      "summary": "Forskare vid Fria universitetet i Bolzano har i två studier undersökt hur druvmognad och vattentillgång kan styras bättre i vingårdar belägna i bergsmiljö. Bland de lovande metoderna nämns riktad bevattning och val av mer klimattåliga druvsorter, men forskarna betonar att det inte finns någon lösning som passar alla lägen.",
+      "source": "Freie Universität Bozen / Yumda",
+      "url": "https://www.yumda.com/en/news/1189427/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "oregon-state-mjoldaggsresistenta-druvor-forsok-2026",
+      "title": "Oregon State planterar mjöldaggsresistenta druvsorter för att testa vinkvaliteten",
+      "category": "Odling",
+      "date": "2026-10-06",
+      "location": "",
+      "summary": "Oregon State University planerar att våren 2027 plantera nya försöksodlingar med vindruvsorter som är framtagna för motstånd mot mjöldagg, för att se om de klarar växtodlarnas krav på vinkvalitet. Försöken läggs både i Willamette Valley och Rogue Valley och kompletteras med småskalig vinframställning för att bedöma hur druvorna faktiskt smakar i glaset.",
+      "source": "Vinetur / Oregon State University Extension Service",
+      "url": "https://www.vinetur.com/en/20261006108376/oregon-state-will-launch-first-west-coast-trials-of-disease-resistant-wine-grapes-in-2027.html",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

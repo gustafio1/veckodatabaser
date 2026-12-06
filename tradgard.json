@@ -2,8 +2,8 @@
   "topic": "Trädgård",
   "description": "Forskning om odling, biologisk mångfald, jord, pollinatörer och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 81,
+  "last_updated": "2026-12-06",
+  "item_count": 88,
   "items": [
     {
       "id": "naturbaserad-rorelse-psykisk-halsa-2026",
@@ -976,6 +976,90 @@
       "url": "https://www.ebd.csic.es/en/outreach/news/pollinator-crisis-loss-accelerated-beekeeping-and-intensive-farming",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "ratt-blomma-nyttodjur-ovan-under-jord-2026",
+      "title": "Rätt val av blomma kan gynna nyttodjur både ovan och under jord",
+      "category": "Jord",
+      "date": "2026-01-15",
+      "location": "",
+      "summary": "SLU-forskare testade 27 blommande arter och fann att ettåriga växter lockade fler pollinatörer, skadedjursätare och marklevande organismer än fleråriga. Växter som gynnar pollinatörer tenderade också att gynna livet i jorden, vilket forskarna menar gör det möjligt att välja växter som stärker flera funktioner samtidigt.",
+      "source": "SLU",
+      "url": "https://www.slu.se/en/news/2026/01/the-right-flower-can-attract-more-beneficial-organisms--above-and-below-ground/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "blommor-bin-biologisk-mangfald-lund-2026",
+      "title": "Dessa blommor gynnar både bin och den biologiska mångfalden, visar Lundaforskare",
+      "category": "Pollinatörer",
+      "date": "2026-03-10",
+      "location": "",
+      "summary": "En genomgång från Lunds universitet pekar ut vilka trädgårdsväxter som ger störst nytta för både bin och övrig biologisk mångfald. Forskarna noterar att näringsfattig jord ofta gynnar blomrika, pollinatörsvänliga arter framför gödslade gräsmattor.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/blommorna-som-gynnar-bade-bin-och-biologisk-mangfald",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "lundastudie-tradgardsatgarder-hjalper-bin-2026",
+      "title": "Ja, det du gör i trädgården för att hjälpa bina fungerar, visar ny lundastudie",
+      "category": "Pollinatörer",
+      "date": "2026-05-20",
+      "location": "",
+      "summary": "En ny studie från Lunds universitet visar att vanliga trädgårdsåtgärder faktiskt ökar antalet pollinerande insekter, och att effekten är störst när man låter en äng med flera blommande arter växa fritt. Eftersom trädgårdar upptar en stor andel av markytan i städer menar forskarna att varje enskild trädgårdsägare gör skillnad.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/ja-det-du-gor-i-din-tradgard-att-hjalpa-bina-funkar-visar-ny-lundastudie",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "honungsbin-humlor-ljunghed-konkurrens-2026",
+      "title": "Honungsbin tränger undan humlor även på blomrika ljunghedar",
+      "category": "Pollinatörer",
+      "date": "2026-06-15",
+      "location": "",
+      "summary": "Forskare vid Lunds universitet har visat att honungsbin kan konkurrera ut humlor om föda även i miljöer med gott om blommor, som ljunghedar. Resultatet nyanserar bilden av att rikligt blomflöde alltid räcker för att skydda vilda pollinatörer från konkurrens.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/honungsbin-tranger-undan-humlor-aven-pa-blomrika-ljunghedar",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "odlade-blomsorter-hjalper-pollinatorer-2026",
+      "title": "Odlade blomsorter kan hjälpa pollinatörer nästan lika bra som vilda växter",
+      "category": "Pollinatörer",
+      "date": "2026-04-10",
+      "location": "",
+      "summary": "Forskare vid Northwestern University och Chicago Botanic Garden fann att odlade sorter av bland annat rudbeckia lockade pollinatörer i nästan samma utsträckning som sina vilda ursprungsväxter, medan andra sorter klarade sig sämre. Slutsatsen är att en blandning av odlade och vilda blommor kan vara ett praktiskt sätt för trädgårdsägare att gynna insekter utan att göra avkall på utseendet.",
+      "source": "Northwestern University",
+      "url": "https://news.northwestern.edu/stories/2026/4/pollinator-friendly-gardens-dont-have-to-sacrifice-style",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "prarieremsor-pollinatorer-tioarsstudie-2026",
+      "title": "Tio års forskning bekräftar att prärieremsor i åkermark hjälper pollinatörer",
+      "category": "Odling",
+      "date": "2026-02-05",
+      "location": "",
+      "summary": "En sammanställning från Iowa State University av ett decenniums fältstudier visar att smala remsor av vildvuxen prärieväxtlighet i annars enformig åkermark kraftigt ökar tillgången på blommande växter och gynnar pollinatörer. Metoden lyfts fram som ett sätt att väva in biologisk mångfald i storskaligt jordbruk.",
+      "source": "Iowa State University",
+      "url": "https://www.ppem.iastate.edu/news/2026/do-prairie-strips-really-help-pollinators-decade-research-says-yes",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "mykorrhiza-artrikedom-kalavverkning-2026",
+      "title": "Mykorrhizasvamparnas artrikedom återhämtar sig efter kalavverkning, men sammansättningen förändras",
+      "category": "Jord",
+      "date": "2026-04-21",
+      "location": "",
+      "summary": "En SLU-studie visar att antalet svamparter i mykorrhizasamhällen i brukad skog på sikt blir lika högt som i skog som aldrig kalavverkats, men att själva artsammansättningen skiljer sig åt. Resultatet nyanserar bilden av hur svenskt skogsbruk påverkar markens svampliv, vilket även har betydelse för trädgårdsjordens biologi.",
+      "source": "SLU",
+      "url": "https://www.slu.se/en/news/2026/04/forestry-and-mycorrhizal-fungi-species-richness-returns-but-composition-changes/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

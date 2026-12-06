@@ -2,8 +2,8 @@
   "topic": "Husdjur",
   "description": "Forskning om hundar, katter, beteende och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 83,
+  "last_updated": "2026-12-06",
+  "item_count": 88,
   "items": [
     {
       "id": "lek-starker-band-hund-agare-2026",
@@ -1000,6 +1000,66 @@
       "url": "https://www.kyoto-u.ac.jp/en/research-news/2026-10-16-0",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "kattmat-tungmetaller-clean-label-2026",
+      "title": "Ny undersökning hittar tungmetaller i nästan all kattmat som testades",
+      "category": "Katt",
+      "date": "2026-10-02",
+      "location": "",
+      "summary": "En amerikansk granskning av 100 kattmatsprodukter från 62 varumärken hittade bly, kadmium och arsenik i nästan alla prover, samt spår av bekämpningsmedlet glyfosat och plastkemikalien DEHP. Torrfoder hade i genomsnitt tre gånger så mycket bly som våt- eller lufttorkat foder, men rapporten visar inte att halterna gjort katter sjuka.",
+      "source": "dvm360 (Clean Label Project-rapport)",
+      "url": "https://www.dvm360.com/view/study-finds-heavy-metals-glyphosate-and-plastic-related-chemicals-in-nearly-all-cat-foods-tested-but-health-risks-remain-unclear",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cbd-hundar-aggression-dog-aging-project-2025",
+      "title": "Långvarig CBD-användning kopplas till lägre aggressivitet hos hundar",
+      "category": "Hund",
+      "date": "2025-11-28",
+      "location": "",
+      "summary": "En analys av enkätsvar från över 47 000 hundar i Dog Aging Project visar att hundar som fått CBD under lång tid blev mindre aggressiva över tid jämfört med obehandlade hundar, medan ängslighet och rastlöshet inte påverkades på samma sätt. Forskarna betonar att studien inte visar orsakssamband, eftersom hundar med befintliga beteendeproblem oftare fick CBD från start.",
+      "source": "Frontiers in Veterinary Science / ScienceDaily",
+      "url": "https://www.sciencedaily.com/releases/2025/11/251128050506.htm",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "kattcancer-genetisk-kartlaggning-sanger-2026",
+      "title": "Stor genkartläggning av kattcancer visar tydliga likheter med mänsklig cancer",
+      "category": "Katt",
+      "date": "2026-05-23",
+      "location": "",
+      "summary": "Forskare vid Wellcome Sanger Institute och University of Guelph har kartlagt tumörgenetiken hos nästan 500 tamkatter i fem länder och skapat en fritt tillgänglig resurs för framtida forskning. Mutationer i generna TP53 och FBXW7 visade sig nästan lika vanliga som i motsvarande mänskliga cancerformer, vilket öppnar för att pröva redan godkända cancerläkemedel på katter.",
+      "source": "Science / University of Guelph",
+      "url": "https://news.uoguelph.ca/cats-could-hold-new-keys-to-human-cancer",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "tilcayo-ny-vildkattart-bolivia-2026",
+      "title": "Ny vildkattart upptäckt i Bolivias molnskogar – första på över hundra år",
+      "category": "Katt",
+      "date": "2026-09-18",
+      "location": "",
+      "summary": "I Bolivias fuktiga bergsskogar har forskare med hjälp av genetisk analys, levande djur och kamerafällor beskrivit tigerkatten Leopardus tilcayo – den första nya levande kattarten som namngetts på över hundra år. Fyndet, publicerat i Current Biology, visar hur mycket som fortfarande är okänt om vilda kattdjurs mångfald i Sydamerika.",
+      "source": "Current Biology / Al Jazeera",
+      "url": "https://www.aljazeera.com/amp/news/2026/9/18/new-tiger-cat-species-identified-in-bolivia-first-in-over-a-century",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "artemin-kattartros-markor-ncstate-2026",
+      "title": "Ämnet artemin kan bli ny markör för artros hos katter",
+      "category": "Hälsa",
+      "date": "2026-03-30",
+      "location": "",
+      "summary": "Forskare vid North Carolina State University har identifierat signalämnet artemin som en möjlig biomarkör för degenerativ ledsjukdom hos katter, samtidigt som kopplingen till själva smärtupplevelsen visade sig svagare än väntat. Studien bekräftar också att smärtreceptorer kända från människor och hundar är aktiva i katters nervceller, vilket öppnar för nya behandlingar.",
+      "source": "Frontiers in Pain Research / NC State University",
+      "url": "https://news.ncsu.edu/?p=1533871",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

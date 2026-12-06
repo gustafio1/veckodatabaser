@@ -2,8 +2,8 @@
   "topic": "Geografi",
   "description": "Kartor och kartografi, upptäckter, klimat- och landskapsförändringar och platser. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 106,
+  "last_updated": "2026-12-06",
+  "item_count": 111,
   "items": [
     {
       "id": "sanborn-kartor-webbtjanst-2026",
@@ -1276,6 +1276,66 @@
       "url": "https://www.gu.se/geovetenskaper/var-forskning/processer-pa-jordens-yta-landskap-och-ekosystem-i-ett-forandrat-klimat",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "global-temp-passed-2c-november-2026",
+      "title": "Globala temperaturen passerade 2 grader över förindustriell nivå för första gången i november",
+      "category": "Klimat",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "Preliminära ERA5-data visar att november 2026 blev den första kalendermånaden i mätseriens historia med en global medeltemperatur över 2 grader jämfört med perioden 1850–1900, delvis drivet av en kraftig El Niño. Flera dagar i slutet av månaden låg enskilt över 2,3 grader, men forskarna betonar att en enstaka varm månad inte i sig innebär att den långsiktiga uppvärmningsgränsen är passerad.",
+      "source": "Nature World News",
+      "url": "https://www.natureworldnews.com/articles/74215/20261203/november-2026-ran-about-2c-above-pre-industrial-levels-preliminary-copernicus-data-show.htm",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "roman-iron-chain-eschenz-switzerland",
+      "title": "Tvåtusen år gammal romersk järnkedja grävdes fram i schweiziska Eschenz",
+      "category": "Fynd",
+      "date": "2026-11-27",
+      "location": "",
+      "summary": "Vid utgrävningar av den romerska bosättningen Tasgetium i kantonen Thurgau har arkeologer hittat en ovanligt välbevarad järnkedja, möjligen fäst vid en boja eller ett lås. Den vattenmättade jorden på platsen har bevarat fyndet i omkring 2000 år, och dess exakta användning är ännu inte fastställd.",
+      "source": "SWI swissinfo.ch",
+      "url": "https://www.swissinfo.ch/eng/various/excavation-team-discovers-roman-iron-chain-near-eschenz-thurgau/92446926",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "iwo-jima-new-land-undersea-eruption-2026",
+      "title": "Undervattenutbrott byggde nytt land på japanska ön Iwo Jima",
+      "category": "Nyhet",
+      "date": "2026-11-25",
+      "location": "",
+      "summary": "Ett undervattenutbrott som inleddes i slutet av oktober 2026 har skapat omkring 50 hektar ny mark utanför Iwo Jimas sydöstra kust, synligt på satellitbilder från NASA. Forskare varnar dock att den nybildade landremsan troligen snart eroderas bort av vågor, precis som skedde efter ett liknande utbrott på samma plats 2023.",
+      "source": "Space.com",
+      "url": "https://www.space.com/astronomy/earth/satellites-watch-volcanic-eruptions-add-new-beaches-on-iwo-jima-space-photo-of-the-day-for-nov-25-2026",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "cop31-antalya-ends-without-final-deal",
+      "title": "FN:s klimatmöte COP31 i Antalya avslutades utan en övergripande överenskommelse",
+      "category": "Nyhet",
+      "date": "2026-11-22",
+      "location": "",
+      "summary": "Förhandlingarna i turkiska Antalya avslutades två dagar försenade sedan EU och flera andra länder motsatte sig den föreslagna 'Antalya-pakten' om bland annat utfasning av fossila bränslen. Delegaterna nådde dock delöverenskommelser inom 36 andra frågor, bland annat klimatfinansiering och regler för internationell koldioxidhandel.",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya-",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "segognole-cave-oldest-3d-map-france",
+      "title": "Skulpterad grottformation i Frankrike kan vara världens äldsta tredimensionella karta",
+      "category": "Forskning",
+      "date": "2025-01-13",
+      "location": "",
+      "summary": "Forskare vid bland annat Adelaide-universitetet har tolkat bearbetade sandstensformationer i grottan Ségognole 3 utanför Paris som en miniatyrmodell av det omgivande landskapets vattenflöden och topografi. Om tolkningen stämmer skulle det vara en av de äldsta kända kartorna i mänsklighetens historia, tusentals år äldre än de flesta tidigare kända exemplen.",
+      "source": "University of Adelaide",
+      "url": "https://www.adelaide.edu.au/newsroom/news/list/2025/01/13/worlds-oldest-3d-map-discovered",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

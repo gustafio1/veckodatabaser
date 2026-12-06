@@ -2,8 +2,8 @@
   "topic": "Ekonomi & börs",
   "description": "Forskning om börs, makroekonomi, räntor och hushållens ekonomi. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 134,
+  "last_updated": "2026-12-06",
+  "item_count": 142,
   "items": [
     {
       "id": "skuldkvot-mot-aktievardering-debt-equity-spread-2026",
@@ -1612,6 +1612,102 @@
       "url": "https://www.placera.se/telegram/borsen-storbolagsindexet-handlas-runt-rekordniva-omxs30-1-0-20261110",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "seb-sparbarometer-rekordformogenhet-q3-2026",
+      "title": "SEB:s sparbarometer: hushållens förmögenhet nådde rekordnivå tredje kvartalet",
+      "category": "Rapport",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "SEB:s sparbarometer visar att svenska hushållens nettoförmögenhet steg till rekordnivån 27 900 miljarder kronor under tredje kvartalet 2026, driven av stigande aktieinnehav som nu är det klart största tillgångsslaget. Samtidigt är hushållens skulder i förhållande till tillgångarna lägre än någonsin tidigare.",
+      "source": "SEB",
+      "url": "https://sebgroup.com/sv/press/pressmeddelanden/2026/borsen-gor-hushallen-rikare-an-nagonsin",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "svensk-inflation-november-2026-snabb-kpi",
+      "title": "Svensk inflation lägre än väntat i november enligt Snabb-KPI",
+      "category": "Nyhet",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "SCB:s preliminära snabbstatistik visar att KPI-inflationen i Sverige var 1,9 procent i november 2026, något lägre än analytikernas prognos på 2,0 procent, medan den underliggande inflationen (KPIF exklusive energi) bromsade in mer än väntat. Den slutgiltiga siffran publiceras den 11 december.",
+      "source": "SCB / Placera",
+      "url": "https://www.placera.se/telegram/konsumentpriserna-i-sverige-okade-mindre-an-vantat-i-arstakt-i-november-20261204",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "stockholmsborsen-rekordrally-december-2026",
+      "title": "Stockholmsbörsen i rekordrally – sjätte raka uppgångsdagen i december",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "Det breda indexet OMXSPI stängde på rekordnivån 1 169,63 punkter efter sex handelsdagar i rad med stigande kurser, och storbolagsindexet OMXS30 steg till 3 362 under hög omsättning när Stockholmsbörsen inledde december starkt.",
+      "source": "Placera",
+      "url": "https://placera.se/nyheter/borsen-stanger-pa-plus-for-sjatte-dagen-i-rad-2026-12-03",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "usa-jobbrapport-november-2026-infor-fed",
+      "title": "USA:s ekonomi tappade oväntat jobb i november inför Feds decembermöte",
+      "category": "Nyhet",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "Den amerikanska arbetsmarknadsrapporten för november visade ett oväntat tapp på 6 000 jobb mot väntade cirka 90 000 nya, samtidigt som arbetslösheten föll till 4,0 procent. Siffrorna kom strax före Federal Reserves sista räntemöte för året och ökar osäkerheten om Feds nästa steg.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "norsk-studie-hushallsbias-aktiepriser",
+      "title": "Ny studie: Hushållens psykologiska snedvridningar påverkar aktiepriserna i Norge",
+      "category": "Forskning",
+      "date": "2026-11-12",
+      "location": "",
+      "summary": "Med hjälp av Norges fullständiga register över aktieägande visar forskare att vanliga investerarbias hos privatpersoner får mätbara effekter på aktiekurser, vilket utmanar synen att småsparare bara spelar en marginell roll för prissättningen på börsen.",
+      "source": "Alpha Architect",
+      "url": "https://alphaarchitect.com/household-biases-stock-prices/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "barberis-behavioral-finance-at-40",
+      "title": "Forskningsöversikt: Beteendeekonomin inom finans fyller 40 år",
+      "category": "Forskning",
+      "date": "2026-10-01",
+      "location": "",
+      "summary": "I en ny NBER-rapport sammanfattar ekonomen Nicholas Barberis fyra decenniers forskning om beteendeekonomi och finans, med fokus på investerares föreställningar om framtida avkastning och prospektteori, och pekar ut kognitiva grunder och AI som nya forskningsriktningar framöver.",
+      "source": "NBER",
+      "url": "https://www.nber.org/papers/w35959",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "usu-studie-investerarhumor-analysdjup",
+      "title": "Studie: Investerares sinnesstämning styr hur noggrant de analyserar bolag",
+      "category": "Forskning",
+      "date": "2026-03-26",
+      "location": "",
+      "summary": "Forskare vid Utah State University visar att sämre investerarhumör får investerare att granska bolagsrapporter mer noggrant, medan starka händelser som stora vinstöverraskningar kan överskugga humörets effekt. Institutionella investerare visade sig vara betydligt mindre påverkade än privatinvesterare.",
+      "source": "Utah State University / Journal of Business Finance & Accounting",
+      "url": "https://huntsman.usu.edu/news/articles/2026/huntsman-school-research-reveals-how-investor-mood-shapes-market-behavior",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "konjunkturbarometern-november-2026-hushall-pessimistiska",
+      "title": "Konjunkturbarometern: hushållens stämningsläge föll kraftigt i november",
+      "category": "Nyhet",
+      "date": "2026-11-27",
+      "location": "",
+      "summary": "Konjunkturinstitutets barometerindikator sjönk till 104,7 i november från 107,4 månaden före, med ett tydligt bakslag för hushållens förtroende, medan företagens fortsatt starka produktionsplaner höll uppe den samlade bilden av konjunkturen.",
+      "source": "Konjunkturinstitutet / TT",
+      "url": "https://www.tv4.se/artikel/tt-261127-konjunktur1-18c3deef/ki-samre-stamningslage-bland-svenska-hushall",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

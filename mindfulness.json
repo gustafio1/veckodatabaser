@@ -2,8 +2,8 @@
   "topic": "Mindfulness",
   "description": "Forskning om meditation, metoder, appar, retreater och mindfulness i vardagen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-11-29",
-  "item_count": 117,
+  "last_updated": "2026-12-06",
+  "item_count": 123,
   "items": [
     {
       "id": "sju-dagars-meditation-forandrar-hjarnan-2026",
@@ -1408,6 +1408,78 @@
       "url": "https://mental.jmir.org/2026/1/e98056",
       "added_on": "2026-11-29",
       "collected_week": "2026-W48"
+    },
+    {
+      "id": "mindfulness-smarta-beroende-garland-2026",
+      "title": "Mindfulness kan dämpa smärta och begär – men kräver rätt handledning vid trauma",
+      "category": "Forskning",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "En genomgång av forskaren Eric Garlands arbete visar att ett åtta veckor långt mindfulnessprogram kan minska beroendebeteende och smärta i minst nio månader efter avslutad behandling. Artikeln påminner samtidigt om att personer med trauma eller PTSD kan uppleva flashbacks och bör öva under ledning av en legitimerad terapeut.",
+      "source": "HealthDay / Powers Health",
+      "url": "https://www.powershealth.org/about-us/newsroom/health-library/2026/12/03/mindfulness-meditation-may-ease-pain-cravings-and-stress-heres-how-to-start",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "hmp-tm-mbp-fyrarmad-rct-jmir-2026",
+      "title": "Fyrarmad studie jämför digitala mindfulnessmetoder mot oro och nedstämdhet",
+      "category": "Studie",
+      "date": "2026-07-15",
+      "location": "",
+      "summary": "En randomiserad studie i JMIR Mental Health med 686 vuxna jämförde en vanebaserad mindfulnessmetod inbakad i vardagsrutiner med traditionell strukturerad mindfulnessträning, ren psykoedukation och en väntelista. Båda de övningsbaserade grupperna fick lägre ångest- och depressionspoäng än psykoedukation och väntelista, medan den traditionella metoden gav något lägre ångest än den vanebaserade efter behandlingen.",
+      "source": "JMIR Mental Health",
+      "url": "https://mental.jmir.org/2026/1/e98056",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "sword-health-forvarvar-headspace-2026",
+      "title": "Hälsoteknikbolaget Sword Health köper meditationsappen Headspace",
+      "category": "Nyhet",
+      "date": "2026-08-25",
+      "location": "",
+      "summary": "Sword Health har ingått avtal om att köpa Headspace i en kontantaffär värderad till upp mot 300 miljoner dollar, med planerat tillträde i fjärde kvartalet 2026. Bolaget vill kombinera Headspaces mindfulness- och terapitjänster med sin egen AI-teknik för att nå fler arbetsgivare och vårdförsäkringar.",
+      "source": "STAT News / MobiHealthNews",
+      "url": "https://www.mobihealthnews.com/news/sword-health-acquire-headspace-all-cash-deal",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "spirit-rock-vintersolstice-retreat-2026",
+      "title": "Spirit Rock håller vintersolståndsretreat i insiktsmeditation i december",
+      "category": "Retreater",
+      "date": "2026-12-18",
+      "location": "USA",
+      "summary": "Spirit Rock Meditation Center i Kalifornien håller den 18–23 december ett vintersolståndsretreat med sittande och gående insiktsmeditation inriktat på att möta årets mörkaste dagar med uppmärksamhet och ro. Centret erbjuder flera program i december, vilket speglar hur årsskiftet blivit en populär tid för fördjupad meditationspraktik.",
+      "source": "Spirit Rock Meditation Center",
+      "url": "https://www.mindful.org/2026-retreats/",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "ims-online-retreat-december-2026",
+      "title": "Insight Meditation Society bjuder in till digitalt vinterretreat i december",
+      "category": "Retreater",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "Insight Meditation Society håller den 4–9 december ett digitalt retreat under temat 'mindfulness som port till många vackra egenskaper', där deltagare kan öva insiktsmeditation hemifrån tillsammans med en global grupp. Online-formatet gör det möjligt för fler att delta i längre tystnadsretreat utan att resa.",
+      "source": "Insight Meditation Society",
+      "url": "https://ims.dharma.org/courses/mindfulness-as-the-gateway-to-many-beautiful-qualities",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
+    },
+    {
+      "id": "plum-village-juletidsretreat-2026",
+      "title": "Plum Village håller juletidsretreat med meditation över årsskiftet",
+      "category": "Retreater",
+      "date": "2026-12-21",
+      "location": "Frankrike",
+      "summary": "Klosteranläggningen Plum Village håller den 21–28 december ett juletidsretreat i Thich Nhat Hanhs tradition, med gående och sittande meditation varvat med gemenskap under helgdagarna. Retreatet är tänkt att ge deltagare ett lugnare alternativ till julstressen genom medveten närvaro tillsammans med andra.",
+      "source": "Plum Village",
+      "url": "https://plumvillage.org/event/retreat/christmas-holiday-retreat",
+      "added_on": "2026-12-06",
+      "collected_week": "2026-W49"
     }
   ]
 }

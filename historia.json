@@ -2,8 +2,8 @@
   "topic": "Historia",
   "description": "Historisk forskning, arkeologiska fynd, svensk historia, böcker och jubileer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 133,
+  "last_updated": "2026-12-13",
+  "item_count": 141,
   "items": [
     {
       "id": "herlaugshaugen-skeppsgrav-2026",
@@ -1600,6 +1600,102 @@
       "url": "https://archaeology.org/?p=63440",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "tyskland-aterlamnar-stenaldersfynd-grekland",
+      "title": "Tyskland lämnar tillbaka tusentals stenåldersfynd till Grekland",
+      "category": "Fynd",
+      "date": "2026-12-08",
+      "location": "Grekland",
+      "summary": "Över 8 700 föremål från Seidigrottan i Boiotien, som nazityska arkeologer grävde ut 1941 och som länge ansågs försvunna, har överlämnats från ett tyskt delstatsmuseum till Grekland och ska återförenas med museets ursprungliga samling i Thebe.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "massgrav-cartagena-puniska-kriget",
+      "title": "Hundratals kranier under romersk amfiteater kan vittna om Rom mot Karthago",
+      "category": "Arkeologi",
+      "date": "2026-12-07",
+      "location": "Spanien",
+      "summary": "Under en romersk amfiteater i Cartagena har arkeologer hittat kvarlevor efter omkring 390 unga män och 22 hästar, och keramik samt ett karthagiskt mynt pekar mot slutet av 200-talet f.Kr. Forskningsledaren manar dock till försiktighet innan fyndet säkert kan knytas till andra puniska kriget.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "neandertalverkstad-frankrike",
+      "title": "Enorm neandertalverkstad med 100 000 flintor upptäckt i Frankrike",
+      "category": "Arkeologi",
+      "date": "2026-12-07",
+      "location": "Frankrike",
+      "summary": "Vid Ruyaulcourt i norra Frankrike har forskare vid det franska institutet Inrap grävt fram omkring 100 000 bearbetade flintor fördelade på 246 arbetsplatser, vilket visar att neandertalare återkom till platsen gång på gång för att tillverka redskap.",
+      "source": "Archaeology Magazine / Gizmodo",
+      "url": "https://archaeology.org/news/2026/12/07/neanderthal-flintknapping-site-investigated-in-france/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "forhistorisk-bosattning-egyptens-oken",
+      "title": "8 500 år gammal bosättning grävs fram i Egyptens västra öken",
+      "category": "Fynd",
+      "date": "2026-12-01",
+      "location": "Egypten",
+      "summary": "På Ragehplatån i Farafra-området har forskare identifierat omkring 200 lämningar av stenkonstruktioner, härdar och redskap som tyder på en organiserad bosättning snarare än ett tillfälligt läger, daterad till ungefär 8 500 år tillbaka.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/01/prehistoric-settlement-uncovered-in-egypts-western-desert/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "romersk-jarnkedja-schweiz",
+      "title": "Välbevarad romersk järnkedja hittad i schweizisk fuktig jord",
+      "category": "Fynd",
+      "date": "2026-12-01",
+      "location": "Schweiz",
+      "summary": "Vid den romerska orten Tasgetium nära Eschenz har arkeologer grävt fram en cirka 2 000 år gammal järnkedja med vad som ser ut som en fästanordning, bevarad tack vare den vattendränkta marken nära Bodensjön. Vad eller vem kedjan en gång band fast är fortfarande okänt.",
+      "source": "Archaeology Magazine / Swissinfo",
+      "url": "https://archaeology.org/news/2026/12/01/well-preserved-roman-chain-found-in-switzerland/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "magiska-skalar-ramla-israel",
+      "title": "Unika besvärjelseskålar från tidig islamisk tid hittade i Ramla",
+      "category": "Fynd",
+      "date": "2026-12-04",
+      "location": "Israel",
+      "summary": "Två lerskålar med arabisk text som åkallar skydd mot ondska och det onda ögat har grävts fram i en byggnad från abbasidtiden i Ramla. Enligt forskarna är det första gången keramiska besvärjelseskålar hittats i en vetenskaplig utgrävning i Israel.",
+      "source": "Archaeology Magazine / Jerusalem Post",
+      "url": "https://archaeology.org/news/2026/12/04/islamic-era-bowls-bearing-magic-incantations-unearthed-in-israel/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "grekisk-gravhog-rumanien-kransar",
+      "title": "Förgyllda gravkransar och offerhärdar funna i grekisk gravhög i Rumänien",
+      "category": "Arkeologi",
+      "date": "2026-12-09",
+      "location": "Rumänien",
+      "summary": "I den stora gravhögen Movila Dulceşti vid Svartahavskusten, kopplad till den grekiska handelsstaden Callatis, har arkeologer i år friblottat en 2 200 år gammal gravkammares ingång och en lång korridor, samt förgyllda kransar och fyra ceremoniella eldstäder som kan höra ihop med dionysoskult.",
+      "source": "Archaeology Magazine / Live Science",
+      "url": "https://archaeology.org/news/2026/12/09/elaborate-greek-tomb-investigated-in-romania/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "muiscafolkets-guldoffer-analyserade",
+      "title": "Analys av muiscaguld visar att El Dorado-offren gjordes av många händer",
+      "category": "Forskning",
+      "date": "2026-12-09",
+      "location": "Colombia",
+      "summary": "En studie ledd från Cambridge har med röntgenfluorescens och mikroskopi undersökt guldfigurer, smaragder och andra föremål ur muiscafolkets offerfynd i Colombia, och resultaten tyder på att det rituella guldarbetet utfördes av många olika hantverkare och över flera generationer snarare än av en elit.",
+      "source": "Archaeology Magazine / University of Cambridge",
+      "url": "https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

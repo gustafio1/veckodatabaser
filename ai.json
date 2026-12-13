@@ -2,8 +2,8 @@
   "topic": "AI & maskininlärning",
   "description": "Nyheter om nya AI-modeller, verktyg, forskning, företag och reglering. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 169,
+  "last_updated": "2026-12-13",
+  "item_count": 175,
   "items": [
     {
       "id": "openai-gpt-5-6-lansering-2026",
@@ -2032,6 +2032,78 @@
       "url": "https://claude.com/blog/claude-managed-agents-for-amazon-bedrock",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "minimax-m4-oppen-modell-kinesiska-chip-2026-12",
+      "title": "Kinesiska MiniMax lanserar flaggskeppsmodellen M4 anpassad för inhemska chip",
+      "category": "Produkt",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "MiniMax rullade ut sin nya storskaliga modell M4 via API och kodverktyg, med fokus på att fungera väl på Kinas egna AI-chip istället för Nvidia-hårdvara. Öppna vikter har utlovats men inget datum är satt.",
+      "source": "TechNode",
+      "url": "https://technode.com/2026/12/04/minimax-launches-m4-flagship-model-with-million-token-context-and-domestic-chip-support/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "qwen4-35b-a3b-oppna-vikter-2026-12",
+      "title": "Alibaba släpper öppna vikter till Qwen4-35B-A3B",
+      "category": "Produkt",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "Alibaba publicerade sin nya expertblandningsmodell Qwen4-35B-A3B med öppen licens, en mindre men effektiv modell tänkt att komplettera den API-baserade flaggskeppsversionen Qwen4-Max.",
+      "source": "tech-insider.org",
+      "url": "https://tech-insider.org/new-ai-models-december-qwen4-35b-a3b-glm-5-4-minimax-m4-weights/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "kalifornien-sb27-compute-tak-frontier-ai-2026-12",
+      "title": "Kalifornien föreslår lag som kan begränsa AI-jättarnas datorkraft",
+      "category": "Reglering",
+      "date": "2026-12-07",
+      "location": "Kalifornien, USA",
+      "summary": "Senator Josh Becker lade fram lagförslaget SB 27, som skulle ge delstaten rätt att sätta tak för hur mycket beräkningskraft de snabbast growande AI-labben får lägga på egen forskning och utveckling.",
+      "source": "GovInfoSecurity",
+      "url": "https://www.govinfosecurity.com/california-weighs-state-power-to-ration-frontier-ai-compute-a-33651",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "uk-aisi-frontier-ai-best-practices-utkast-2026-12",
+      "title": "Brittiska AI Security Institute lägger fram första tekniska riktlinjerna för AI-labb",
+      "category": "Reglering",
+      "date": "2026-12-10",
+      "location": "Storbritannien",
+      "summary": "AISI presenterade frivilliga utkast till tekniska bästa praxis för övervakning av riskfylld AI-utveckling, tagna fram efter samtal med bland andra Anthropic, Google DeepMind, Meta och OpenAI inför G20-mötet i Miami.",
+      "source": "AISI (gov.uk)",
+      "url": "https://aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "eu-quality-jobs-act-manskligt-beslut-avsked-2026-12",
+      "title": "Läckt EU-förslag vill tvinga fram mänskligt beslut bakom uppsägningar",
+      "category": "Reglering",
+      "date": "2026-12-09",
+      "location": "EU",
+      "summary": "Enligt ett läckt utkast till EU:s kommande Quality Jobs Act ska det alltid vara en människa, inte ett AI-system, som fattar det slutgiltiga beslutet att säga upp en anställd eller fatta liknande disciplinära beslut.",
+      "source": "Euronews",
+      "url": "https://www.euronews.com/2026/12/09/youre-fired-eu-moves-to-ban-algorithmic-sacking",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "openai-avvecklar-gpt-5-modeller-api-2026-12",
+      "title": "OpenAI pensionerar flera äldre GPT-5-modeller i sitt API",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "OpenAI stängde den 11 december av tillgången till flera modeller från GPT-5-generationen i sitt utvecklar-API, enligt bolagets egen avvecklingsplan som aviserades redan i juni och pekar utvecklare mot nyare ersättare.",
+      "source": "OpenAI",
+      "url": "https://qcode.cc/en/ai-model-releases-december-2026",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

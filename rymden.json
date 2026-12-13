@@ -2,8 +2,8 @@
   "topic": "Rymden",
   "description": "Raketuppskjutningar, rymdsonder, astronomiska upptäckter och rymdindustri. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 154,
+  "last_updated": "2026-12-13",
+  "item_count": 159,
   "items": [
     {
       "id": "ariane-6-amazon-leo-tyngsta-lasten-2026",
@@ -1852,6 +1852,66 @@
       "url": "https://spaceflightnow.com/2026/09/29/nasa-plans-unpiloted-starliner-test-flight-at-end-of-year/",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "oneweb-21-falcon9-flottfornyelse-2026-12",
+      "title": "SpaceX inledde förnyelsen av Onewebs satellitflotta med ny Falcon 9-uppskjutning",
+      "category": "Uppskjutning",
+      "date": "2026-12-07",
+      "location": "",
+      "summary": "En Falcon 9 sköt upp satelliten Oneweb 21 från Vandenberg den 7 december, vilket markerar starten på förnyelsen av Onewebs bredbandskonstellation i låg omloppsbana.",
+      "source": "Astronomy.com",
+      "url": "https://www.astronomy.com/whats-launching-this-week/falcon-9-kicks-off-onewebs-fleet-renewal/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "roman-teleskopet-forsta-bilder-2026-12",
+      "title": "Nasas Romanteleskop visade upp sina första bilder av rymden",
+      "category": "Rymdteleskop",
+      "date": "2026-12-07",
+      "location": "",
+      "summary": "Nasa släppte den 7 december sju första bilder från Nancy Grace Roman-teleskopet, bland annat av Vintergatans centrum och Carinanebulosan, som ett bevis på att instrumenten fungerar inför att vetenskapsarbetet inleds i januari 2027.",
+      "source": "Sky at Night Magazine",
+      "url": "https://www.skyatnightmagazine.com/news/nancy-grace-roman-telescope-first-images",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "chandra-tatast-svarta-hal-paret-tidiga-universum-2026-12",
+      "title": "Röntgenteleskopet Chandra bekräftade det tätaste paret supermassiva svarta hål i det unga universum",
+      "category": "Forskning",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Djupare observationer med röntgenteleskopet Chandra, kompletterade med data från VLT och Hubble, bekräftade två supermassiva svarta hål endast 570 ljusår ifrån varandra i galaxsystemet MG B2016+112, sett som det såg ut när universum var omkring två miljarder år gammalt.",
+      "source": "NASA Chandra X-ray Observatory",
+      "url": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "starship-flight-16-forberedelser-december-2026",
+      "title": "SpaceX testkörde Starships motorer inför nästa testflygning i december",
+      "category": "Rymdindustri",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Övre steget Ship 43 genomgick en fullständig sexmotorstest inför Starships 16:e testflygning, som enligt flygplaneringshandlingar tidigast kan ske den 16 december och ska pröva återvinning av båda stegen samt fler Starlink V3-satelliter.",
+      "source": "Fox Weather",
+      "url": "https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "tianwen-2-asteroidprov-2016-ho3-2026-12",
+      "title": "Kinas sond Tianwen-2 tog sitt första asteroidprov från jordens kvasimåne",
+      "category": "Rymdsond",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Den kinesiska rymdmyndigheten CNSA meddelade att sonden Tianwen-2 den 5 december lyckades samla in sitt första prov från den närjordiska asteroiden 2016 HO3, och sonden kan ta fler prov innan den beräknas återvända till jorden i slutet av 2027.",
+      "source": "The Debrief",
+      "url": "https://thedebrief.org/space/china-s-tianwen-2-spacecraft-successfully-obtains-samples-from-a-mysterious-near-earth-asteroid",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

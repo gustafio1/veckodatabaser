@@ -2,8 +2,8 @@
   "topic": "Kyrkohistoria",
   "description": "Kyrkohistorisk forskning, jubileer, kristen arkeologi, böcker och kulturarv. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 127,
+  "last_updated": "2026-12-13",
+  "item_count": 133,
   "items": [
     {
       "id": "iznik-nicaeakyrkans-lamningar-utgravda-2026",
@@ -1528,6 +1528,78 @@
       "url": "https://www.sussex.ac.uk/broadcast/read/71276",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "nubias-storsta-katedral-dongola-2026",
+      "title": "Nubias största katedral grävs fram på nytt i Sudan",
+      "category": "Arkeologi",
+      "date": "2026-12-11",
+      "location": "Old Dongola, Sudan",
+      "summary": "Ett polsk-sudanesiskt forskarlag har återupptagit utgrävningarna av Jesuskyrkan i Old Dongola, det kristna kungariket Makurias forna huvudstad, och funnit en elva meter lång trappa ner mot kyrkans ursprungliga golv samt resterna av ytterligare en kyrka på övervåningen. Arbetet, som avbrutits av kriget i Sudan, väcker nytt hopp om att kartlägga Nubias kristna storhetstid.",
+      "source": "AFP/EWN, Archaeology Magazine",
+      "url": "https://www.ewn.co.za/2026/12/11/huge-medieval-church-unearthed-in-sudan-after-centuries",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "170-bibelmanuskript-oxyrhynchus-2026",
+      "title": "170 bortglömda bibelmanuskript identifierade i Oxfordsamling",
+      "category": "Arkeologi",
+      "date": "2026-12-06",
+      "location": "Oxyrhynchus, Egypten / Oxford, Storbritannien",
+      "summary": "Inom det nystartade forskningsprojektet Christian Books from Oxyrhynchus har omkring 170 kristna manuskriptfragment, däribland bibeltexter, identifierats i en Oxfordsamling som grävdes fram ur en antik sophög i Oxyrhynchus för över hundra år sedan. Fynden utgör inga nya eller okända bibeltexter, men ger tidigare fysiska belägg för redan kända skriftställen.",
+      "source": "Euro Weekly News",
+      "url": "https://euroweeklynews.com/2026/12/06/170-forgotten-bible-manuscripts-discovered-after-1000-years-could-rewrite-early-christian-history/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "monasticism-manuscript-culture-bruce-2026",
+      "title": "Ny bok om Clunys klosterkultur och manuskript",
+      "category": "Bok",
+      "date": "2026-01-15",
+      "location": "",
+      "summary": "Historikern Scott G. Bruce samlar i boken \"Monasticism and Manuscript Culture in Medieval Europe\" en rad studier om klostret Clunys religiösa och skriftliga kultur under 900–1200-talen. Han gör upp med bilden av Clunys enkla uppgång och fall och visar istället hur klostret var sammanflätat med andra benediktinska och cisterciensiska gemenskaper.",
+      "source": "Cornell University Press",
+      "url": "https://www.readings.com.au/product/9781501784668/monasticism-and-manuscript-culture-in-medieval-europe--scott-g-bruce--2026--9781501784668",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "medeltida-heliga-kvinnor-dodslangtan-barr-2026",
+      "title": "Ny bok om medeltida kvinnors längtan efter döden",
+      "category": "Bok",
+      "date": "2026-02-15",
+      "location": "",
+      "summary": "Litteraturprofessorn Jessica Barr undersöker i \"Medieval Holy Women and the Desire for Death\" hur kristna kvinnor under 1200- till 1400-talen i visionsberättelser och andliga skrifter skildrade dödslängtan som en väg till fullständig förening med Gud. Boken läser källorna inifrån, utifrån hur döden upplevdes, snarare än utifrån ritualer eller mirakelberättelser.",
+      "source": "University of Notre Dame Press",
+      "url": "https://www.umass.edu/comparative-literature/news/jessica-barr-publishes-new-book-medieval-womens-writings",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "svenska-kyrkan-utlandet-400-ar-2026",
+      "title": "Svenska kyrkan i utlandet firade 400 år",
+      "category": "Jubileum",
+      "date": "2026-10-03",
+      "location": "Uppsala",
+      "summary": "Under 2026 har Svenska kyrkan firat att 400 år gått sedan den första utlandsförsamlingen bildades i Paris 1626. Jubileet kulminerade i konferensen Mötesplats 2026 i Uppsala med över 420 deltagare och en högtidlig jubileumsgudstjänst i Uppsala domkyrka, där ärkebiskop Martin Modéus och biskop Erik Eckerdal medverkade.",
+      "source": "Svenska kyrkan",
+      "url": "https://www.svenskakyrkan.se/iutlandet/400",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "lundamotet-tioarsjubileum-2026",
+      "title": "Tio år sedan Lundamötet firades med högtidlig vesper",
+      "category": "Jubileum",
+      "date": "2026-10-31",
+      "location": "Lund",
+      "summary": "Tio år efter undertecknandet av dokumentet \"Från konflikt till gemenskap\" mellan katoliker och lutheraner firades jubileet med en högtidlig vesper i Lunds domkyrka tillsammans med S:t Tomas katolska församling. I vespern, som välsignades av biskop Johan Tyrberg och kardinal Anders Arborelius, medverkade även representanter för Lutherska världsförbundet, Vatikanen och Kyrkornas världsråd.",
+      "source": "Svenska kyrkan / TT",
+      "url": "https://www.svenskakyrkan.se/lundsstift/nyheter/hogtidlig-vesper-markerar-tioarsjubileet-av-lundamotet",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

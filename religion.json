@@ -2,8 +2,8 @@
   "topic": "Religion – Nyheter",
   "description": "Religiösa nyheter från Vatikanen, kyrkor och trossamfund världen över. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 201,
+  "last_updated": "2026-12-13",
+  "item_count": 209,
   "items": [
     {
       "id": "leo-xiv-tyska-studenter-2026",
@@ -2416,6 +2416,102 @@
       "url": "https://www.devdiscourse.com/article/international/4015734-dalai-lama-attends-gaden-ngamchoe-prayers-in-dharamshala",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "vatican-synod-assembly-postponed-2029",
+      "title": "Vatikanen skjuter upp synodens kyrkliga församling till 2029",
+      "category": "Vatikanen",
+      "date": "2026-12-03",
+      "location": "Rom",
+      "summary": "Vatikanen meddelade den 3 december att den kyrkliga församlingen inom synodprocessen om synodalitet flyttas från oktober 2028 till januari–februari 2029, för att ge lokala kyrkor mer tid att förbereda sig. Slutsatserna ska sedan överlämnas till påven Leo XIV, som avgör nästa steg i processen.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/04/vatican-delays-synod-ecclesial-assembly-to-early-2029/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "pope-leo-nepal-diocese-kathmandu-2026",
+      "title": "Leo XIV upphöjer Nepal till eget katolskt stift",
+      "category": "Vatikanen",
+      "date": "2026-12-07",
+      "location": "Kathmandu",
+      "summary": "Påven Leo XIV upphöjde den apostoliska vikarien i Nepal till ett fullvärdigt stift och utnämnde Pius Joseph Perumana till Kathmandus första biskop. Det är den första katolska stiftsbildningen i landets historia, där katolikerna utgör en liten minoritet på omkring 8 000 personer.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/07/pope-leo-xiv-creates-first-catholic-diocese-in-nepal/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "nostra-aetate-60-houston-interfaith-2026",
+      "title": "Katolska, judiska och muslimska ledare möttes i Houston kring Nostra Aetate",
+      "category": "Ekumenik",
+      "date": "2026-12-02",
+      "location": "Houston",
+      "summary": "Vid University of St. Thomas i Houston samlades katolska, judiska och muslimska ledare för att uppmärksamma 60 år sedan Andra Vatikankonciliets dokument Nostra Aetate, som fördömde antisemitism och religiöst hat. Bland talarna fanns ärkebiskop Joe Vásquez och representanter för judiska och muslimska organisationer i staden.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/07/for-such-a-time-as-this-faith-leaders-revisit-nostra-aetate-as-religious-tensions-rise-worldwide/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "dedham-nativity-ice-sign-controversy-2026",
+      "title": "Krubba med skylt om ICE väcker strid i katolsk församling i Massachusetts",
+      "category": "Trossamfund",
+      "date": "2026-12-04",
+      "location": "Dedham, Massachusetts",
+      "summary": "En julkrubba utan den heliga familjen men med en skylt som syftar på immigrationsmyndigheten ICE, uppsatt av församlingen S:t Susanna i Dedham, har väckt kraftig debatt i USA. Bostons katolska ärkestift kräver att skylten tas bort, medan ICE:s tillförordnade chef har kallat displayen avskyvärd och farlig.",
+      "source": "CBS News Boston",
+      "url": "https://www.cbsnews.com/boston/news/nativity-scene-ice-dedham-church",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "swiss-bishops-zundel-beatification-2026",
+      "title": "Schweiziska biskopskonferensen stödjer saligförklaring av Maurice Zundel",
+      "category": "Vatikanen",
+      "date": "2026-12-02",
+      "location": "Chur",
+      "summary": "Vid sin 354:e plenarförsamling i Chur gav Schweiz katolska biskopar klartecken för att inleda en saligförklaringsprocess för prästen och andlige författaren Maurice Zundel, som dog 1975. Biskoparna diskuterade även en kommande universitetsstudie om sexuella övergrepp inom den schweiziska kyrkan.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/07/swiss-bishops-back-beatification-cause-for-priest-and-spiritual-writer-maurice-zundel/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "enrique-shaw-beatification-date-2027",
+      "title": "Datum satt för saligförklaring av argentinske affärsmannen Enrique Shaw",
+      "category": "Vatikanen",
+      "date": "2026-12-03",
+      "location": "Buenos Aires",
+      "summary": "Ärkebiskopen av Buenos Aires meddelade att Enrique Shaw, en argentinsk företagsledare och familjefar, saligförklaras den 17 april 2027 i stadens katedral. Han blir därmed den förste affärsmannen som upphöjs till de saliges skara, med kardinal Ángel Fernández Artime som påvens ställföreträdare vid mässan.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/04/argentine-businessman-enrique-shaw-to-be-beatified-april-17-2027/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "international-buddhist-conference-vaishali-2026",
+      "title": "Internationell buddistkonferens i Vaishali blir en årlig tradition",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "Vaishali, Indien",
+      "summary": "Över tusen munkar och nunnor samt delegater från ett tjugotal länder samlades till den tredagars internationella buddistkonferensen i Vaishali i delstaten Bihar. Delstatens chefsminister Samrat Choudhary meddelade att konferensen nu blir ett återkommande årligt evenemang vid den historiska buddistiska platsen.",
+      "source": "All India Radio (Prasar Bharati)",
+      "url": "https://newsonair.gov.in/bihar-international-buddhist-conference-begins-in-vaishali/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "world-hindu-congress-mumbai-2026",
+      "title": "Mumbai förbereder fjärde upplagan av World Hindu Congress",
+      "category": "Trossamfund",
+      "date": "2026-12-18",
+      "location": "Mumbai",
+      "summary": "Tusentals delegater från över 60 länder väntas till World Hindu Congress i Mumbai den 18–20 december, där RSS-ledaren Mohan Bhagwat håller invigningstalet. Kongressen hålls under RSS:s hundraårsjubileum och lägger särskild vikt vid att engagera unga hinduer i diasporan.",
+      "source": "ThePrint",
+      "url": "https://theprint.in/india/mumbai-to-host-world-hindu-congress-from-dec-18-20-bhagwat-to-deliver-inaugural-address/3065524/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

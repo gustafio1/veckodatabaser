@@ -2,8 +2,8 @@
   "topic": "Katolska kyrkans sociala lära",
   "description": "Den katolska kyrkans sociala lära – principerna och temana som vägleder ett rättvist samhälle. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 179,
+  "last_updated": "2026-12-13",
+  "item_count": 188,
   "items": [
     {
       "id": "liv-och-vardighet",
@@ -2152,6 +2152,114 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-integral-human-development-inseparable-from-evangelization.html",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "laborem-exercens-arbetets-varde-johannes-paulus-ii",
+      "title": "Laborem Exercens – encyklikan om arbetets värde",
+      "category": "Encyklika",
+      "date": "1981-09-14",
+      "location": "Rom",
+      "summary": "I encyklikan Laborem Exercens från 1981 lyfte Johannes Paulus II fram arbetets subjektiva värde och människans företräde framför kapitalet, till minne av 90 år sedan Rerum Novarum. Dokumentet lade grunden för kyrkans moderna syn på fackföreningar, rättvisa löner och arbetarnas värdighet.",
+      "source": "Vatikanens officiella webbplats (vatican.va)",
+      "url": "https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "laudato-si-encyklika-franciskus-miljo",
+      "title": "Laudato Si' – encyklikan om omsorgen om vårt gemensamma hem",
+      "category": "Encyklika",
+      "date": "2015-05-24",
+      "location": "Rom",
+      "summary": "Franciskus encyklika Laudato Si' från 2015 kopplade samman miljöförstöring, fattigdom och social orättvisa i begreppet \"integral ekologi\". Den blev startpunkten för kyrkans fortsatta klimat- och miljöengagemang, som senare klimatmöten alltjämt mäts mot.",
+      "source": "Vatikanens officiella webbplats (vatican.va)",
+      "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "fratelli-tutti-encyklika-franciskus-broderskap",
+      "title": "Fratelli Tutti – encyklikan om broderskap och social vänskap",
+      "category": "Encyklika",
+      "date": "2020-10-03",
+      "location": "Assisi",
+      "summary": "I Fratelli Tutti, undertecknad i Assisi 2020, vidgade Franciskus den katolska socialläran till global solidaritet, dialog mellan religioner och kritik av nationalism och en exkluderande ekonomi. Encyklikan har sedan dess blivit ett centralt referensdokument för kyrkans arbete med migration och fred.",
+      "source": "Vatikanens officiella webbplats (vatican.va)",
+      "url": "https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "dilexi-te-apostolisk-formaning-leo-xiv-fattigdom",
+      "title": "Dilexi Te – Leo XIV:s dokument om kyrkans kärlek till de fattiga",
+      "category": "Dokument",
+      "date": "2025-10-04",
+      "location": "Rom",
+      "summary": "I sin första större text, den apostoliska förmaningen Dilexi Te, satte Leo XIV de fattiga i centrum av kyrkans sociallära och uppmanade biskopar världen över att aktivt försvara de mest utsatta. Dokumentet bygger vidare på Franciskus arv och gör omsorgen om de fattiga till ett mått på trons äkthet.",
+      "source": "Vatikanens officiella webbplats (vatican.va)",
+      "url": "https://www.vatican.va/content/leo-xiv/en/apost_exhortations/documents/20251004-dilexi-te.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "magnifica-humanitas-encyklika-leo-xiv-ai",
+      "title": "Magnifica Humanitas – Leo XIV:s encyklika om AI och människans värdighet",
+      "category": "Encyklika",
+      "date": "2026-05-15",
+      "location": "Rom",
+      "summary": "Leo XIV:s andra encyklika Magnifica Humanitas skriver in artificiell intelligens i den sociallära som inleddes med Rerum Novarum, och varnar för att automatiserad övervakning och AI-styrd kontroll kan undergräva arbetares värdighet och självbestämmande. Encyklikan efterlyser stark reglering och mänsklig kontroll över tekniken till förmån för det gemensamma goda.",
+      "source": "Vatikanens officiella webbplats (vatican.va)",
+      "url": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "leo-xiv-nya-ambassadorer-manniskovardighet-2026",
+      "title": "Leo XIV varnar för att människovärdigheten förmörkas av krig",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "Rom",
+      "summary": "Vid en audiens med fem nya ambassadörer vid Heliga stolen sa Leo XIV att människans värdighet riskerar att skymmas av krig, polarisering och ett försvagat internationellt samarbete. Han framhöll att Vatikanens diplomati, till skillnad från andra staters, inte söker militära, politiska eller ekonomiska fördelar utan enbart försvarar varje människas okränkbara värde.",
+      "source": "Catholic World Report",
+      "url": "https://www.catholicworldreport.com/2026/12/03/leo-xiv-to-new-ambassadors-the-holy-see-promotes-human-dignity-in-a-polarized-world/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "leo-xiv-fem-vagar-till-fred-2026",
+      "title": "Leo XIV presenterar fem vägar till fred för fredsledare",
+      "category": "Nyhet",
+      "date": "2026-12-07",
+      "location": "Rom",
+      "summary": "I ett möte med den franska gruppen Leaders for Peace lade Leo XIV fram fem konkreta sätt att främja fred, som en praktisk tillämpning av CST-principerna om solidaritet och det gemensamma goda i en tid av eskalerande konflikter. Talet knyter an till kyrkans återkommande krav på nedrustning och dialog mellan stater.",
+      "source": "Catholic Culture",
+      "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71482",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "caritas-internationalis-75-ar-kristen-identitet-2026",
+      "title": "Caritas Internationalis uppmanas hålla fast vid sin kristna identitet inför 75-årsjubileet",
+      "category": "Tillämpning",
+      "date": "2026-11-19",
+      "location": "Rom",
+      "summary": "Inför sitt 75-årsjubileum den 12 december manade Leo XIV ledarna för Caritas Internationalis, grundat av Pius XII 1951, att förbli \"stadigt rotade\" i sin kristna identitet samtidigt som organisationen möter krympande globalt bistånd. Mötet visar hur CST:s princip om preferentiell omsorg om de fattiga omsätts i praktiskt hjälparbete världen över.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-to-caritas-internationalis-leo-19-november-2026.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "cop31-kollaps-katolska-organisationer-fossila-bransle-2026",
+      "title": "Katolska organisationer kritiserar COP31:s kollaps och tystnaden om fossila bränslen",
+      "category": "Nyhet",
+      "date": "2026-11-22",
+      "location": "Antalya",
+      "summary": "När FN:s klimattoppmöte COP31 i Antalya slutade utan slutgiltig överenskommelse kritiserade katolska nätverk som CIDSE och Caritas Internationalis att förslaget inte ens nämnde fossila bränslen. Reaktionen är ett direkt uttryck för Laudato Si's krav på integral ekologi och solidaritet med de mest drabbade av klimatförändringarna.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/world/news/2026-11/cop31-un-climate-summit-antalya-catholic-organizations.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

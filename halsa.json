@@ -2,8 +2,8 @@
   "topic": "Hälsa",
   "description": "Forskning om kost, sömn, folkhälsa och medicin. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 90,
+  "last_updated": "2026-12-13",
+  "item_count": 100,
   "items": [
     {
       "id": "vin-medelhavskost-hjartrisk-spanska-kohorter-2026",
@@ -1084,6 +1084,126 @@
       "url": "https://www.sciencedaily.com/releases/2026/10/261020085014.htm",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "somnbrist-komfortatande-overatning-2026",
+      "title": "Sömnbrist kopplas till komfortätande och överätning",
+      "category": "Forskning",
+      "date": "2026-01-20",
+      "location": "",
+      "summary": "En studie på drygt 27 000 brittiska vuxna visar att dålig sömnkvalitet och mindre än sju timmars sömn hänger samman med att äta av uttråkning, stress eller nedstämdhet. Forskarna betonar att studien är observationell och föreslår att bättre sömn kan vara en del av insatser mot ohälsosamma matvanor.",
+      "source": "Loughborough University / Appetite",
+      "url": "https://www.lboro.ac.uk/news-events/news/2026/january/sleepless-nights-linked-to-comfort-and-overeating",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "krononutrition-oversikt-matdygn-somn-2026",
+      "title": "Översikt kartlägger det dubbelriktade sambandet mellan måltidstider och sömn",
+      "category": "Forskning",
+      "date": "2026-10-01",
+      "location": "",
+      "summary": "En narrativ forskningsöversikt om krononutrition går igenom hur tidpunkt för måltider, tidsbegränsat ätande och dygnsrytm hänger ihop med sömnkvalitet. Genomgången pekar på att kost och sömn påverkar varandra ömsesidigt snarare än i en enkel riktning.",
+      "source": "Clocks & Sleep",
+      "url": "https://mdpi.com/2624-5175/8/4/67",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "massling-cdc-varning-usa-december-2026",
+      "title": "CDC varnar för fortsatt mässlingsspridning i USA inför vintern",
+      "category": "Folkhälsa",
+      "date": "2026-12-04",
+      "location": "USA",
+      "summary": "Amerikanska smittskyddsmyndigheten CDC utfärdade den 4 december en varning om pågående mässlingsspridning, med över 7 500 bekräftade fall under året. Varningen går igenom förebyggande åtgärder, hur fall ska identifieras och rapporteras till myndigheterna.",
+      "source": "Immunize.org / CDC",
+      "url": "https://www.immunize.org/news/iz-express/issue/1908",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "borrelia-vaccin-fas3-valor-resultat-2026",
+      "title": "Borreliavaccin visar kliniskt meningsfull skyddseffekt i stor fas 3-studie",
+      "category": "Forskning",
+      "date": "2026-11-18",
+      "location": "",
+      "summary": "Det sexvalenta borreliavaccinkandidaten från Pfizer och Valneva visade omkring 73–75 procents effekt mot bekräftad borreliainfektion i den stora VALOR-studien, även om studien formellt missade sitt primära effektmått. Forskare som presenterade data vid en infektionskonferens beskrev resultaten som kliniskt meningsfulla och vaccinet som väl tolererat.",
+      "source": "Healio Infectious Disease",
+      "url": "https://www.healio.com/news/infectious-disease/20261118/lyme-disease-vaccine-shows-meaningful-efficacy-in-trial",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "medelhavskost-metabolt-syndrom-somnbrist-kvinnor-2026",
+      "title": "Medelhavskost kan dämpa risken för metabolt syndrom hos kvinnor som sover för lite",
+      "category": "Kost",
+      "date": "2026-08-01",
+      "location": "",
+      "summary": "En amerikansk studie av medelålders kvinnor fann att de som åt enligt en medelhavsinspirerad kost hade lägre sannolikhet för metabolt syndrom, och att sambandet var som tydligast bland dem som sov otillräckligt. Resultaten tyder på att kostmönster kan kompensera en del av den ökade risk som kort sömn annars innebär.",
+      "source": "University of Michigan School of Public Health",
+      "url": "https://sph.umich.edu/news/2025posts/mediterranean-style-diet-linked-lower-odds-metabolic-syndrome-women-not-getting-enough-sleep.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "diranersen-tau-lakemedel-tvaarsdata-ctad-2026",
+      "title": "Tau-riktat Alzheimerläkemedel visar fortsatt effekt efter två år",
+      "category": "Medicin",
+      "date": "2026-11-01",
+      "location": "",
+      "summary": "Tvåårsdata från Biogens fas 2-studie CELIA, presenterade på CTAD-konferensen, visar att det tau-riktade läkemedlet diranersen fortsatte att bromsa den kognitiva försämringen hos patienter med Alzheimers sjukdom. Oberoende experter manar ändå till försiktighet och efterlyser bekräftande resultat i en större fas 3-studie.",
+      "source": "UCL / CTAD-konferensen",
+      "url": "https://www.ucl.ac.uk/news/2026/nov/alzheimers-drug-diranersen-shows-increasing-clinical-benefit",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "tarmcancerscreening-dodlighet-stockholm-gotland-2026",
+      "title": "Deltagande i tarmcancerscreening kopplas till 43 procent lägre dödsrisk",
+      "category": "Forskning",
+      "date": "2026-08-20",
+      "location": "Sverige",
+      "summary": "En uppföljning av screeningprogrammet för tjock- och ändtarmscancer i Stockholm-Gotland, med data från över 376 000 personer under upp till 14 år, visar att den som faktiskt deltog i screeningen hade 43 procent lägre risk att dö av sjukdomen. Enbart en inbjudan till screening gav en 26 procent lägre risk.",
+      "source": "JAMA Network Open / Karolinska Institutet, Umeå universitet",
+      "url": "https://news.ki.se/bowel-cancer-screening-could-reduce-mortality-by-over-40-per-cent",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "rorelse-viktigare-an-kost-livslangd-mayo-2026",
+      "title": "Hur mycket vi rör oss kan betyda mer för livslängden än vad vi äter",
+      "category": "Forskning",
+      "date": "2026-11-30",
+      "location": "",
+      "summary": "En genomgång i Mayo Clinic Proceedings av forskare vid Arizona State University och Kaiser Permanente visar att fysisk aktivitet och kondition oftare hänger samman med längre liv än enbart kostkvalitet. Lägst dödlighet sågs hos dem som både åt hälsosamt och var fysiskt aktiva, men författarna betonar att resultaten inte bevisar orsakssamband.",
+      "source": "Mayo Clinic Proceedings",
+      "url": "https://www.news-medical.net/news/20261130/Living-longer-may-depend-more-on-how-much-you-move-than-what-you-eat.aspx",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "variation-traningsformer-lagre-dodlighet-harvard-2026",
+      "title": "Att variera sina träningsformer kopplas till lägre risk för förtida död",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "En Harvard-studie i BMJ Medicine med data från över 111 000 deltagare visar att de som ägnade sig åt flest olika typer av fysisk aktivitet hade 19 procent lägre risk att dö i förtid än de med minst variation. Forskarna påpekar att studien är observationell och bygger på självrapporterad träning.",
+      "source": "BMJ Medicine / Harvard T.H. Chan School of Public Health",
+      "url": "https://hsph.harvard.edu/news/exercise-variety-not-just-amount-linked-to-lower-risk-of-premature-mortality",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "metaanalys-ultraprocessad-mat-9-miljoner-2026",
+      "title": "Stor metaanalys av nästan nio miljoner personer bekräftar riskerna med ultraprocessad mat",
+      "category": "Forskning",
+      "date": "2026-09-01",
+      "location": "",
+      "summary": "En metaanalys i Family Medicine and Community Health, som sammanställer över 50 studier och nästan nio miljoner vuxna, visar att högre konsumtion av ultraprocessad mat genomgående hänger samman med sämre hälsoutfall, inklusive högre dödlighet. Författarna understryker att de underliggande studierna är observationella och inte kan bevisa orsakssamband.",
+      "source": "Family Medicine and Community Health",
+      "url": "https://www.hsph.harvard.edu/news/hsph-in-the-news/ultra-processed-foods-some-more-than-others-linked-to-early-death/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

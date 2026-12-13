@@ -2,8 +2,8 @@
   "topic": "Fotografi",
   "description": "Nya kameror och objektiv, fototeknik, utställningar, tävlingar och fotografer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 139,
+  "last_updated": "2026-12-13",
+  "item_count": 144,
   "items": [
     {
       "id": "canon-eos-r6-v-lanseras-2026",
@@ -1672,6 +1672,66 @@
       "url": "https://www.visitstockholm.com/events/between-worlds/next/",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "viltrox-af-40mm-f12-pro-2026",
+      "title": "Viltrox lanserar objektivet AF 40mm F1.2 Pro för systemkameror",
+      "category": "Produktlansering",
+      "date": "2026-12-10",
+      "location": "",
+      "summary": "Viltrox presenterar ett ljusstarkt 40 mm-objektiv för APS-C-kameror från Canon, Sony och Fujifilm, riktat mot porträtt- och vloggfotografer som vill ha en kompakt men ljusstark standardbrännvidd.",
+      "source": "The Digital Picture",
+      "url": "https://www.the-digital-picture.com/News/Viltrox-Announces-AF-40mm-F1-2-Pro-Lens",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "nikon-nikkor-z-dx-8-16mm-f28-vr-2026",
+      "title": "Nikon bekräftar utveckling av NIKKOR Z DX 8-16mm f/2,8 VR",
+      "category": "Produktlansering",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "Nikon offentliggör att man utvecklar ett nytt ultravidvinkelzoomobjektiv för DX-formatets systemkameror, men pris och exakt lanseringsdatum är ännu inte fastställda.",
+      "source": "Daily Camera News",
+      "url": "https://www.dailycameranews.com/2026/12/nikkor-z-dx-8-16mm-f2-8-vr-development-announced/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "leica-noctilux-m-35mm-f12-asph-2026",
+      "title": "Leica släpper sitt första Noctilux-objektiv i 35 mm för M-systemet",
+      "category": "Produktlansering",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Leica utökar sin extremt ljusstarka Noctilux-serie med en 35 mm f/1,2-variant, den första i den brännvidden för M-kamerasystemet, tänkt för gatufotografer som vill jobba i svagt ljus.",
+      "source": "Kamerabild",
+      "url": "https://www.kamerabild.se/news/leica-noctilux-m-35mm-f/12-asph-the-first-for-leica-m/1668423",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "hasselblad-foundation-sao-paulo-open-call-2026",
+      "title": "Hasselblad Foundation öppnar ansökan till ny kuratorsutbildning i São Paulo",
+      "category": "Bransch",
+      "date": "2026-12-08",
+      "location": "São Paulo",
+      "summary": "Hasselblad Foundation och HDK-Valand bjuder in till en finansierad intensivkurs i fotokuratering i São Paulo, med rese- och deltagarkostnader täckta för de som antas.",
+      "source": "Göteborgs universitet",
+      "url": "https://www.gu.se/en/news/open-call-apply-for-a-funded-intensive-course-in-sao-paulo-2026",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "world-press-photo-contest-2027-oppnar-2026",
+      "title": "World Press Photo Contest 2027 öppnar för anmälan",
+      "category": "Tävling",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Fototävlingen för fotojournalister och dokumentärfotografer öppnade för anmälan den 1 december med deadline i januari 2027, och lägger samtidigt till nya pris­kategorier inom natur och sport.",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

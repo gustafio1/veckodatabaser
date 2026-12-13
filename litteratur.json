@@ -2,8 +2,8 @@
   "topic": "Litteratur",
   "description": "Boksläpp, litterära priser, författarnyheter och förlagsbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 136,
+  "last_updated": "2026-12-13",
+  "item_count": 141,
   "items": [
     {
       "id": "taiwan-travelogue-international-booker-2026",
@@ -1636,6 +1636,66 @@
       "url": "https://via.tt.se/pressmeddelande/4623566/linda-johansson-vinner-barnradions-bokpris-2026",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "therese-bohman-kapitalet-2026",
+      "title": "Therese Bohman aktuell med romanen \"Kapitalet\"",
+      "category": "Författarnyheter",
+      "date": "2026-12-06",
+      "location": "Stockholm",
+      "summary": "Therese Bohmans sjunde roman skildrar en förskollärare som dras in i en besatthet av en kvinna hon följer på sociala medier, med västra Södermalm som fond. Boken diskuterades vid en litteraturafton i Hedvig Eleonora kyrka.",
+      "source": "EFN",
+      "url": "https://efn.se/therese-bohman-egentligen-kan-allt-vara-ett-kapital",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "kristoffer-leandoer-vidare-an-himlen-2026",
+      "title": "Kristoffer Leandoer ger ut essäboken \"Vidare än himlen\"",
+      "category": "Boksläpp",
+      "date": "2026-12-06",
+      "location": "",
+      "summary": "I sin nya essäbok utgår Kristoffer Leandoer från Shakespeare och Bibeln för att utforska hur litteratur uppstår i mötet mellan läsare och text, under devisen att all litteratur är hopp.",
+      "source": "Svenska kyrkan",
+      "url": "https://www.svenskakyrkan.se/stockholmsdomkyrkoforsamling/bocker/vidare-an-himlen",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "konkurrensverket-bonnier-nextory-2026",
+      "title": "Konkurrensverket inleder särskild undersökning av Bonniers köp av Nextory",
+      "category": "Bransch",
+      "date": "2026-11-11",
+      "location": "",
+      "summary": "Konkurrensverket går vidare till en fördjupad utredning av Bonnier Books förvärv av ljudbokstjänsten Nextory, sedan myndigheten inte kunnat utesluta skadlig påverkan på konkurrensen mot bland annat Bookbeat. Beslut om affären väntas senast i mars.",
+      "source": "Realtid",
+      "url": "https://www.realtid.se/bors-finans/bonniers-kop-av-nextory-hotas-konkurrensverket-kan-satta-stopp/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "bonnierforlagen-marknadsavdelningar-2026",
+      "title": "Bonnierförlagen slår ihop sina marknadsavdelningar",
+      "category": "Bransch",
+      "date": "2026-11-20",
+      "location": "",
+      "summary": "Bonnierförlagens tidigare separata marknads- och informationsavdelningar samlas i en gemensam organisation, samtidigt som en ny enhet för nya affärer och partnerskap bildas. Förlagsgruppen ger tillsammans ut omkring 700 titlar per år.",
+      "source": "Realtid",
+      "url": "https://www.realtid.se/bors-finans/bonnierforlagen-slas-ihop/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "anna-hallberg-svenska-akademien-2026",
+      "title": "Anna Hallberg tar plats i Svenska Akademien på stol 18",
+      "category": "Nyhet",
+      "date": "2026-12-20",
+      "location": "Stockholm",
+      "summary": "Poeten och litteraturkritikern Anna Hallberg, invald i Akademien i maj, installeras formellt vid högtidssammankomsten den 20 december och efterträder Tua Forsström på stol 18. Hallberg debuterade 2001 med diktsamlingen \"Friktion\".",
+      "source": "Sweden Herald",
+      "url": "https://swedenherald.com/article/anna-hallberg-elected-new-member-of-the-swedish-academy",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Kultur",
   "description": "Nya kulturevenemang i Sverige – festivaler, konserter, utställningar och scenkonst. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 183,
+  "last_updated": "2026-12-13",
+  "item_count": 191,
   "items": [
     {
       "id": "sweden-rock-2026",
@@ -2263,6 +2263,102 @@
       "url": "https://pepparkakshus.arkdes.se/en/how-it-works",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "nobelkonserten-2026",
+      "title": "Nobelkonserten 2026 i Stockholm slutsåld",
+      "category": "Konsert",
+      "date": "2026-12-08",
+      "location": "Stockholm",
+      "summary": "Under Nobelveckan arrangerades Nobel Prize Concert i Stockholm den 8 december, en konsert som liksom Luciakonserterna i Uppsala domkyrka blev slutsåld i förväg.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/konserter-sverige-vecka-50-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "miniatyrer-kalmar-slott-2026",
+      "title": "Miniatyrer – en värld i detalj öppnar på Kalmar slott",
+      "category": "Utställning",
+      "date": "2026-12-10",
+      "location": "Kalmar",
+      "summary": "Utställningen Miniatyrer – en värld i detalj hade premiär på Kalmar slott den 10 december och bjuder besökarna på minutiöst detaljerade miniatyrvärldar.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/evenemang-sverige-vecka-50-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "phoebe-bridgers-stockholm-2026",
+      "title": "Phoebe Bridgers spelade i Stockholm",
+      "category": "Konsert",
+      "date": "2026-12-12",
+      "location": "Stockholm",
+      "summary": "Den amerikanska singer-songwritern Phoebe Bridgers gästspelade i Stockholm den 12 december, en av veckans mest efterlängtade konserter enligt Hurbras evenemangsguide.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/konserter-sverige-vecka-50-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "bo-kaspers-orkester-cirkus-2026",
+      "title": "Bo Kaspers Orkester tre kvällar på Cirkus",
+      "category": "Konsert",
+      "date": "2026-12-10",
+      "location": "Stockholm",
+      "summary": "Bo Kaspers Orkester spelade tre konsertkvällar på Cirkus i Stockholm, 10–12 december, som en del av veckans fullspäckade konsertutbud.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/konserter-sverige-vecka-50-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "en-dag-kommer-alla-dramaten-2026",
+      "title": "Urpremiär på Dramaten för Omar El Akkad-dramatisering",
+      "category": "Urpremiär",
+      "date": "2026-12-11",
+      "location": "Stockholm",
+      "summary": "Sara Stridsbergs dramatisering av Omar El Akkads prisbelönta roman hade urpremiär på Dramatens Lilla scen den 11 december.",
+      "source": "TT/Dramaten",
+      "url": "https://via.tt.se/pressmeddelande/4657604/en-dag-kommer-alla-alltid-att-ha-varit-mot-det-har?publisherId=1706167",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "stilleben-kulturhuset-stadsteatern-2026",
+      "title": "Premiär för Marie-Louise Ekmans Stilleben",
+      "category": "Urpremiär",
+      "date": "2026-12-11",
+      "location": "Stockholm",
+      "summary": "Marie-Louise Ekmans pjäs Stilleben hade premiär på Stora scenen på Kulturhuset Stadsteatern den 11 december.",
+      "source": "TT/Kulturhuset Stadsteatern",
+      "url": "https://via.tt.se/pressmeddelande/4659879/premiar-for-marie-louise-ekmans-stilleben?lang=sv",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "tco-kulturpris-2026",
+      "title": "LILITH och Jessica Westerberg får TCO:s kulturpris",
+      "category": "Pris",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "Konstnärsduon LILITH tilldelades TCO:s kulturpris 2026 och glaskonstnären Jessica Westerberg fick kulturprisstipendiet, i ett pris som delats ut sedan 1974.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4664976/lilith-och-jessica-westerberg-far-tcos-kulturpris-och-kulturprisstipendium-2026?publisherId=3236254",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "linkopings-kulturpriser-2026",
+      "title": "Babettes kulturhus får Sven Lyra-priset i Linköping",
+      "category": "Pris",
+      "date": "2026-12-09",
+      "location": "Linköping",
+      "summary": "Linköpings kulturpriser 2026 delades ut vid en ceremoni på Passagen Linköpings konsthall, där Babettes kulturhus tilldelades Sven Lyra-priset.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4681292/linkopings-kulturpriser-2026-babettes-kulturhus-far-sven-lyra-priset?publisherId=849190",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

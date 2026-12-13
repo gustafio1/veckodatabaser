@@ -2,8 +2,8 @@
   "topic": "Sport – Fotboll, Tennis & Bordtennis",
   "description": "Nyheter inom fotboll, tennis och bordtennis med svenskt fokus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 173,
+  "last_updated": "2026-12-13",
+  "item_count": 178,
   "items": [
     {
       "id": "allsvenskan-sommaruppehall-2026",
@@ -2064,6 +2064,66 @@
       "url": "https://www.ewn.co.za/2026/11/23/alcaraz-downs-zverev-to-win-atp-finals-for-first-time",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "moregardh-forlust-wtt-finals-final-hongkong-2026",
+      "title": "Möregårdh föll i WTT Finals-finalen mot Harimoto",
+      "category": "Resultat",
+      "date": "2026-12-13",
+      "location": "Hongkong",
+      "summary": "Truls Möregårdh förlorade finalen i WTT Finals mot japanen Tomokazu Harimoto med 4–2 i set efter att ha haft fyra setbollar i det femte avgörandet. Möregårdh tar ändå en stor prissumma för sin andraplats.",
+      "source": "SVT Sport",
+      "url": "https://www.svt.se/sport/bordtennis/truls-moregardh-foll-i-finalen",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "mjallby-forlust-pafos-helsingborg-2026",
+      "title": "Mjällby föll mot Pafos i Helsingborg men kan ännu nå slutspel",
+      "category": "Resultat",
+      "date": "2026-12-10",
+      "location": "Helsingborg",
+      "summary": "Mjällby förlorade 0–1 mot cypriotiska Pafos i Conference League efter ett mål av brassen Anderson. Matchen spelades i Helsingborg eftersom hemmaarenan Strandvallen inte uppfyllde UEFA:s krav, och laget ligger tvåa från botten inför den sista omgången borta mot Atalanta.",
+      "source": "Sweden Herald",
+      "url": "https://swedenherald.com/article/mjallby-fell-can-still-reach-the-playoffs",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "champions-league-omgang-6-resultat-december-2026",
+      "title": "Champions League: Real Madrid vände mot Arsenal, Dortmund slog Inter",
+      "category": "Resultat",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "I ligafasens sjätte omgång vann Real Madrid 4–2 mot Arsenal och Borussia Dortmund slog Inter med 2–1, medan Liverpool föll mot Porto. Flera lag kämpar nu om topplaceringarna inför slutspelsstriden.",
+      "source": "PSG.fr",
+      "url": "https://www.psg.fr/en/content/the-results-from-matchday-6-of-the-uefa-champions-league-aston-villa-fc-v-paris-saint-germain-20262027",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "uts-gothenburg-scandinavium-season-finale-2026",
+      "title": "UTS Tour avslutade säsongen med miljondollarshow i Göteborg",
+      "category": "Tävling",
+      "date": "2026-12-12",
+      "location": "Göteborg",
+      "summary": "Uppvisningsserien UTS Tour gjorde Sverigedebut när säsongens avslutande Super Stage gick av stapeln i Scandinavium. Åtta av världens bästa manliga spelare tävlade om totalt en miljon dollar i prispengar och titeln som årets bäste på touren.",
+      "source": "UTS Tour",
+      "url": "https://www.uts.live/league-2026/gothenburg/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "birmingham-vardvar-august-priske-djurgarden-2026",
+      "title": "Allsvenskans skyttekung värvad av engelska Birmingham",
+      "category": "Transfer",
+      "date": "2026-01-21",
+      "location": "",
+      "summary": "Birmingham City värvade dansken August Priske, som föregående säsong blev skyttekung i Allsvenskan med Djurgården, på ett långtidskontrakt efter konkurrens från flera europeiska klubbar. Övergången beskrevs som historisk för den svenska klubben.",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.com/news/soccer-championship-birmingham-sign-allsvenskan-leading-goal-scorer-august-priske-on-long-term-contract/Ov3T1SOH",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Löpning",
   "description": "Lopp och maraton, svensk löparelit, träningsforskning och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 136,
+  "last_updated": "2026-12-13",
+  "item_count": 141,
   "items": [
     {
       "id": "stockholm-marathon-kiptoo-vinner-2026",
@@ -1618,6 +1618,66 @@
       "url": "https://www.marathons.com/sv/utrustning/nike-visar-upp-alphafly-4-den-nya-raketen-som-ska-sla-alla-maratonrekord_zgd1",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "terrang-em-belgrad-cernjul-lorstad-2026",
+      "title": "Cernjul och Lörstad tävlar för Sverige i terräng-EM i Belgrad",
+      "category": "Tävling",
+      "date": "2026-12-13",
+      "location": "Belgrad",
+      "summary": "Sverige representeras av ungdomslöparna Carmen Cernjul och Sebastian Lörstad i söndagens EM i terränglöpning i Belgrad, där drygt 600 löpare från 41 länder deltar. Lörstad vann SM i terräng i höstas och Cernjul har ett färskt svenskt juniorrekord på 3 000 meter inomhus.",
+      "source": "hurbra.se",
+      "url": "https://hurbra.se/terrang-em-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "adidas-adizero-evo-sl-2-lansering-2026",
+      "title": "Adidas lanserade uppföljaren Adizero Evo SL 2",
+      "category": "Utrustning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Adidas nya tävlingssko Adizero Evo SL 2 släpptes den 1 december och väger fyra gram mindre än föregångaren, samtidigt som energireturen enligt tillverkaren ökat med nio procent. Skon kostar 150 euro och är den senaste i raden av superskor inför vinterns stora maraton.",
+      "source": "Marathon Handbook",
+      "url": "https://marathonhandbook.com/adidas-adizero-evo-sl-2/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "goteborgsvarvet-2027-slutsalt-rekord-2026",
+      "title": "Göteborgsvarvet 2027 slutsålt redan efter två dagar",
+      "category": "Nyhet",
+      "date": "2026-05-26",
+      "location": "Göteborg",
+      "summary": "Göteborgsvarvet, världens största halvmaraton, sålde slut på platserna till 2027 års upplaga redan efter bara två dagars anmälan – det tidigaste slutsälj i tävlingens historia. Fältet väntas bli det mest jämställda hittills, med nästan hälften kvinnor bland deltagarna.",
+      "source": "Göteborgsvarvet",
+      "url": "https://www.goteborgsvarvet.se/en/news/goteborgsvarvet-2027-is-sold-out",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "kipchoge-melbourne-marathon-seger-varldsturne-2026",
+      "title": "Kipchoge vann Melbourne Marathon och fortsätter sin kontinentturné",
+      "category": "Nyhet",
+      "date": "2026-10-11",
+      "location": "Melbourne",
+      "summary": "Eliud Kipchoge tog sin första maratonseger på tre år när han vann Melbourne Marathon på nytt banrekord, 2:09:10, vid 41 års ålder. Segern är den tredje kontinenten i hans pågående projekt att springa maraton på alla sju kontinenter under två år.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/sports/2026/10/11/kenyas-eliud-kipchoge-wins-his-first-marathon-in-three-years-in-melbourne",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "sifo-unga-kvinnor-lopning-lidingoloppet-2026",
+      "title": "Undersökning: Två av tre unga kvinnor tränar löpning",
+      "category": "Forskning",
+      "date": "2026-04-01",
+      "location": "",
+      "summary": "En Sifo-undersökning inför Lidingöloppet visar att 67 procent av unga kvinnor mellan 18 och 29 år uppger att de springer, vilket gör löpning till en av de snabbast växande motionsformerna bland unga i Sverige. Nästan sex av tio män i 30–49-årsåldern tränar också löpning.",
+      "source": "TT/Sifo",
+      "url": "https://via.tt.se/pressmeddelande/4323760/sifo-trendskifte-2-av-3-unga-tjejer-tranar-lopning?publisherId=3236869",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

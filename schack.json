@@ -2,8 +2,8 @@
   "topic": "Schack",
   "description": "Stora turneringar, elitspelare, onlineschack, svenskt schack och talanger. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 132,
+  "last_updated": "2026-12-13",
+  "item_count": 139,
   "items": [
     {
       "id": "sindarov-vinner-kandidatturneringen-2026",
@@ -1574,6 +1574,90 @@
       "url": "https://chess.com/news/view/fide-carlsen-total-chess-forfeits-ethics-commission",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "sindarov-varldsmastare-schack-geneve-2026",
+      "title": "Javokhir Sindarov krönt till schackvärldsmästare i Genève",
+      "category": "Tävling",
+      "date": "2026-12-12",
+      "location": "Genève",
+      "summary": "Uzbekistanske Javokhir Sindarov, 21 år, säkrade VM-titeln mot Gukesh Dommaraju efter remi i det 13:e partiet och blev därmed historiens 19:e världsmästare. Sindarov vann matchen med 7,5–5,5 och tog hem en prissumma på 1,45 miljoner dollar.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "tata-steel-chess-2027-falt-sindarov-abdusattorov",
+      "title": "Nykrönte världsmästaren Sindarov klar för Tata Steel Chess 2027",
+      "category": "Nyhet",
+      "date": "2026-11-25",
+      "location": "Wijk aan Zee",
+      "summary": "Arrangörerna presenterade mästarfältet till 89:e upplagan av Tata Steel Chess, som spelas 15–31 januari 2027, med nyblivne världsmästaren Sindarov i täten tillsammans med Abdusattorov, Keymer, Firouzja och Giri.",
+      "source": "ChessBase",
+      "url": "https://en.chessbase.com/post/tata-steel-chess-2027-announcement",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "fide-vm-snabbschack-blixt-istanbul-datum-2026",
+      "title": "Fyra VM-titlar avgörs i Istanbul mellan jul och nyår",
+      "category": "Tävling",
+      "date": "2026-12-08",
+      "location": "Istanbul",
+      "summary": "FIDE bekräftar att världsmästerskapen i snabbschack spelas 26–28 december och i blixtschack 29–30 december på WOW Istanbul Hotel & Convention Center, med fyra titlar på spel i herr- och damklassen.",
+      "source": "FIDE",
+      "url": "https://worldrapidandblitz.fide.com",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "chesscom-fog-of-war-championship-december-2026",
+      "title": "Säsongens sista community-mästerskap: Fog of War avgörs 17–18 december",
+      "category": "Onlineschack",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Chess.coms Fog of War-mästerskap, där spelarna bara ser rutor sina pjäser kan nå, avslutar årets serie av community-mästerskap med en prispott på 2 500 dollar.",
+      "source": "Chess.com",
+      "url": "https://www.chess.com/news/view/announcing-chesscom-fog-of-war-championship-2026",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "yakubboev-vinner-freestyle-friday-fyravagsdrabbning-2026",
+      "title": "Yakubboev vann årets sista Freestyle Friday på tiebreak",
+      "category": "Onlineschack",
+      "date": "2026-12-04",
+      "location": "",
+      "summary": "Nodirbek Yakubboev gick om Pranav V, Parham Maghsoodloo och Ian Nepomniachtchi på tiebreak sedan alla fyra slutat på 8,5 poäng, och säkrade samtidigt sin plats i slutspelet om 2027 års Freestyle Chess-VM.",
+      "source": "Chess.com",
+      "url": "https://www.chess.com/news/view/yakubboev-wins-freestyle-friday-dec-4-2026",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "nakamura-pranesh-titled-tuesday-december-8-2026",
+      "title": "Pranesh klättrar i jakten på Esports World Cup-plats",
+      "category": "Onlineschack",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "GM Pranesh vann Titled Tuesday den 8 december och stärkte sitt läge i kvalet till 2027 års Esports World Cup, i en säsong där Nakamura annars dominerat ställningen i Community Chess Tour.",
+      "source": "Chess.com",
+      "url": "https://chess.com/news/view/pranesh-wins-titled-tuesday-december-8-2026",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "carlsen-move-cup-barcelona-2027-ettsekund-inkrement",
+      "title": "Carlsen gör entré i ny snabbschackserie i Barcelona med endast en sekunds inkrement",
+      "category": "Nyhet",
+      "date": "2026-12-09",
+      "location": "Barcelona",
+      "summary": "Magnus Carlsen toppar fältet i den nystartade MOVE Cup i Barcelona, ett evenemang med den extremt korta tidkontrollen en sekunds inkrement per drag, som blir hans första större tävling under 2027.",
+      "source": "Chess.com",
+      "url": "https://chess.com/news/view/carlsen-move-cup-barcelona-2027",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

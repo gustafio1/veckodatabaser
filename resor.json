@@ -2,8 +2,8 @@
   "topic": "Resor",
   "description": "Forskning om resmål, hållbart resande, flyg och tågresor. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-06",
-  "item_count": 133,
+  "last_updated": "2026-12-13",
+  "item_count": 140,
   "items": [
     {
       "id": "hamndresor-till-udda-resmal-2026",
@@ -1600,6 +1600,90 @@
       "url": "https://euroweeklynews.com/2026/12/03/flying-from-barcelona-this-christmas-36-day-security-strike-due-to-start-today/",
       "added_on": "2026-12-06",
       "collected_week": "2026-W49"
+    },
+    {
+      "id": "airbaltic-eu-raddningsstod",
+      "title": "EU klubbar räddningsstöd på 175 miljoner euro till airBaltic",
+      "category": "Flyg",
+      "date": "2026-12-01",
+      "location": "Lettland",
+      "summary": "EU-kommissionen har godkänt en lettisk statlig garanti på upp till 175 miljoner euro för att hålla det krisdrabbade flygbolaget airBaltic flygande i ytterligare sex månader. Stödet är kopplat till en tidigare amerikansk konkursfinansiering och kräver antingen återbetalning eller en omstruktureringsplan inom tidsramen.",
+      "source": "Air Journal / Europeiska kommissionen",
+      "url": "https://www.air-journal.fr/en/2026-12-02-the-european-commission-approves-latvias-rescue-aid-for-airbaltic-5280158.html",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "swedavia-trafik-november-oforandrad",
+      "title": "Flygresandet på svenska flygplatser stod still i november",
+      "category": "Statistik",
+      "date": "2026-12-03",
+      "location": "Sverige",
+      "summary": "Swedavias tio flygplatser hanterade drygt 2,5 miljoner passagerare i november, i stort sett samma nivå som ett år tidigare. Bolaget pekar på minskad kapacitet hos flygbolagen samt stigande bränslepriser och global osäkerhet som förklaring till den försiktiga utvecklingen.",
+      "source": "Swedavia",
+      "url": "https://www.swedavia.com/about-swedavia/swedaviasnewsroom/2026/air-travel-remained-at-the-same-level-as-last-year-in-november/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "klm-installer-flyg-jul-2026",
+      "title": "KLM stryker 92 långdistansflyg inför julen på grund av flygplansbrist",
+      "category": "Flyg",
+      "date": "2026-12-04",
+      "location": "Nederländerna",
+      "summary": "KLM ställer in 46 inkommande och 46 utgående långdistansflyg under andra halvan av december efter att skadade plan och brist på reservdelar gjort att bolaget inte klarar hela sitt schema. Bolaget uppger att man hellre stryker flygningar i god tid än riskerar kaos i sista minuten under högtiderna.",
+      "source": "Aerotime",
+      "url": "https://www.aerotime.aero/articles/klm-cancels-nearly-100-flights-during-christmas-period-due-to-lack-of-aircraft",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "sas-nya-flyg-thailand-vinter",
+      "title": "SAS öppnar nya direktlinjer till Thailand i vinterprogrammet",
+      "category": "Resmål",
+      "date": "2026-12-08",
+      "location": "Thailand",
+      "summary": "SAS har startat nya direktflyg från Köpenhamn till Krabi och Phuket med Airbus A350, med premiäravgångar den 8 respektive 9 december. Satsningen är en del av bolagets vinterprogram 2026/27 som även omfattar nya rutter till Dubai.",
+      "source": "SAS / Cision",
+      "url": "https://news.cision.com/sas/r/sas-launches-new-long-haul-routes-to-dubai-and-thailand-for-winter-2026-27,c4299055",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "apollo-sju-resetrender-2027",
+      "title": "Researrangör pekar ut sju resetrender inför 2027",
+      "category": "Trend",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Enligt en ny trendspaning från Apollo, baserad på bokningsdata och undersökningar hos bland annat Booking.com och Expedia, väljer allt fler resenärer att prioritera stora resedrömmar direkt i stället för att skjuta upp dem. Trenderna pekar också mot kortare men mer upplevelsefokuserade resor.",
+      "source": "TT / Apollo",
+      "url": "https://via.tt.se/pressmeddelande/4679369/sju-resetrender-for-2027?lang=sv",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "sj-nattag-stockholm-narvik-utan-byte",
+      "title": "SJ inför nattåg utan byte mellan Stockholm och Narvik",
+      "category": "Tåg",
+      "date": "2026-12-13",
+      "location": "Sverige/Norge",
+      "summary": "I samband med tidtabellsskiftet den 13 december börjar SJ köra en direkt nattågsförbindelse Stockholm–Kiruna–Narvik utan byte i Boden. SJ har samtidigt tilldelats trafiken till övre Norrland för kommande år, och flera nya tågförbindelser, bland annat ett direkttåg Jönköping–Stockholm, startar samma dag.",
+      "source": "TT / SJ",
+      "url": "https://via.tt.se/pressmeddelande/4679502/sj-borjar-kora-nattag-stockholm-narvik-utan-byte?lang=sv",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
+    },
+    {
+      "id": "wizz-air-malmo-pristina",
+      "title": "Wizz Air öppnar ny linje mellan Malmö och Pristina",
+      "category": "Resmål",
+      "date": "2026-12-15",
+      "location": "Sverige/Kosovo",
+      "summary": "Wizz Air utökar sin trafik från Malmö Airport med en ny direktlinje till Pristina i Kosovo, med tre avgångar i veckan på en Airbus A321neo. Satsningen är ett led i flygbolagets fortsatta expansion på den sydsvenska marknaden.",
+      "source": "Swedavia / Aviation24",
+      "url": "https://www.aviation24.be/airlines/wizz-air/wizz-air-to-launch-malmo-pristina-route-in-december-2026/",
+      "added_on": "2026-12-13",
+      "collected_week": "2026-W50"
     }
   ]
 }

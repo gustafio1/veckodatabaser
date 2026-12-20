@@ -3,7 +3,7 @@
   "description": "Kartor och kartografi, upptäckter, klimat- och landskapsförändringar och platser. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-12-20",
-  "item_count": 123,
+  "item_count": 128,
   "items": [
     {
       "id": "sanborn-kartor-webbtjanst-2026",
@@ -1478,6 +1478,66 @@
       "summary": "En satellitbild tagen av Landsat 9 i början av december 2026 visar den ryska vulkanen Sjiveluch på Kamtjatkahalvön, en av regionens mest aktiva vulkaner. Bilden används av forskare för att övervaka askplymer och lavaflöden som kan påverka flygtrafik och landskap i området.",
       "source": "NASA Earth Observatory / ScienceDaily",
       "url": "https://www.sciencedaily.com/news/earth_climate/volcanoes/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "antarktis-subglacial-karta-vetenskap-2026",
+      "title": "Mest detaljerade kartan hittills över landskapet under Antarktis is",
+      "category": "Forskning",
+      "date": "2026-01-15",
+      "location": "Antarktis",
+      "summary": "Forskare lett från University of Edinburgh har med satellitbilder och isflödesfysik, i stället för enbart radarmätningar, skapat den hittills mest detaljerade kartan över terrängen under Antarktis inlandsis. Studien, publicerad i Science, identifierar över 30 000 tidigare okända kullar samt djupa kanjoner och dalar som styr hur snabbt glaciärerna ovanför kan röra sig.",
+      "source": "Science / University of Edinburgh",
+      "url": "https://www.ed.ac.uk/news/antarcticas-subglacial-world-revealed-in-unprecedented-detail",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "hongkong-varmaste-decemberdagen-rekord-2026",
+      "title": "Hongkong fick sin varmaste decemberdag någonsin",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "Hongkong",
+      "summary": "Den 3 december uppmättes 28,9 grader i Hongkong, det högsta för december sedan mätningarna inleddes 1884. Observatoriet pekar på en mycket varm höst och ett starkt El Niño som förklaring, och bara några dagar senare slogs även rekordet för högsta nattemperatur i december.",
+      "source": "SCMP / Euronews",
+      "url": "https://www.scmp.com/news/hong-kong/society/article/3376707/winter-gone-hong-kong-swelters-through-its-hottest-december-day-record",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "thwaites-glaciaren-sediment-studie-2026",
+      "title": "Seismiska mätningar avslöjar varierande sediment under Thwaitesglaciären",
+      "category": "Forskning",
+      "date": "2026-12-04",
+      "location": "Antarktis",
+      "summary": "En studie publicerad i JGR: Earth Surface kombinerar seismiska mätningar med teori om kornskjuvning för att kartlägga marken under Thwaitesglaciären. Resultaten visar att uppströmssluttningar har hårt, kompakt sediment medan nedströmssluttningar har mjukare material – kunskap som kan förbättra modeller för hur snabbt glaciären kan kollapsa.",
+      "source": "Eos / JGR: Earth Surface",
+      "url": "https://eos.org/editor-highlights/new-constraints-on-thwaites-glaciers-subglacial-materials",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "factorian-deep-sodra-oceanen-kartlagd",
+      "title": "\"Factorian Deep\" kartlagd som djupaste punkten i södra Antarktiska oceanen",
+      "category": "Fynd",
+      "date": "2026-06-07",
+      "location": "Södra Oceanen",
+      "summary": "Forskare har för första gången kartlagt \"Factorian Deep\", en nyupptäckt djuphavsgrop på omkring 7 437 meters djup som nu räknas som djupaste punkten i Antarktis södra ocean. Fyndet, publicerat i Scientific Data, bygger på högupplöst sonarkartläggning av havsbotten.",
+      "source": "Live Science / Scientific Data",
+      "url": "https://www.livescience.com/antarctica-southern-ocean-factorian-deep",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "ocean-discovery-league-karta-havsbotten-2026",
+      "title": "Ocean Discovery League pekar ut 10 000 platser att utforska på havsbotten",
+      "category": "Forskning",
+      "date": "2026-04-01",
+      "location": "",
+      "summary": "Organisationen Ocean Discovery League har tagit fram en global karta med 10 000 prioriterade platser för framtida djuphavsutforskning, med metoder publicerade i Science Advances. Kartan ska hjälpa forskare att rikta knappa resurser dit kunskapsluckorna om havsbotten är som störst – fortfarande är bara knappt 29 procent av världshavens botten högupplöst kartlagd.",
+      "source": "National Geographic / Science Advances",
+      "url": "https://www.nationalgeographic.com/environment/article/katy-croff-bell-10000-map-deep-ocean-floor",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
     }

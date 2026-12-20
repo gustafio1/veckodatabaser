@@ -3,7 +3,7 @@
   "description": "Forskning om resmål, hållbart resande, flyg och tågresor. Uppdateras varje vecka.",
   "schema_version": 1,
   "last_updated": "2026-12-20",
-  "item_count": 146,
+  "item_count": 151,
   "items": [
     {
       "id": "hamndresor-till-udda-resmal-2026",
@@ -1754,6 +1754,66 @@
       "summary": "I en uppföljande artikel i Annals of Tourism Research sammanfattar forskarna Yang Yang och Carol X. Zhang hur covid-19-pandemin format turismforskningen fem år senare, som avslutning på tidskriftens samlade coronasamling. De varnar för att många tidiga pandemistudier bidrog med förvånansvärt lite nytt och drar lärdomar om hur forskningsfältet bör undvika liknande kvalitetsproblem vid framtida kriser.",
       "source": "Annals of Tourism Research",
       "url": "https://doi.org/10.1016/j.annals.2026.104216",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "sas-nonstop-phuket-krabi-koepenhamn-2026",
+      "title": "SAS öppnar nya direktlinjer från Köpenhamn till Phuket och Krabi",
+      "category": "Nyhet",
+      "date": "2026-12-09",
+      "location": "Köpenhamn",
+      "summary": "SAS har lanserat nonstopflyg från Köpenhamn till Krabi och Phuket i Thailand, som en del av bolagets utökade långdistansprogram för vintersäsongen 2026/27. Linjerna trafikeras fram till slutet av mars 2027 och är ett av flera tecken på att skandinaviska flygbolag satsar på nya fjärrdestinationer i Asien.",
+      "source": "Air Journal / SAS Group",
+      "url": "https://www.air-journal.fr/en/2026-12-09-sas-takes-off-for-phuket-and-krabi-thailand-in-three-non-stop-stops-from-copenhagen-5280425.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "etihad-goteborg-abu-dhabi-arsrunt-2026",
+      "title": "Etihad gör Göteborg–Abu Dhabi till en årsrunt-linje efter stark efterfrågan",
+      "category": "Nyhet",
+      "date": "2026-12-17",
+      "location": "Göteborg",
+      "summary": "Etihad Airways invigde den 17 december den första direktlinjen någonsin mellan Sverige och Förenade Arabemiraten, med flyg mellan Göteborg Landvetter och Abu Dhabi. Efter stark bokningsefterfrågan har Swedavia och Etihad uppgraderat linjen från säsongstrafik till helårstrafik med en Airbus A321LR.",
+      "source": "Swedavia / Aviation24",
+      "url": "https://www.swedavia.com/landvetter/news/etihad-airways-launches-service-from-goteborg-landvetter-airport/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "capri-turistgrupper-tak-sommaren-2026",
+      "title": "Capri inför tak för turistgrupper inför sommaren 2026",
+      "category": "Nyhet",
+      "date": "2026-12-01",
+      "location": "Capri, Italien",
+      "summary": "Ön Capri, som under högsäsong kan ta emot upp till 50 000 besökare om dagen trots en fast befolkning på runt 13 000–15 000, inför nu begränsningar för hur stora turistgrupper får vara. Åtgärden är ett av flera svenska och europeiska exempel på hur populära resmål försöker hantera overtourism.",
+      "source": "Fodor's / sammanställning av researapporter",
+      "url": "https://www.fodors.com/news/photos/no-list-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "venedig-dagsturistavgift-utokad-2026",
+      "title": "Venedig utökar dagsturistavgiften till fler dagar 2026",
+      "category": "Nyhet",
+      "date": "2026-12-01",
+      "location": "Venedig, Italien",
+      "summary": "Från och med 2026 måste dagsbesökare i Venedig betala inträdesavgift från fredag till söndag under april, maj, juni och juli, en utökning jämfört med tidigare år. Beslutet är en del av stadens fortsatta arbete för att dämpa det stora trycket av dagsturister på historiska centrum.",
+      "source": "Sammanställning av researapporter (bl.a. Fodor's)",
+      "url": "https://www.fodors.com/news/photos/no-list-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "leeds-studie-flyg-till-tag-semester-2024",
+      "title": "Studie: 41 procent av brittiska flygresenärer skulle kunna ta tåget i stället",
+      "category": "Forskning",
+      "date": "2024-12-02",
+      "location": "Storbritannien",
+      "summary": "Forskare vid University of Leeds visar i en studie i Transportation Research Part D att 41 procent av Storbritanniens flygpassagerare reser på sträckor som går att göra med tåg på under 24 timmar – men att dessa resor bara står för 14 procent av flygets utsläpp, eftersom långdistansflyg dominerar klimatpåverkan. Forskarna föreslår paketresor med tåg och byte av resmål som sätt att minska flygberoendet.",
+      "source": "University of Leeds",
+      "url": "https://environment.leeds.ac.uk/see/news/article/5875/switching-planes-for-trains-to-decarbonise-holidays",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
     }

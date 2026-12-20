@@ -2,8 +2,8 @@
   "topic": "Filosofi",
   "description": "Nya filosofiböcker, debatt, forskning, evenemang och klassiker i nytt ljus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 139,
+  "last_updated": "2026-12-20",
+  "item_count": 145,
   "items": [
     {
       "id": "routledge-basta-filosofibockerna-2026",
@@ -1672,6 +1672,78 @@
       "url": "https://www.volksstimme.de/panorama/verschollene-nietzsche-handschrift-wieder-in-weimar-4343131",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "apa-pristagare-host-2026",
+      "title": "APA offentliggör höstens 2026 pristagare",
+      "category": "Pris",
+      "date": "2026-12-17",
+      "location": "USA",
+      "summary": "American Philosophical Association tillkännagav höstens prisvinnare: Ela Leshem tilldelades Baumgardt-stipendiet, Kathryn Norlock fick Concepción-priset för undervisningsexcellens och Ann Garry belönades med Philip L. Quinn-priset, medan neuroforskaren Anil Seth utsågs till etablerad forskare inom AI2050-programmet.",
+      "source": "Daily Nous",
+      "url": "https://dailynous.com/2026/12/17/apa-announces-fall-2026-prize-winners/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "sloan-ai-sommarprogram-forskningsanslag-2026",
+      "title": "Sloan Foundation förnyar anslag till filosofiskt AI-sommarprogram",
+      "category": "Forskning",
+      "date": "2026-12-01",
+      "location": "USA",
+      "summary": "Sloanstiftelsen beviljade förnyat stöd på 580 000 dollar till det filosofiska sommarutbildningsprogrammet om AI som leds av Katie Creel och John Basl, vilket låter fler doktorander fördjupa sig i AI:ns filosofiska och etiska frågor.",
+      "source": "Daily Nous",
+      "url": "https://dailynous.com/2026/12/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "george-graham-dod-2026",
+      "title": "Filosofen George Graham har avlidit",
+      "category": "Nyheter",
+      "date": "2026-07-02",
+      "location": "Birmingham, Alabama, USA",
+      "summary": "George Graham, under tio år professor i filosofi och neurovetenskap vid Georgia State University och känd för sitt arbete om medvetandefilosofi, psykologi och psykiatri, har avlidit efter en längre tids sjukdom.",
+      "source": "Daily Nous / Leiter Reports",
+      "url": "https://dailynous.com/george-graham-1945-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "sanders-pris-politisk-filosofi-kern-nebel-2026",
+      "title": "Sanders-priset i politisk filosofi till Kern och Nebel",
+      "category": "Pris",
+      "date": "2026-04-24",
+      "location": "USA",
+      "summary": "Marc Sanders Foundation tilldelade 2026 års pris i politisk filosofi till Adam Kern (University of San Diego) och Jacob Nebel (Princeton) för uppsatsen \"Migration and Social Population Ethics\", som publiceras i Oxford Studies in Political Philosophy.",
+      "source": "Daily Nous",
+      "url": "https://dailynous.com/2026/04/24/kern-nebel-win-sanders-political-philosophy-prize/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "cambridge-artificial-minds-bok-2026",
+      "title": "Ny bok \"Artificial Minds\" granskar maskiners tänkande filosofiskt",
+      "category": "Bok",
+      "date": "2026-12-01",
+      "location": "Storbritannien",
+      "summary": "Vincent C. Müller och Guido Löhr ger ut \"Artificial Minds\" på Cambridge University Press i december, en filosofisk genomgång av vad det skulle innebära för maskiner att ha sinnen, i skärningspunkten mellan medvetandefilosofi och AI-forskning.",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/gb/universitypress/subjects/philosophy/philosophy-mind-and-language",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "judgment-aggregation-dietrich-list-bok-2026",
+      "title": "Dietrich och List ger ut pocketutgåva om kollektivt beslutsfattande",
+      "category": "Bok",
+      "date": "2026-12-01",
+      "location": "Storbritannien",
+      "summary": "Franz Dietrich och Christian List ger ut en pocketutgåva av \"Judgment Aggregation\" på Cambridge University Press, som undersöker de logiska paradoxerna när grupper ska enas om gemensamma slutsatser utifrån enskilda omdömen – ett centralt problem i social epistemologi och politisk filosofi.",
+      "source": "Cambridge University Press",
+      "url": "https://www.cambridge.org/gb/node/10716",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

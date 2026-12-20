@@ -2,8 +2,8 @@
   "topic": "Kyrkohistoria",
   "description": "Kyrkohistorisk forskning, jubileer, kristen arkeologi, böcker och kulturarv. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 133,
+  "last_updated": "2026-12-20",
+  "item_count": 138,
   "items": [
     {
       "id": "iznik-nicaeakyrkans-lamningar-utgravda-2026",
@@ -1600,6 +1600,66 @@
       "url": "https://www.svenskakyrkan.se/lundsstift/nyheter/hogtidlig-vesper-markerar-tioarsjubileet-av-lundamotet",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "keszthely-ungern-dold-krypta-2026",
+      "title": "Okänd krypta funnen under medeltida kapell i Keszthely",
+      "category": "Fynd",
+      "date": "2026-12-01",
+      "location": "Keszthely, Ungern",
+      "summary": "Arkeologer som utgrävde det medeltida S:t Nikolaus-kapellet i Keszthely vid Balatonsjön har funnit en tidigare okänd krypta under sanktuariet. Vem som begravdes där och när kryptan byggdes är ännu okänt, och de mänskliga kvarlevorna väntas återbegravas efter den antropologiska analysen.",
+      "source": "HeritageDaily",
+      "url": "https://www.heritagedaily.com/2026/12/previously-unknown-crypt-discovered-beneath-keszthely/160293",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "eccles-manchester-kyrka-benfynd-2026",
+      "title": "Mystiska benfynd under medeltida kyrkas altare i Eccles",
+      "category": "Fynd",
+      "date": "2026-12-14",
+      "location": "Eccles, Storbritannien",
+      "summary": "Vid utgrävningar under altarområdet i S:t Marias kyrka i Eccles utanför Manchester har arkeologer funnit mänskliga kvarlevor som kan vara flera hundra år gamla, tillsammans med ytterligare ben bland fyllnadsmaterialet i gravarna. Fyndet väcker frågor om vilka kyrkor som kan ha stått på platsen under tidig medeltid.",
+      "source": "BBC / mycharisma.com",
+      "url": "https://mycharisma.com/news/mysterious-human-remains-discovered-beneath-historic-church/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nonneseter-kloster-bergen-grundmurar-2026",
+      "title": "Grundmurar till Bergens medeltida Nonneseterkloster funna",
+      "category": "Arkeologi",
+      "date": "2026-10-01",
+      "location": "Bergen, Norge",
+      "summary": "Norska arkeologer (NIKU) har vid utgrävningar i centrala Bergen funnit grundmurar som tros tillhöra kyrkan i det medeltida cisterciensiska nunneklostret Nonneseter, tillsammans med två gravar i det forna koret. Klosterkyrkan har länge varit försvunnen under senare bebyggelse.",
+      "source": "HeritageDaily",
+      "url": "https://www.heritagedaily.com/2026/10/medieval-monastery-church-discovered-beneath-central-bergen/159804",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "augsburgska-bekannelsen-1530-kyrkohistoria",
+      "title": "Augsburgska bekännelsen 1530 blev den lutherska reformationens grunddokument",
+      "category": "Princip",
+      "date": "2026-12-20",
+      "location": "Augsburg, Tyskland",
+      "summary": "Vid riksdagen i Augsburg 1530 lade Filip Melanchthon fram den augsburgska bekännelsen inför kejsar Karl V, ett försök att förena den framväxande lutherska läran med den katolska kyrkan. Dokumentet blev istället den lutherska reformationens centrala bekännelseskrift och finns kvar som grund för lutherska kyrkor världen över.",
+      "source": "Kyrkohistoriskt översiktsmaterial",
+      "url": "https://sv.wikipedia.org/wiki/Augsburgska_bek%C3%A4nnelsen",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "westfaliska-freden-1648-religionsfrihet",
+      "title": "Westfaliska freden 1648 omformade Europas religionskarta",
+      "category": "Princip",
+      "date": "2026-12-20",
+      "location": "Münster och Osnabrück, Tyskland",
+      "summary": "Westfaliska freden 1648 avslutade trettioåriga kriget och stadfäste principen att varje furste fick bestämma sitt territoriums religion (cuius regio, eius religio), samtidigt som kalvinismen för första gången erkändes juridiskt. Freden lade grunden för den religiösa pluralism som sedan präglat det moderna Europa.",
+      "source": "Kyrkohistoriskt översiktsmaterial",
+      "url": "https://sv.wikipedia.org/wiki/Westfaliska_freden",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

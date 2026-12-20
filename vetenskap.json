@@ -2,8 +2,8 @@
   "topic": "Vetenskap",
   "description": "Ny forskning inom fysik, medicin, biologi, klimat och nya upptäckter. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 184,
+  "last_updated": "2026-12-20",
+  "item_count": 190,
   "items": [
     {
       "id": "kvantljud-kommunikation-2026",
@@ -2212,6 +2212,78 @@
       "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "ny-nasvra-art-colorado-2026-12",
+      "title": "Ny näbbmusart upptäckt i Colorado – första nya landlevande däggdjuret i USA sedan 1938",
+      "category": "Upptäckt",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Forskare vid University of Colorado Boulder har beskrivit en ny näbbmusart, Sorex miipuvuchi, i tidskriften Journal of Mammalogy. Djuret fångades första gången 2012 men bekräftades som egen art först efter mikrodatortomografi och DNA-analys av skallen.",
+      "source": "University of Colorado Boulder",
+      "url": "https://www.colorado.edu/today/node/57278",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "torium229-karnklocka-30-timmar-drift-2026-12",
+      "title": "Kinesiskt forskarlag kör kärnklocka baserad på torium-229 i 30 timmar utan avbrott",
+      "category": "Forskning",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "En forskargrupp ledd av Pan Jianwei vid University of Science and Technology of China visar att en fasttillståndsklocka med torium-229-kärnor inbäddade i en kalciumfluoridkristall kan hålla sig synkroniserad i 30 timmar. Resultatet är framför allt ett steg mot stabilare drift, inte ett nytt noggrannhetsrekord.",
+      "source": "Physical Review Letters / Lifeboat Foundation",
+      "url": "https://lifeboat.com/blog/2026/12/a-crystal-based-nuclear-clock-exhibits-sustained-30-hour-operation",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "copernicus-november-2026-tva-grader-rekord",
+      "title": "November 2026 blev första månaden någonsin över två graders global uppvärmning",
+      "category": "Klimat",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "EU:s klimattjänst Copernicus rapporterar att november 2026 låg 2,05 grader över förindustriell nivå, den varmaste novembermånaden som uppmätts och fjärde månaden i rad över 1,5-gradersgränsen. Även havsytans temperatur satte ett novemberrekord.",
+      "source": "Copernicus Climate Change Service",
+      "url": "https://climate.copernicus.eu/copernicus-november-2026-first-month-record-exceed-2degc-above-pre-industrial-levels",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "daraxonrasib-eu-godkannande-bukspottkortelcancer-2026-11",
+      "title": "EU godkänner ny RAS-hämmande tablett mot spridd bukspottkörtelcancer",
+      "category": "Medicin",
+      "date": "2026-11-16",
+      "location": "",
+      "summary": "EU-kommissionen har godkänt daraxonrasib (Rasonque) för vuxna med spridd bukspottkörtelcancer som fått minst en tidigare behandling. I fas 3-studien RASolute 302 var medianöverlevnaden 13,2 månader jämfört med 6,7 månader för cellgifter.",
+      "source": "OncLive",
+      "url": "https://www.onclive.com/news/daraxonrasib-gains-ec-approval-in-previously-treated-metastatic-pancreatic-cancer",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "chironex-blakangmati-ny-boxmanet-singapore",
+      "title": "Ny dödligt giftig boxmanetart beskriven utanför Singapore",
+      "category": "Upptäckt",
+      "date": "2026-05-15",
+      "location": "",
+      "summary": "Forskare från Tohoku University och National University of Singapore har beskrivit boxmaneten Chironex blakangmati, som tidigare förväxlats med en släktart. Den saknar de spetsiga kanaler som övriga kända Chironex-arter har och är uppkallad efter ön Sentosas forna namn.",
+      "source": "Tohoku University",
+      "url": "https://www.tohoku.ac.jp/en/press/new_species_of_venomous_box_jellyfish_discovered_in_singapore.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "atoller-oversvamning-havsnivahojning-studie-2026-12",
+      "title": "Studie: Hälften av dagens säkra mark på korallatoller riskerar försvinna vid halvmeters havsnivåhöjning",
+      "category": "Klimat",
+      "date": "2026-12-07",
+      "location": "",
+      "summary": "En studie av över 150 atoller i ett dussintal önationer visar att vågdriven översvämning breder ut sig mer än dubbelt så snabbt som den permanenta havsnivåhöjningen. Redan vid låga utsläppsscenarier kan omkring 35 procent av tidigare säker mark vara exponerad år 2100.",
+      "source": "Carbon Brief",
+      "url": "https://carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

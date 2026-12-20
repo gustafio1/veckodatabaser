@@ -2,8 +2,8 @@
   "topic": "Rymden",
   "description": "Raketuppskjutningar, rymdsonder, astronomiska upptäckter och rymdindustri. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 159,
+  "last_updated": "2026-12-20",
+  "item_count": 164,
   "items": [
     {
       "id": "ariane-6-amazon-leo-tyngsta-lasten-2026",
@@ -1912,6 +1912,66 @@
       "url": "https://thedebrief.org/space/china-s-tianwen-2-spacecraft-successfully-obtains-samples-from-a-mysterious-near-earth-asteroid",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "spacex-ussf-491-falcon9-uppskjutning-2026-12",
+      "title": "SpaceX sköt upp hemligt USSF-491-uppdrag för amerikanska rymdstyrkan",
+      "category": "Uppskjutning",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "En Falcon 9-raket sköt upp från Vandenberg med det hemligstämplade uppdraget USSF-491 för amerikanska rymdstyrkan. Varken nyttolasten eller antalet satelliter har offentliggjorts, men spekulationer pekar mot Starshield-satelliter till rymdstyrkans datanätverk.",
+      "source": "SpaceflightNow",
+      "url": "https://spaceflightnow.com/?p=74303",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "starship-flight-16-uppskjutning-december-2026",
+      "title": "SpaceX siktar på 20 december för Starships flygning 16 med dubbel återhämtning",
+      "category": "Uppskjutning",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "SpaceX har genomfört fullständiga motortester av både Super Heavy-boostern och Starship-farkosten inför flygning 16, där målet är att fånga upp båda stegen i uppskjutningstornet. Flygningen väntas även föra upp 24 Starlink V3-satelliter.",
+      "source": "Fox Weather",
+      "url": "https://www.foxweather.com/earth-space/starship-flight-16-countdown-spacex-rapid-turnaround-texas-kalshi",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "rocket-lab-102a-electron-insight-shining-armor-2026-12",
+      "title": "Rocket Lab genomförde sin 102:a Electron-uppskjutning för en hemlig kund",
+      "category": "Uppskjutning",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Rocket Lab sköt upp en jordobservationssatellit från Nya Zeeland under uppdraget \"Insight In Shining Armor\" – bolagets 102:a Electron-flygning totalt och 23:e för året. Kunden hölls hemlig och uppskjutningen sändes inte live.",
+      "source": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-102nd-electron-mission-and-23rd-launch-in-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "webb-cassiopeia-a-stoftbildning-upptackt-2026-11",
+      "title": "James Webb-teleskopet avslöjar hur supernovarester bildar kosmiskt stoft",
+      "category": "Upptäckt",
+      "date": "2026-11-23",
+      "location": "",
+      "summary": "Nya observationer av supernovaresten Cassiopeia A med James Webb-teleskopet visar i detalj hur stora mängder stoft bildas i explosionens efterdyningar. Resultatet ger nya ledtrådar till var galaxers stoft ursprungligen kommer ifrån.",
+      "source": "STScI",
+      "url": "https://www.stsci.edu/contents/news-releases/2026/news-2026-107",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "gaia-astrometri-exoplanetkandidater-datasläpp-2026-12",
+      "title": "Gaia-data avslöjar tusentals nya exoplanetkandidater via stjärnvingel",
+      "category": "Upptäckt",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Ett nytt datasläpp från rymdteleskopet Gaia har identifierat tusentals möjliga exoplaneter genom att mäta små vinglingar i stjärnors rörelse, en metod som kallas astrometri. Metoden kompletterar tidigare sökmetoder och väntas kraftigt öka antalet kända planeter utanför solsystemet.",
+      "source": "NewSpace Economy",
+      "url": "https://newspaceeconomy.ca/2026/12/17/exoplanets-discovered/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

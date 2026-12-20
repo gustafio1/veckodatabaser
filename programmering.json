@@ -2,8 +2,8 @@
   "topic": "Programmering",
   "description": "Nyheter för utvecklare: språk, ramverk, verktyg, AI-kodning och öppen källkod. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 159,
+  "last_updated": "2026-12-20",
+  "item_count": 165,
   "items": [
     {
       "id": "typescript-7-nativ-kompilator-2026",
@@ -1912,6 +1912,78 @@
       "url": "https://thenewstack.io/cloudflare-acquires-deno-ryan-dahl/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "python-316-alpha3-null-coalescing-operator-2026-12",
+      "title": "Python 3.16 får testversion av ny null-coalescing-operator",
+      "category": "Språk",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Python 3.16.0 alpha 3 introducerar operatorn \"??\" enligt PEP 824, som ger ett standardvärde endast när vänstra sidan är None. Slutgiltig release väntas i oktober 2027.",
+      "source": "LinuxCompatible",
+      "url": "https://www.linuxcompatible.org/story/python-316-alpha-3-adds-nullcoalescing-operator-faster-uuids-and-richer-regex/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "github-copilot-gpt-63-astra-ga-2026-12",
+      "title": "GitHub gör OpenAIs GPT-6.3 Astra allmänt tillgänglig i Copilot",
+      "category": "Verktyg",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Modellen är inriktad på agentbaserad kodning, långkörande uppgifter och terminalarbete och blir nu tillgänglig för alla Copilot-användare, inte bara förhandstestare.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/github-makes-openais-gpt-63-astra-generally-available-in-cop-842f0dfe",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "github-copilot-mai-code-2-flash-lansering-2026-12",
+      "title": "GitHub fasar ut MAI-Code-1.1-Flash och lanserar MAI Code 2 Flash i Copilot",
+      "category": "Verktyg",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "Den äldre modellen pensioneras i alla Copilot-lägen samtidigt som Microsofts nya, mer kostnadseffektiva kodningsmodell MAI Code 2 Flash blir tillgänglig för bland annat Free-, Pro- och Enterprise-planerna.",
+      "source": "GitHub Changelog",
+      "url": "https://github.blog/changelog/mai-code-2-and-mai-code-2-flash-in-github-copilot",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "vscode-1-151-plattformsstod-automation-2026-12",
+      "title": "VS Code 1.151 släpps – sista utgåvan med stöd för äldre macOS och 32-bitars ARM-Linux",
+      "category": "Verktyg",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Versionen för med sig nya automatiseringsfunktioner, men blir samtidigt den sista som stöder macOS Ventura/Sonoma och 32-bitars ARM-Linux innan de plattformarna fasas ut.",
+      "source": "NeoTeo",
+      "url": "https://www.neoteo.com/en/vs-code-1151-features-automation-and-platform-support",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "vscode-1-150-agent-sessioner-aterupptas-2026-12",
+      "title": "VS Code 1.150 låter agentsessioner återupptas automatiskt efter omstart",
+      "category": "Verktyg",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Den nya inställningen chat.agentHost.resumeSessionsAfterRestart gör att lokala Copilot-agentsessioner fortsätter där de var efter en omstart, och en experimentell funktion tillåter att sessioner i stället fortsätter på webben eller mobilen.",
+      "source": "Visual Studio Code",
+      "url": "https://code.visualstudio.com/updates/v1_150",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "herodevs-rapport-oppen-kallkod-sarbarheter-utan-fix-2026-12",
+      "title": "Rapport: nya sårbarheter i öppen källkod saknar ofta en kommande fix",
+      "category": "Säkerhet",
+      "date": "2026-12-10",
+      "location": "",
+      "summary": "Säkerhetsföretaget HeroDevs rapporterar att en stor andel av årets nyupptäckta sårbarheter i populära ramverk med öppen källkod drabbar versioner som inte längre får säkerhetsuppdateringar, vilket ökar trycket på att uppgradera i tid.",
+      "source": "SiliconANGLE",
+      "url": "https://siliconangle.com/2026/12/10/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

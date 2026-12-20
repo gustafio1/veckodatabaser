@@ -2,8 +2,8 @@
   "topic": "Historia",
   "description": "Historisk forskning, arkeologiska fynd, svensk historia, böcker och jubileer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 141,
+  "last_updated": "2026-12-20",
+  "item_count": 147,
   "items": [
     {
       "id": "herlaugshaugen-skeppsgrav-2026",
@@ -1696,6 +1696,78 @@
       "url": "https://archaeology.org/news/2026/12/09/gold-objects-made-by-colombias-muisca-people-analyzed/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "teti-nefer-grav-luxor-2026",
+      "title": "Orörd grav efter guvernören Teti-Nefer hittad vid Hatshepsuts tempel i Luxor",
+      "category": "Fynd",
+      "date": "2026-12-12",
+      "location": "Luxor, Egypten",
+      "summary": "Ett uppdrag från Egyptens antikvitetsmyndighet och Zahi Hawass-stiftelsen har funnit en orörd 3 500 år gammal grav i nekropolen Eastern Asasif, nära Hatshepsuts dödstempel. Graven tillhör den lokale guvernören Teti-Nefer och innehöll en mumie i kista, kanopkrus och möbler som ett badsäte i trä.",
+      "source": "Archaeology Magazine / Greek Reporter",
+      "url": "https://archaeologymag.com/2026/12/tomb-of-egyptian-governor-near-hatshepsuts-temple/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "shipwreck-lashangslas-kod-knackt-2026",
+      "title": "400 år gammalt skeppsvrakslås öppnat med datortomografi",
+      "category": "Forskning",
+      "date": "2026-12-05",
+      "location": "Wales, Storbritannien",
+      "summary": "Forskare vid Amgueddfa Cymru och Cardiff University har med mikro-CT-skanning avläst mekaniken i ett brons-kombinationslås från skeppet Ann Francis, som sjönk 1583 utanför Wales. Genom att kartlägga hur hjulens hack mötte nyckelns tänder kunde teamet knäcka fyrbokstavskoden och öppna låset för första gången på över 400 år.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/?p=62383",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "colosseum-spokinskription-laserskanning-2026",
+      "title": "Laserskanning ger ny inblick i Colosseums försvunna inskription",
+      "category": "Forskning",
+      "date": "2026-12-08",
+      "location": "Rom, Italien",
+      "summary": "Forskare från University of Warwick har högupplöst laserskannat hålen efter en försvunnen bronsinskription på Colosseum och mätt punkter bara 0,035 millimeter isär. Resultaten, publicerade i Journal of Roman Archaeology, antyder att inskriptionen kan ha hedrat kejsar Domitianus ombyggnad av amfiteatern – en kejsare vars minne senare officiellt utplånades.",
+      "source": "Archaeology Magazine / University of Warwick",
+      "url": "https://archaeology.org/news/2026/12/08/laser-scans-offer-new-look-at-roman-colosseum-inscription/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "tyskland-aterlamnar-fynd-grekland-2026",
+      "title": "Tyskland återlämnar över 8 000 stenåldersfynd som nazister plundrade i Grekland",
+      "category": "Nyhet",
+      "date": "2026-12-04",
+      "location": "Berlin, Tyskland",
+      "summary": "Delstaten Sachsen-Anhalt har återlämnat drygt 8 000 föremål som den tyske arkeologen Rudolf Stampfuss grävde ut 1941 i Seidigrottan i Boiotien under den tyska ockupationen av Grekland. Fynden, som är mellan 24 000 och 42 000 år gamla, återförenas nu med övriga grottfynd på arkeologiska museet i Thebe.",
+      "source": "Archaeology Magazine / Greek Reporter",
+      "url": "https://archaeology.org/news/2026/12/08/germany-repatriates-paleolithic-artifacts-to-greece/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "massgrav-andra-puniska-kriget-cartagena-2026",
+      "title": "390 kranier under romersk amfiteater kan vittna om massaker i andra puniska kriget",
+      "category": "Fynd",
+      "date": "2026-12-07",
+      "location": "Cartagena, Spanien",
+      "summary": "Under en romersk amfiteater i Cartagena har arkeologer hittat kvarlevorna av 390 unga män och 22 hästar, tillsammans med mynt och keramik som dateras till sent 200-tal f.Kr. Fyndet kopplas preliminärt till Scipios erövring av staden 209 f.Kr., men forskarna utesluter inte andra förklaringar, som avrättningar efter ett myteri.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/07/archaeologists-may-have-identified-mass-grave-dating-to-the-second-punic-war/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "estrada-belli-kungagravar-maya-2026",
+      "title": "Oskadade kungagravar från mayakulturen presenterade efter fynd i Mexiko",
+      "category": "Fynd",
+      "date": "2026-12-01",
+      "location": "Mexiko",
+      "summary": "Arkeologen Francisco Estrada-Bellis team har offentliggjort fyndet av två orörda kungliga gravar som upptäcktes redan under en utgrävning 2025. Gravarna väntas ge ny kunskap om maktstrukturer och begravningsritualer hos mayans härskande skikt.",
+      "source": "History.com / Archaeology Magazine",
+      "url": "https://www.history.com/articles/archaeology-discoveries-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

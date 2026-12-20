@@ -2,8 +2,8 @@
   "topic": "Geografi",
   "description": "Kartor och kartografi, upptäckter, klimat- och landskapsförändringar och platser. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 118,
+  "last_updated": "2026-12-20",
+  "item_count": 123,
   "items": [
     {
       "id": "sanborn-kartor-webbtjanst-2026",
@@ -1420,6 +1420,66 @@
       "url": "https://abc7.com/20119082/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "antarktis-grundlinje-retrering-pnas-2026",
+      "title": "Satellitstudie kartlägger var Antarktis is dragit sig tillbaka på 33 år",
+      "category": "Forskning",
+      "date": "2026-03-01",
+      "location": "Antarktis",
+      "summary": "Genom att följa isens grundlinje med radarsatelliter från 1992 till 2025 visar forskare att Antarktis dragit sig tillbaka längs 23 procent av kontinentens kustlinje, medan resterande 77 procent legat stabil. Retreten är mest omfattande i Amundsenhavet i Västantarktis, där isen på sina ställen flyttat sig över 40 kilometer.",
+      "source": "ESA / PNAS",
+      "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Antarctica_retreat_study_signals_future_ice_loss",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "antarktis-havsis-rekordlag-oktober-2026",
+      "title": "Antarktis havsis föll till nytt rekordlågt läge i oktober",
+      "category": "Klimat",
+      "date": "2026-11-27",
+      "location": "Antarktis",
+      "summary": "Enligt en rapport som publicerades i slutet av november minskade Antarktis havsis kraftigt under oktober 2026 och nådde den lägsta utbredningen som någonsin uppmätts för månaden. Nedgången fortsätter en trend där de fyra lägsta vinterutbredningarna i mätseriens historia alla inträffat sedan 2023.",
+      "source": "The Bulletin of the Atomic Scientists",
+      "url": "https://thebulletin.org/2026/06/an-area-of-sea-ice-as-big-as-france-is-gone-from-antarcticas-west-coast-as-temperatures-rise/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nasa-havsvarme-kalifornien-december-2026",
+      "title": "NASA-karta visar ovanligt varmt hav utanför Kaliforniens kust",
+      "category": "Karta",
+      "date": "2026-12-09",
+      "location": "Kalifornien, USA",
+      "summary": "En satellitkarta över havsytans temperaturavvikelser från den 9 december 2026 visar att vattnet utanför Kaliforniens kust var betydligt varmare än normalt för årstiden. Kartan, som bygger på NASA:s satellitdata, används för att följa hur havsvärme kan påverka väder och marina ekosystem längs kusten.",
+      "source": "NASA Earth Observatory",
+      "url": "https://earthobservatory.nasa.gov/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "iwo-jima-ny-halvo-december-2026",
+      "title": "Ny halvö växer fram vid Iwo Jima efter fortsatt undervattensutbrott",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "Iwo Jima, Japan",
+      "summary": "Det undervattensutbrott som inleddes i slutet av oktober 2026 utanför den japanska ön Iwo Jima har byggt upp en växande halvö av vulkanisk aska som nu förbinder den tidigare undervattensvulkanen med öns strand. Forskare följer utvecklingen med satellitbilder och väntar sig att den nya landmassan så småningom eroderas bort av vågorna, precis som efter ett liknande utbrott 2023.",
+      "source": "NASA Earth Observatory / Space.com",
+      "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "shiveluch-vulkan-landsat-december-2026",
+      "title": "Landsat 9 fångar bild av rysk jättevulkan i aktivitet",
+      "category": "Karta",
+      "date": "2026-12-01",
+      "location": "Kamtjatka, Ryssland",
+      "summary": "En satellitbild tagen av Landsat 9 i början av december 2026 visar den ryska vulkanen Sjiveluch på Kamtjatkahalvön, en av regionens mest aktiva vulkaner. Bilden används av forskare för att övervaka askplymer och lavaflöden som kan påverka flygtrafik och landskap i området.",
+      "source": "NASA Earth Observatory / ScienceDaily",
+      "url": "https://www.sciencedaily.com/news/earth_climate/volcanoes/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

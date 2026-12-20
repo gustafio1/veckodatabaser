@@ -2,8 +2,8 @@
   "topic": "Ekonomi & börs",
   "description": "Forskning om börs, makroekonomi, räntor och hushållens ekonomi. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 149,
+  "last_updated": "2026-12-20",
+  "item_count": 155,
   "items": [
     {
       "id": "skuldkvot-mot-aktievardering-debt-equity-spread-2026",
@@ -1792,6 +1792,78 @@
       "url": "https://www.placera.se/nyheter/borsen-stanger-pa-plus-for-sjatte-dagen-i-rad-2026-12-03.html",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "riksbanken-oforandrad-ranta-2procent-december-2026",
+      "title": "Riksbanken lämnar styrräntan oförändrad på 2 procent",
+      "category": "Nyhet",
+      "date": "2026-12-16",
+      "location": "Sverige",
+      "summary": "Riksbanken beslutade den 16 december att hålla styrräntan oförändrad på 2 procent efter novembers höjning. Myndigheten bedömer att konjunkturläget nu är ungefär normalt och att en ny höjning kan bli aktuell under 2027 om inflationstrycket håller i sig.",
+      "source": "Riksbanken",
+      "url": "https://www.riksbank.se/sv/press-och-publicerat/nyheter-och-pressmeddelanden/pressmeddelanden/2026/styrrantan-oforandrad-pa-2-procent/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "bostadsmarknad-svalare-farre-budgivare-november-2026",
+      "title": "Färre budgivare bidrog till svalare bostadsmarknad i november",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "Sverige",
+      "summary": "Enligt SBAB och Booli minskade antalet budgivare per bostadsannons i november, vilket dämpade prisökningstakten på den svenska bostadsmarknaden jämfört med tidigare månader.",
+      "source": "SBAB/Booli",
+      "url": "https://via.tt.se/pressmeddelande/4684856/farre-budgivare-an-normalt-bidrog-till-svalare-bostadsmarknad-i-november?lang=sv",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "bostadspriser-prognos-stiga-2027-hogre-bolanerantor",
+      "title": "Bostadspriserna väntas fortsätta stiga 2027 trots högre bolåneräntor",
+      "category": "Nyhet",
+      "date": "2026-12-16",
+      "location": "Sverige",
+      "summary": "Mäklare och analytiker räknar med fortsatt stigande bostadspriser nästa år även om bolåneräntorna väntas krypa uppåt något. SBAB bedömer att den rörliga bolåneräntan kan ligga kring 3,5 procent till våren 2027.",
+      "source": "Affärsvärlden/Finwire",
+      "url": "https://www.affarsvarlden.se/artikel/bolanereglerna-kan-tanda-bostadsmarknaden-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "global-aktierally-ai-aktier-december-2026",
+      "title": "AI-aktierally lyfte världens börser inför julhelgen",
+      "category": "Nyhet",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "Världens börser steg brett den 18 december efter en kraftig uppgång för AI-relaterade bolag som Nvidia på Wall Street. Uppgången kom efter en orolig vecka där teknikaktier först pressats av osäkerhet kring AI-värderingar.",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/18/global-benchmarks-mostly-rise-after-an-ai-stock-rally-sent-wall-street-higher/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "msci-world-lagsta-niva-atta-manader-december-2026",
+      "title": "Världsindex föll till lägsta nivån på åtta månader mitt i börsoro",
+      "category": "Nyhet",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "MSCI:s globala aktieindex sjönk till sin lägsta nivå på över åtta månader den 16 december, när tekniktunga index som Dow Jones och Nasdaq vände ner för året. Analytiker väntar sig fortsatt pressat börsklimat in i 2027.",
+      "source": "BNN Bloomberg",
+      "url": "https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "hushallens-kopkraft-rekordstark-infor-2027",
+      "title": "Hushållens köpkraft rekordstark inför 2027 enligt SEB och SCB",
+      "category": "Forskning",
+      "date": "2026-12-14",
+      "location": "Sverige",
+      "summary": "I ett avsnitt av Makropodden i mitten av december konstaterar ekonomer från SEB och SCB att svenska hushållens köpkraft, det vill säga inkomster efter skatt och inflation, nu är den högsta som uppmätts. Samtidigt pekar de på att arbetslösheten väntas fortsätta sjunka under 2027.",
+      "source": "Makropodden/SEB",
+      "url": "https://www.borskollen.se/podcasts/makropodd/hushallens-ekonomi-hur-tufft-blir-2027",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

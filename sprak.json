@@ -2,8 +2,8 @@
   "topic": "Språk",
   "description": "Forskning om språkinlärning, svenskan, språkteknik och flerspråkighet. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 125,
+  "last_updated": "2026-12-20",
+  "item_count": 130,
   "items": [
     {
       "id": "onskvarda-svarigheter-glosinlarning-2026",
@@ -1504,6 +1504,66 @@
       "url": "https://buttondown.com/daily-mt-picks/archive/machine-translation-digest-for-dec-06-2026/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "flersprakighet-skyddar-biologisk-aldrande-nature-aging-2025",
+      "title": "Stor europeisk studie: Flerspråkighet kopplas till långsammare biologiskt åldrande",
+      "category": "Forskning",
+      "date": "2025-11-10",
+      "location": "",
+      "summary": "En studie i Nature Aging med data från över 86 000 vuxna i 27 europeiska länder visar att enspråkiga var dubbelt så benägna att uppvisa tecken på snabbare biologiskt åldrande jämfört med flerspråkiga. Studien bygger på befolkningsdata och kan inte ensam bevisa orsakssamband, men stärker bilden av flerspråkighet som en skyddande faktor för hälsosamt åldrande.",
+      "source": "Nature Aging / Scientific American",
+      "url": "https://www.scientificamerican.com/article/learning-another-language-may-slow-brain-aging-huge-new-study-finds/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "cohere-north-small-translate-oppen-oversattningsmodell-2026",
+      "title": "Cohere släpper öppen översättningsmodell för över 50 språk",
+      "category": "Språkteknik",
+      "date": "2026-09-10",
+      "location": "",
+      "summary": "AI-företaget Cohere har lanserat North Small Translate, en översättningsmodell med öppna vikter och stöd för drygt 50 språk, som marknadsförs som ett sätt för organisationer att själva styra var modellen körs och hur data hanteras. Kritiker påpekar dock att den icke-kommersiella licensen begränsar vad företag faktiskt kan göra med de öppna vikterna i praktiken.",
+      "source": "The New Stack / Cohere",
+      "url": "https://thenewstack.io/cohere-north-translate-sovereignty/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "guatemala-maya-sprak-tillbakagang-pulitzer-2026",
+      "title": "Reportage: Unga i Guatemala lämnar sina mayaspråk bakom sig",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "Cantel, Guatemala",
+      "summary": "Ett reportage från Pulitzer Center skildrar hur yngre generationer i höglandsorten Cantel i Guatemala allt oftare växer upp utan att lära sig sina föräldrars mayaspråk. Texten belyser hur urbanisering, spanskspråkig skolgång och migration bidrar till att språklig mångfald går förlorad även i samhällen där ursprungsspråken historiskt stått starkt.",
+      "source": "Pulitzer Center",
+      "url": "https://pulitzercenter.org/projects/push-protect-mayan-languages-guatemala",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nordiska-arets-ord-2026-norge-danmark",
+      "title": "Norge och Danmark korar sina årsord för 2026 – Sveriges lista dröjer",
+      "category": "Nyhet",
+      "date": "2026-12-15",
+      "location": "Norden",
+      "summary": "Språkrådet i Norge har utsett \"ro!\" till landets årsord 2026, sedan uttrycket blev en hyllad ramsa bland fotbollssupportrar, medan en dansk jury korat \"menneskeskabt\" till sitt årsord. Sveriges egen nyordslista, som traditionellt tas fram av Språktidningen och Institutet för språk och folkminnen, hade vid veckans slut ännu inte publicerats.",
+      "source": "Altinget / NHH",
+      "url": "https://www.altinget.dk/artikel/her-er-aarets-ord-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "saol-15-upplaga-tusentals-nya-ord-2026",
+      "title": "Nya upplagan av Svenska Akademiens ordlista fick tusentals nya ord",
+      "category": "Svenskan",
+      "date": "2026-01-28",
+      "location": "Sverige",
+      "summary": "Den femtonde upplagan av Svenska Akademiens ordlista (SAOL) gavs ut med omkring 2 700 nya uppslagsord samtidigt som ungefär 1 500 ord mönstrades ut. Förändringarna speglar hur svenskan löpande förnyas av bland annat slang, lånord och nya samhällsfenomen, enligt forskarna bakom ordlistan.",
+      "source": "Göteborgs universitet",
+      "url": "https://www.gu.se/nyheter/svenska-akademiens-ordlista-far-tusentals-nya-ord",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

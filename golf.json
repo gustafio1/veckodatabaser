@@ -2,8 +2,8 @@
   "topic": "Golf",
   "description": "Majors och tourtävlingar, svenska golfare, tävlingar och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 142,
+  "last_updated": "2026-12-20",
+  "item_count": 149,
   "items": [
     {
       "id": "ryan-fox-vinner-the-open-royal-birkdale-2026",
@@ -1696,6 +1696,90 @@
       "url": "https://pgatour.com/article/news/latest/2026/11/15/meet-the-10-who-earned-2027-pga-tour-cards-via-dp-world-tour-race-to-dubai-patrick-reed-eugenio-chacarra",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "scheffler-vinner-hero-world-challenge-tredje-titel-2026",
+      "title": "Scheffler tog sin tredje Hero World Challenge-titel",
+      "category": "Tävling",
+      "date": "2026-12-06",
+      "location": "Nassau",
+      "summary": "Scottie Scheffler avgjorde med en bogeyfri 64:a på söndagen och vann Tiger Woods tävling på Bahamas med två slag före Cameron Young. Det var hans tredje titel i tävlingen, vilket gör honom till den förste spelaren att vinna den tre gånger.",
+      "source": "Golf Digest",
+      "url": "https://www.golfdigest.com/story/scottie-scheffler-win-hero-world-challenge-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dechambeau-dp-world-tour-2027-liv-spelare",
+      "title": "DeChambeau går till DP World Tour 2027 – nio till LIV-spelare får speltillfällen",
+      "category": "Nyhet",
+      "date": "2026-11-17",
+      "location": "",
+      "summary": "Bryson DeChambeau blir fullvärdig medlem på DP World Tour 2027 tack vare sin majorseger i US Open 2024, och ytterligare nio tidigare LIV-spelare, bland dem Dustin Johnson och Cameron Smith, får begränsade speltillfällen. Vägen tillbaka till PGA Touren är fortsatt oklar efter LIV Golfs kollaps.",
+      "source": "Front Office Sports",
+      "url": "https://frontofficesports.com/article/dechambeau-led-liv-contingent-joins-dp-world-tour-with-pga-return-unclear/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "aberg-osaker-comeback-efter-sasongsslut-2026",
+      "title": "Åberg uteblev från Hero World Challenge – återkomst oviss",
+      "category": "Nyhet",
+      "date": "2026-12-06",
+      "location": "Nassau",
+      "summary": "Ludvig Åberg fanns inte med i fältet när Tiger Woods tävling Hero World Challenge spelades på Bahamas i början av december, och inget datum för hans nästa start har offentliggjorts. Svensken stod redan över Abu Dhabi Championship i november.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/?p=58071",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "cobra-svt-driver-3d-printad-titan-2026",
+      "title": "Cobra fick USGA-godkännande för 3D-printad SVT-driver",
+      "category": "Utrustning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Cobras nya SVT-driver med 3D-printat titanklubbhuvud har godkänts av USGA och lanseras i januari 2027, och klubborna kommer att användas av Cobras touravdelning redan under kommande säsong.",
+      "source": "Plugged In Golf",
+      "url": "https://pluggedingolf.com/golf-news-december-1-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "pxg-lightning-driverserie-lansering-2026",
+      "title": "PXG lanserade nya Lightning-serien med fyra justerbara drivrar",
+      "category": "Utrustning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "PXG har dragit igång sin nya Lightning-serie med fyra justerbara drivermodeller i början av december, ett tillskott till bolagets klubbsortiment inför 2027.",
+      "source": "Golf Monthly",
+      "url": "https://www.golfmonthly.com/news/new-2026-drivers-what-we-know-so-far-and-whos-using-them",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "mizuno-mcraft-x-z-neck-putter-2026",
+      "title": "Mizuno breddade M.Craft X-serien med putter med nollmoment",
+      "category": "Utrustning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Mizuno har lagt till en ny Z-Neck-modell i sin M.Craft X-serie av puttrar, som ska ge nollmoment-egenskaper i det utbytbara skaftsystemet.",
+      "source": "National Club Golfer",
+      "url": "https://www.nationalclubgolfer.com/equipment/news/2026/12/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dp-world-tour-race-to-dubai-2027-pga-tour-kort-2026",
+      "title": "Tio spelare tog sig till PGA Touren 2027 via DP World Tours Race to Dubai",
+      "category": "Nyhet",
+      "date": "2026-11-15",
+      "location": "",
+      "summary": "Tio spelare säkrade PGA Tour-kort för 2027 genom DP World Tours avslutande ranking Race to Dubai, däribland Patrick Reed och Eugenio Chacarra.",
+      "source": "PGA Tour",
+      "url": "https://pgatour.com/article/news/latest/2026/11/15/meet-the-10-who-earned-2027-pga-tour-cards-via-dp-world-tour-race-to-dubai-patrick-reed-eugenio-chacarra",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Sport – Fotboll, Tennis & Bordtennis",
   "description": "Nyheter inom fotboll, tennis och bordtennis med svenskt fokus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 178,
+  "last_updated": "2026-12-20",
+  "item_count": 183,
   "items": [
     {
       "id": "allsvenskan-sommaruppehall-2026",
@@ -2124,6 +2124,66 @@
       "url": "https://www.flashscore.com/news/soccer-championship-birmingham-sign-allsvenskan-leading-goal-scorer-august-priske-on-long-term-contract/Ov3T1SOH",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "hacken-forlust-lyon-cl-dam-ligafas-2026",
+      "title": "Häcken föll mot Lyon när Champions League-ligafasen avgjordes",
+      "category": "Nyhet",
+      "date": "2026-12-16",
+      "location": "Göteborg",
+      "summary": "BK Häcken förlorade mot OL Lyonnes i sista ligaomgången av damernas Champions League och slutade utan avancemang. Samma kväll chockade Bayern München regerande mästarna Barcelona och gjorde slut på deras långa obesegrade svit i turneringen.",
+      "source": "Vavel",
+      "url": "https://www.vavel.com/en/football/2026/12/17/womens-football/1284219-uefa-women-s-champions-league-round-up-bayern-munich-beat-barcelona-as-league-phase-ends.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "landaluce-vinner-next-gen-atp-finals-2026",
+      "title": "Landaluce tog hem Next Gen ATP Finals utan en enda matchförlust",
+      "category": "Tävling",
+      "date": "2026-12-13",
+      "location": "Reggio Calabria",
+      "summary": "Spanjoren Martín Landaluce vann Next Gen ATP Finals i Reggio Calabria efter att ha besegrat amerikanen Darwin Blanch i finalen. Han blev den nionde mästaren i turneringens historia och gick igenom hela tävlingen obesegrad.",
+      "source": "Tennis Tour Talk",
+      "url": "https://tennistourtalk.com/139860/landaluce-dominates-blanch-goes-undefeated-in-capturing-next-gen-atp-finals-title",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "svenska-cupen-2027-herrgrupper-mjallby-ute-2026",
+      "title": "Svenska Cupens herrgrupper lottade – cupmästaren Mjällby redan utslaget",
+      "category": "Tävling",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Grupperna i herrarnas Svenska Cupen för 2027 är klara, med Sirius som regerande ligamästare i grupp 1. Cupmästaren Mjällby AIF är redan utslaget efter en kvalförlust tidigare under hösten, medan Malmö FF–AIK och GAIS–IFK Göteborg blir två av de mer uppmärksammade mötena.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/svenska-cupen-lottning-2027/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "svenska-cupen-2027-damgrupper-hammarby-bp-derby-2026",
+      "title": "Damernas Svenska Cupen lottad – Hammarby möter Brommapojkarna i Stockholmsderby",
+      "category": "Tävling",
+      "date": "2026-12-08",
+      "location": "Stockholm",
+      "summary": "I damernas Svenska Cupen för 2027 lottades fyra grupper om fyra lag, där de två bästa i varje grupp går vidare till slutspel. Titelförsvararna Hammarby drogs mot Brommapojkarna i ett Stockholmsderby redan i gruppspelet.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/svenska-cupen-lottning-2027/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "mjallby-obesegrad-conference-league-hosten-2026",
+      "title": "Mjällby historiskt obesegrat i Conference League-debuten",
+      "category": "Nyhet",
+      "date": "2026-11-05",
+      "location": "Helsingborg",
+      "summary": "Mjällby AIF besegrade FK Borac Banja Luka med 2–0 på Olympia och blev därmed det första svenska laget sedan Östersund 2017 att gå obesegrat genom sina tre första gruppspelsmatcher i en europeisk huvudturnering. Klubben vann även premiären mot Atlètic Club d'Escaldes tidigare under hösten.",
+      "source": "Flashscore",
+      "url": "https://www.flashscore.com/news/soccer-conference-league-mjallby-continue-to-impress-in-europe-by-taking-borac-gift-in-home-win/zc9ho7t3/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

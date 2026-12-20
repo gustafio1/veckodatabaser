@@ -2,8 +2,8 @@
   "topic": "Cykling",
   "description": "Proffscykling, svenska cyklister, motionslopp, mountainbike och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 140,
+  "last_updated": "2026-12-20",
+  "item_count": 148,
   "items": [
     {
       "id": "pogacar-gula-trojan-etapp-3-2026",
@@ -1672,6 +1672,102 @@
       "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/tour-down-under-adds-australian-chris-harper-and-michael-storer-to-2027-lineup/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "visma-leaseabike-vingegaard-2027-planer",
+      "title": "Vingegaard och Visma | Lease a Bike avslöjar planerna för 2027",
+      "category": "Nyhet",
+      "date": "2026-12-17",
+      "location": "La Nucía",
+      "summary": "Jonas Vingegaard siktar på att vinna Tour de France igen 2027 och ska köra ett program med bland annat Tirreno–Adriatico och Baskien. Giro d'Italia, som han vann 2026, försvaras inte.",
+      "source": "CyclingUpToDate",
+      "url": "https://cyclinguptodate.com/cycling/visma-confirm-2027-plans-for-jonas-vingegaard-wout-van-aert-matthew-brennan-and-more-as-new-grand-tour-leaders-emerge",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "uae-pogacar-2027-planer-roubaix-tour",
+      "title": "Pogačar siktar på sjätte Tour-titeln och Paris–Roubaix 2027",
+      "category": "Nyhet",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "UAE Team Emirates-XRG presenterade sina 2027-planer där Tadej Pogačar ska jaga en rekordsjätte Tour de France-seger samt Paris–Roubaix, medan Isaac del Toro leder laget i Giro d'Italia.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/training-camps/tadej-pogacar-aims-for-record-sixth-tour-de-france-title-isaac-del-toro-takes-on-giro-d-italia-as-uae-team-emirates-xrg-unveil-2027-rider-programmes/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "visma-lease-a-bike-nytt-lagnamn-2027",
+      "title": "Visma lämnar som titelsponsor – laget heter Lease a Bike från 2027",
+      "category": "Nyhet",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Efter åtta år som titelsponsor kliver Visma ner till grundande partner, och stallet som Vingegaard och Van Aert kör för byter namn till Lease a Bike inför 2027.",
+      "source": "CyclingUpToDate",
+      "url": "https://cyclinguptodate.com/cycling/end-of-an-eight-year-era-as-vismas-departure-from-title-sponsorship-leaves-jonas-vingegaard-and-wout-van-aerts-team-with-new-name-for-2027",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "ben-oconnor-smitningsolycka-brutet-fotben",
+      "title": "Ben O'Connor påkörd i smitningsolycka – avslutar säsongen med brutet fotben",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "Andorra",
+      "summary": "Australiensaren Ben O'Connor blev påkörd av en bil under ett träningspass i Andorra och fick en fraktur i foten efter att föraren lämnat platsen. Skadan sätter punkt för hans säsong inför flytten till Decathlon CMA CGM.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/teams-riders/finishing-2026-in-a-boot-cast-and-crutches-ben-oconnor-left-with-fractured-foot-after-hit-and-run-in-training/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "niewiadoma-gery-kommentar-tdf-femmes-overdriven",
+      "title": "Niewiadoma-Phinney: reaktionen på Géry-upptrappningen blev överdriven",
+      "category": "Nyhet",
+      "date": "2026-12-14",
+      "location": "",
+      "summary": "Kasia Niewiadoma-Phinney säger i efterhand att uppmärksamheten kring sammandrabbningen med Célia Géry i Tour de France Femmes växte långt större än vad som var rimligt, trots att hon fortfarande står fast vid sin kritik.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/i-felt-it-became-so-much-bigger-kasia-niewiadoma-phinney-says-reaction-to-celia-gery-tour-de-france-femmes-incident-was-overblown/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "bulls-tokee-disc-aterkallelse-sprickor",
+      "title": "Bulls kallar tillbaka barncykeln Tokee Disc efter sprickrisk i ramen",
+      "category": "Utrustning",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "Tillverkaren Bulls återkallar modellåren 2021–2024 av barn-mountainbiken Tokee Disc i 24- och 26-tum sedan sprickor upptäckts vid styrröret, med störst risk vid hopp och terrängkörning.",
+      "source": "Bike Magazin",
+      "url": "https://www.bike-magazin.de/en/magazine/backgrounds/recall-the-bulls-tokee-disc-must-no-longer-be-ridden/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "caroline-andersson-ag-insurance-soudal-2027",
+      "title": "Caroline Andersson klar för AG Insurance–Soudal från 2027",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Svenska Caroline Andersson lämnar Liv AlUla Jayco och skriver på ett flerårskontrakt med AG Insurance–Soudal, där hon ska stötta Kim Le Court-Pienaar i stortävlingarna.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/womens-cycling/caroline-andersson-joins-ag-insurance-soudal-in-major-boost-for-kim-le-court-pienaars-support-squad-analysis/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "clara-lundmark-mayenne-monbana-2027",
+      "title": "SM-mästaren Clara Lundmark klar för franska Mayenne Monbana My Pie",
+      "category": "Nyhet",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Svenska landsvägsmästaren Clara Lundmark tar steget upp till franska proteamet Mayenne Monbana My Pie för 2027, efter en stark säsong med Minimax Cycling Team.",
+      "source": "ProCyclingUK",
+      "url": "https://procyclinguk.com/?p=33424294739",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

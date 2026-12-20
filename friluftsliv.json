@@ -2,8 +2,8 @@
   "topic": "Friluftsliv",
   "description": "Vandringsleder, friluftsutrustning, naturvård, allemansrätt och äventyr. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 143,
+  "last_updated": "2026-12-20",
+  "item_count": 148,
   "items": [
     {
       "id": "pusselleden-invigd-sigtuna-2026",
@@ -1706,6 +1706,66 @@
       "url": "https://testix.se/test/handskar",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "lavinfara-alperna-samnaun-december-2026",
+      "title": "Flera laviner i Alperna krävde ett dödsoffer under kraftigt snöfall",
+      "category": "Säkerhet",
+      "date": "2026-12-17",
+      "location": "Samnaun",
+      "summary": "Elva laviner drabbade sammanlagt 17 personer i schweiziska Alperna efter kraftigt snöfall i mitten av december, och en skidåkare omkom i Samnaun. Händelsen påminner om vikten av att kontrollera lavinprognoser innan turer utanför preparerade pister även i svenska fjällen.",
+      "source": "Watchers.news",
+      "url": "https://watchers.news/2026/12/17/switzerland-avalanches-samnaun/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "ornskarpens-naturreservat-gavleborg-2026",
+      "title": "Örnskärpen blir nytt naturreservat vid Hälsinglands kust",
+      "category": "Naturvård",
+      "date": "2026-12-04",
+      "location": "Nordanstig/Hudiksvall",
+      "summary": "Länsstyrelsen i Gävleborg har beslutat att bilda naturreservatet Örnskärpen i Nordanstigs och Hudiksvalls kommuner, med stöd av miljöbalken. Beslutet skyddar ett kustnära område och öppnar för friluftsliv i form av vandring och naturupplevelser i reservatet.",
+      "source": "Länsstyrelsen Gävleborg",
+      "url": "https://www.lansstyrelsen.se/gavleborg/om-oss/nyheter-och-press/nyheter/nyheter---gavleborg/2026-12-04-beslut-om-nytt-naturreservat.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "stockholm-naturreservat-svampar-hotade-arter-december-2026",
+      "title": "Nya naturreservat i Stockholms län skyddar sällsynta svampar och hotade arter",
+      "category": "Naturvård",
+      "date": "2026-12-18",
+      "location": "Stockholms län",
+      "summary": "Länsstyrelsen i Stockholm har bildat ytterligare naturreservat för att skydda sällsynta svamparter och andra hotade arter i länet. Besökare kan vandra i de nya områdena samtidigt som värdefulla livsmiljöer bevaras långsiktigt.",
+      "source": "Länsstyrelsen Stockholm",
+      "url": "https://www.lansstyrelsen.se/stockholm/om-oss/om-lansstyrelsen-stockholm/nyheter/nyheter---stockholm/2026-12-18-sallsynta-svampar-och-hotade-arter-skyddas-i-nya-naturreservat.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "arjeplog-fyra-naturreservat-overenskommelse-2026",
+      "title": "Överenskommelse klar om skydd av fyra naturområden i Arjeplog",
+      "category": "Naturvård",
+      "date": "2026-12-15",
+      "location": "Arjeplog",
+      "summary": "Länsstyrelsen i Norrbotten, Arjeplogs allmänning och Arjeplogs nybyggesallmänning har under 2025 och 2026 kommit överens om att skydda fyra områden som naturreservat i Arjeplogs kommun. Det formella arbetet med att bilda reservaten inleds nu, vilket på sikt ger nya möjligheter för vandring och friluftsliv i området.",
+      "source": "Naturvårdsverket",
+      "url": "https://www.naturvardsverket.se/om-oss/aktuellt/nyheter-och-pressmeddelanden/2026/december/arjeplogs-allmanningar-och-staten-overens-om-skydd-av-vardefull-natur---lansstyrelsen-i-norrbottens-lan-arjeplogs-allmanning-och-arjeplogs-nybyggesallmanning-har-under-2025-och-2026-traffat-flera-overenskommelser-som-gor-det-mojligt-att-skydda-fyra-omrad",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "skaneleden-topplista-varldens-basta-leder-2026",
+      "title": "Skåneleden utmanar världseliten på lista över bästa vandringslederna",
+      "category": "Nyhet",
+      "date": "2026-12-14",
+      "location": "Skåne",
+      "summary": "Enligt en sammanställning baserad på AllTrails årsrapport hör Skåneleden, med sina dramatiska klippor vid Kullaberg, till de svenska leder som utmanar Europas mest namnkunniga vandringsleder. Det är ett erkännande för svensk vandringsnatur på en internationell arena annars dominerad av alpina klassiker.",
+      "source": "Realtid",
+      "url": "https://www.realtid.se/perfectweekend/bara-en-vandringsled-i-europa-pa-varldens-topplista-har-ar-tre-svenska-utmanare/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

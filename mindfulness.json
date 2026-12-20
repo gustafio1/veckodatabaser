@@ -2,8 +2,8 @@
   "topic": "Mindfulness",
   "description": "Forskning om meditation, metoder, appar, retreater och mindfulness i vardagen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 128,
+  "last_updated": "2026-12-20",
+  "item_count": 134,
   "items": [
     {
       "id": "sju-dagars-meditation-forandrar-hjarnan-2026",
@@ -1540,6 +1540,78 @@
       "url": "https://www.cambridgenetwork.co.uk/news/new-2026-research-can-mindfulness-help-us-manage-everyday-stress",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "mindfulness-social-medier-oversikt-ucl-2026",
+      "title": "Stor genomgång: mindfulness kopplas till sundare användning av sociala medier",
+      "category": "Forskning",
+      "date": "2026-11-25",
+      "location": "",
+      "summary": "En systematisk översikt från UCL av 43 studier med över 28 000 deltagare visar att högre grad av mindfulness hänger samman med lägre depression, ångest och FOMO samt sundare vanor på sociala medier. Författarna påpekar att sambandet ännu inte är bevisat orsaksmässigt, eftersom de flesta studierna mätte vid en enda tidpunkt.",
+      "source": "PLOS One / UCL",
+      "url": "https://www.ucl.ac.uk/news/2026/nov/mindfulness-linked-healthier-social-media-use-and-better-mental-health",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "mindfulness-sjalvmedkansla-pms-swps-2026",
+      "title": "Självmedkänsla och mindfulness kan dämpa svåra PMS-besvär, visar polsk studie",
+      "category": "Forskning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Forskare vid SWPS-universitetet och Jagellonska universitetet fann att självmedkänsla, mindfulnessförmåga och känsla av sammanhang kan försvaga kopplingen mellan stress och svårighetsgraden av premenstruella symtom. Studien är korrelationsbaserad, så den visar inte att träning i självmedkänsla faktiskt minskar besvären.",
+      "source": "SWPS University / Jagiellonian University",
+      "url": "https://www.eurekalert.org/news-releases/1148893",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "mindful-slumber-vintersolstand-retreat-2026",
+      "title": "Mindful Slumber höll digital vintersolståndsretreat för djup sömn",
+      "category": "Retreat",
+      "date": "2026-12-19",
+      "location": "",
+      "summary": "Meditationsappen Mindful Slumber arrangerade ett retreat den 19–21 december med fokus på djupavslappning och sömn kring årets kortaste dag. Upplägget byggde på guidade sömn- och kroppsskanningsövningar snarare än fysisk samvaro.",
+      "source": "Mindful Slumber",
+      "url": "https://www.mindfulslumber.com/event/winter-solstice-retreat-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "calm-health-birches-spelberoende-2026",
+      "title": "Calm Health inleder samarbete mot spelberoende med Birches Health",
+      "category": "App",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Meditationsappen Calm utökar sin vårdtjänst Calm Health med ett program mot spelberoende och andra moderna beroenden, i samarbete med vårdgivaren Birches Health. Medlemmar får tillgång till programmet från januari 2027 via Calm Health-appen eller Birches Healths portal.",
+      "source": "Calm",
+      "url": "https://www.calm.com/blog/calm-health-birches-health",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "binghamton-atta-veckor-meditation-hjarnkoppling-2026",
+      "title": "Åtta veckors meditation kan snabba upp hjärnans växling mellan fokus och tankevandring",
+      "category": "Forskning",
+      "date": "2026-07-14",
+      "location": "",
+      "summary": "En liten studie vid Binghamton University på tio studenter visade att några månaders meditationsträning förändrade vilohjärnans kopplingsmönster. Forskarna menar att effekten rör hur snabbt hjärnan växlar mellan tankevandring och fokuserad uppmärksamhet.",
+      "source": "Binghamton University",
+      "url": "https://www.binghamton.edu/news/story/3195/research-shows-just-8-weeks-of-meditation-studies-can-make-your-brain-quicker",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "mount-sinai-meditation-djupa-hjarnomraden-minne-2026",
+      "title": "Mount Sinai: meditation kan påverka djupa hjärnområden kopplade till minne och känsloreglering",
+      "category": "Forskning",
+      "date": "2026-11-20",
+      "location": "",
+      "summary": "Hos åtta patienter med svårbehandlad epilepsi och inopererade hjärnstimulatorer kunde forskare vid Mount Sinai mäta meditationsrelaterad aktivitet i limbiska hjärnområden som styr minne och känslor. Den ovanliga tillgången till elektroder djupt i hjärnan gav en sällsynt inblick i meditationens neurala effekter.",
+      "source": "Mount Sinai",
+      "url": "https://www.mountsinai.org/about/newsroom/2025/new-research-reveals-that-meditation-induces-changes-in-deep-brain-areas-associated-with-memory-and-emotional-regulation",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

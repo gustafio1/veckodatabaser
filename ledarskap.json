@@ -2,8 +2,8 @@
   "topic": "Ledarskap – John Maxwell",
   "description": "Ledarskapsprinciper och lärdomar från John C. Maxwell, inklusive De 21 oeftergivliga ledarskapslagarna. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 203,
+  "last_updated": "2026-12-20",
+  "item_count": 209,
   "items": [
     {
       "id": "lockets-lag",
@@ -2440,6 +2440,78 @@
       "url": "https://www.goodreads.com/book/show/6715415",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "maxwell-bok-make-today-count-2026",
+      "title": "Gör dagen räknas (Make Today Count)",
+      "category": "Bok",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "En kortare, omarbetad utgåva av \"Today Matters\" där Maxwell destillerar budskapet till \"den dagliga dussinet\" – tolv beslut och discipliner som varje dag bygger upp ett framgångsrikt liv över tid.",
+      "source": "Hachette Book Group",
+      "url": "https://www.hachettebookgroup.com/titles/john-c-maxwell/make-today-count/9781599951409/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "maxwell-bok-the-winning-attitude-2026",
+      "title": "Den vinnande attityden (The Winning Attitude)",
+      "category": "Bok",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "En av Maxwells tidiga böcker (ursprungligen utgiven 1984 under titeln \"Your Attitude: Key to Success\") om hur den inre inställningen formar förmågan att möta motgångar med mod och framgång.",
+      "source": "HarperCollins Leadership",
+      "url": "https://www.harpercollinsleadership.com/9780840743770/the-winning-attitude",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "maxwell-bok-your-road-map-for-success-2026",
+      "title": "Din vägkarta till framgång (Your Road Map for Success)",
+      "category": "Bok",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "En omarbetning av Maxwells bok \"The Success Journey\" (1997) som beskriver framgång som en livslång resa snarare än en destination, byggd på tydliga mål, relationer och karaktär.",
+      "source": "Thomas Nelson",
+      "url": "https://www.scribd.com/document/524549336/YourRoadMapForSuccess-BIZ",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "maxwell-bok-17-essential-qualities-team-player-2026",
+      "title": "De 17 väsentliga egenskaperna hos en lagspelare (The 17 Essential Qualities of a Team Player)",
+      "category": "Bok",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "En följeslagare till \"De 17 oeftergivliga lagarna för lagarbete\" som i stället fokuserar på personliga karaktärsdrag – bland annat anpassningsbarhet, osjälviskhet och lösningsfokus – som gör någon till en god lagspelare.",
+      "source": "getAbstract",
+      "url": "https://www.getabstract.com/en/summary/the-17-essential-qualities-of-a-team-player/7982",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "maxwell-citat-leda-sig-sjalv-forst-2026",
+      "title": "Citat: \"Man kan inte leda andra förrän man leder sig själv\" (You cannot lead others until you first lead yourself)",
+      "category": "Citat",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Ett av Maxwells kärncitat om självledarskap som grund för allt annat ledarskap: utan att först investera i sin egen utveckling saknas förutsättningarna att leda andra väl.",
+      "source": "The Maxwell Daily Reader",
+      "url": "https://www.goodreads.com/work/quotes/7366864-the-maxwell-daily-reader-365-days-of-insight-to-develop-the-leader-with",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "maxwell-princip-folk-sager-upp-sig-fran-folk-2026",
+      "title": "Princip: Människor säger upp sig från människor, inte företag (People Quit People, Not Companies)",
+      "category": "Princip",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "I \"Leadership Gold\" argumenterar Maxwell för att medarbetare sällan lämnar sitt jobb på grund av företaget i sig, utan för att de känner sig nedvärderade, misstrodda eller osäkra i relationen till sin chef.",
+      "source": "John C. Maxwell, \"Leadership Gold\"",
+      "url": "https://www.perlego.com/book/555681/people-quit-people-not-companies-pdf",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

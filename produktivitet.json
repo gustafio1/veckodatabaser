@@ -2,8 +2,8 @@
   "topic": "Produktivitet",
   "description": "Produktivitetsmetoder, verktyg, forskning om fokus, arbetsliv och AI. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 130,
+  "last_updated": "2026-12-20",
+  "item_count": 136,
   "items": [
     {
       "id": "fyradagarsvecka-bevisen-vaxer-2026",
@@ -1564,6 +1564,78 @@
       "url": "https://www.engineering.ucsb.edu/news/covert-attention",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "ai-produktivitet-utan-lonelyft-fastcompany-2026",
+      "title": "AI gör arbetare mer produktiva – men lönerna följer inte med",
+      "category": "AI & arbetsliv",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "En ny analys visar att AI gör många amerikanska arbetstagare mer produktiva, men den ökade produktiviteten har ännu inte lett till högre löner. Vinsterna av AI-användningen tycks istället stanna hos arbetsgivarna.",
+      "source": "Fast Company",
+      "url": "https://fastcompany.com/91658550/ai-is-making-workers-more-productive-without-leading-to-higher-pay",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "riksbanken-generativ-ai-arbetsmarknad-2026",
+      "title": "Riksbanken kartlägger den generativa AI:ns effekter på arbetsmarknaden",
+      "category": "Rapport",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Riksbanken har i ett staff memo kartlagt hur spridningen av generativ AI påverkar den svenska arbetsmarknaden. Memot beskriver vilka yrkesgrupper som är mest exponerade och vilka effekter som hittills gått att mäta.",
+      "source": "Sveriges riksbank",
+      "url": "https://www.riksbank.se/globalassets/media/rapporter/staff-memo/svenska/2026/effekter-av-generativ-ai-pa-arbetsmarknaden.pdf",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "distraktionsresiliens-inkomst-studie-warwick-2026",
+      "title": "Distraktioner sänker välbefinnandet mer än prestationen, visar brittisk studie",
+      "category": "Forskning",
+      "date": "2026-10-20",
+      "location": "",
+      "summary": "En forskningsstudie från University of Warwick finner att digitala avbrott på jobbet knappt påverkar den faktiska prestationen, men sänker välbefinnandet tydligt. Förmågan att stå emot distraktioner hänger dessutom ihop med högre inkomst, chefsposition och högre arbetstillfredsställelse.",
+      "source": "University of Warwick",
+      "url": "https://warwick.ac.uk/fac/soc/economics/research/workingpapers/2026/twerp_1638-zhong.pdf",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "notion-notetaker-lansering-2026",
+      "title": "Notion lanserar Notetaker för automatiska mötesanteckningar",
+      "category": "Verktyg",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Notion har lanserat Notetaker, en inbyggd AI-funktion som transkriberar och sammanfattar möten med talarmarkering för Zoom och Google Meet. Funktionen ska minska tiden användare lägger på manuella mötesanteckningar.",
+      "source": "UC Strategies",
+      "url": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "zapier-next-gen-zaps-beta-2026",
+      "title": "Zapier öppnar betan för Next Gen Zaps",
+      "category": "Verktyg",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Zapier har öppnat en offentlig betaversion av Next Gen Zaps, en ny generation automationsflöden byggda för mer komplexa, villkorsstyrda arbetsuppgifter. Målet är att fler företag ska kunna automatisera rutinarbete utan kod.",
+      "source": "UC Strategies",
+      "url": "https://ucstrategies.com/news/new-ai-tools-december-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "adecco-ai-utbildning-produktivitet-2026",
+      "title": "Adecco: Färre får AI-utbildning – men de som gör det känner sig klart mer produktiva",
+      "category": "Rapport",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "Adeccos globala rapport om framtidens arbetsliv visar att andelen anställda som fått AI-utbildning sjönk från 77 till 67 procent mellan 2025 och 2026. Samtidigt uppger 93 procent av de AI-utbildade att verktygen gjort dem mer produktiva, jämfört med 47 procent av dem utan utbildning.",
+      "source": "The Adecco Group",
+      "url": "https://www.adeccogroup.com/our-group/media/press-releases/the-adecco-group-global-study-ai-delivers-more-value-when-people-are-involved-in-work-redesign",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W52"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Psykologi – Vänskap",
   "description": "Ny forskning och insikter om vänskap, relationer och social anknytning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 176,
+  "last_updated": "2026-12-20",
+  "item_count": 182,
   "items": [
     {
       "id": "vanskap-folkhalsotillgang-2026",
@@ -2116,6 +2116,78 @@
       "url": "https://www.torontomu.ca/news-events/news/2026/09/how-high-quality-friendship-supports-teen-well-being/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "parasociala-relationer-anime-karaktarer-2026",
+      "title": "Waifu- och husbando-relationer till fiktiva karaktärer är vanliga oavsett civilstånd",
+      "category": "Studie",
+      "date": "2026-12-19",
+      "location": "",
+      "summary": "En studie av 1 605 anime-fans visar att parasociala \"waifu\"- och \"husbando\"-relationer till fiktiva karaktärer förekommer lika ofta bland singlar som bland personer i parrelationer. Starkare fan-identifikation hängde ihop med cirka 1,5 gånger högre sannolikhet att ha en sådan karaktärsbindning.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "catch-up-vanskap-emotionell-ensamhet-oslomet-2026",
+      "title": "\"Catch up-vänskap\" lindrar social ensamhet men löser inte den känslomässiga, visar norsk forskning",
+      "category": "Forskning",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Forskaren Marja Aartsen vid OsloMet beskriver \"catch up-vänskap\" – relationer som mest hålls vid liv via enstaka statusuppdateringar och saknar närhet. Sådana vänskaper kan minska den sociala ensamheten, men möter inte behovet av känslomässigt nära relationer.",
+      "source": "OsloMet",
+      "url": "https://www.oslomet.no/forskning/forskningsnyheter/catchup-vennskap",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "anknytning-neuroticism-sjalvbild-social-ensamhet-2025",
+      "title": "Trygg anknytning är den starkaste skyddsfaktorn mot social ensamhet, visar ny modell",
+      "category": "Studie",
+      "date": "2025-06-05",
+      "location": "",
+      "summary": "En studie av Facey och Speelman visar att trygg anknytning var den enskilt starkaste skyddsfaktorn mot social ensamhet, medan otrygg anknytning, neuroticism, oklar självbild och ett undvikande copingmönster hängde ihop med högre ensamhet. Modellen förklarade tillsammans drygt tre fjärdedelar av variationen.",
+      "source": "PsyPost / Psychological Reports",
+      "url": "https://www.psypost.org/new-study-links-psychological-traits-to-loneliness-and-negative-coping-behaviors-in-young-adults/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "natverksoflexibilitet-vanskap-singlar-valbefinnande-2025",
+      "title": "Flexibilitet i vänskapskretsen – inte bara dess storlek – avgör singlars välbefinnande",
+      "category": "Studie",
+      "date": "2025-07-19",
+      "location": "",
+      "summary": "En stor amerikansk studie av singlar visar att svårigheter att behålla eller skapa vänskap (\"nätverksoflexibilitet\") hängde starkast ihop med ensamhet, mindre gemenskap och lägre livstillfredsställelse – mer än andra vänskapsfaktorer som forskarna testade.",
+      "source": "PsyPost / Personal Relationships",
+      "url": "https://www.psypost.org/what-friendships-can-tell-us-about-life-satisfaction-among-singles/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "konsskillnad-vanskapsbildning-arbetsplatsen-2026",
+      "title": "Kvinnor och män bildar vänskap på jobbet olika – gemensamma kontakter spelar mindre roll för män",
+      "category": "Studie",
+      "date": "2026-07-08",
+      "location": "",
+      "summary": "En studie i tidskriften Social Networks som följde deltagare under deras första tio månader på en ny arbetsplats visar att kvinnor oftare blir vän med någon via en gemensam bekant, medan mäns vänskap oftare bygger på separata en-till-en-relationer snarare än delade kontaktnät.",
+      "source": "Social Networks (Elsevier) / ThePrint",
+      "url": "https://theprint.in/feature/women-and-men-make-friends-differently-at-work-study-finds/3029891/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "ensamhet-isolering-friska-levnadsar-man-2026",
+      "title": "Ensamhet och isolering kortar de friska levnadsåren mest för män",
+      "category": "Studie",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "En studie som kopplar ensamhet och social isolering till kortare sjukdomsfri livslängd visar att sambandet är särskilt starkt för män, vilket kompletterar tidigare forskning om ensamhetens hälsoeffekter.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/social-isolation-and-loneliness-are-linked-to-shorter-disease-free-life-especially-for-men/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

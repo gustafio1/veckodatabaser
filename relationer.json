@@ -2,8 +2,8 @@
   "topic": "Relationer",
   "description": "Forskning om kärlek, familj, dejting och social gemenskap. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 132,
+  "last_updated": "2026-12-20",
+  "item_count": 138,
   "items": [
     {
       "id": "oarlighet-parforhallanden-forskning-2026",
@@ -1588,6 +1588,78 @@
       "url": "https://www.globaldatinginsights.com/featured/tinder-year-in-swipe-2026-dating-trends-2027/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "barndomssorg-vuxen-karleksrelation-2026",
+      "title": "Obearbetad sorg i barndomen kan prägla kärleksrelationer som vuxen",
+      "category": "Forskning",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Ny studie visar att barndomssorg som aldrig riktigt bearbetats hänger samman med mindre tillfredsställande kärleksrelationer senare i livet, särskilt vad gäller förmågan till närhet och intimitet. Forskarna betonar att resultaten bygger på retrospektiva enkäter och bör tolkas försiktigt.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/childhood-sadness-isnt-always-a-phase-kids-simply-outgrow-its-linked-to-less-satisfying-adult-romance-psychologists-find/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "meta-irl-app-mote-pa-riktigt-2026",
+      "title": "Meta testar appen IRL för att få unga att mötas på riktigt",
+      "category": "Teknik",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "Meta har börjat testa en ny app, IRL, som ska hjälpa användare – framför allt Generation Z – att hitta lokala evenemang och umgås i verkligheten i stället för på skärmen. Appen väntas lanseras i april 2027 och liknar Facebook Events men riktar sig till yngre som sällan använder Facebook.",
+      "source": "Dexerto",
+      "url": "https://www.dexerto.com/entertainment/metas-new-social-app-irl-is-designed-to-get-people-outside-and-curb-phone-addiction-3434774/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "match-group-2027-strategi-tinder-hinge-2026",
+      "title": "Match Group siktar på vändning för Tinder och fortsatt tillväxt för Hinge 2027",
+      "category": "Dejting",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Match Group har presenterat sin strategi för 2027: Tinder satsar mer på gemensamma event och aktiviteter för att vinna tillbaka unga användare, medan Hinge siktar på en miljard dollar i intäkter och planerad lansering i Japan.",
+      "source": "Global Dating Insights",
+      "url": "https://www.globaldatinginsights.com/featured/match-group-2027-strategy-tinder-hinge-ai/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dejtingappars-intakter-minskar-forsta-gangen-2026",
+      "title": "Dejtingappars intäkter minskar för första gången",
+      "category": "Dejting",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Den globala dejtingappsbranschens intäkter minskade enligt ny analys för första gången någonsin under 2025, ett tydligt trendbrott för en bransch som länge vuxit stadigt. Bolagen svarar med nya funktioner för gemenskap och events snarare än ren matchning.",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/cards/the-dating-category-has-stopped-growing-and-the-three-publi-mtch-podcast-episode-01m8s5ghrq48sfhtw2dgzj38m2",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "partnerskapspress-man-29-miljoner-2026",
+      "title": "Studie av 29 miljoner personer visar växande partnerbrist för män i väst",
+      "category": "Forskning",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "En stor analys av folkbokföringsdata från 29 miljoner vuxna visar att allt fler män i Europa och Nordamerika når medelåldern utan att någonsin ha gift sig, i högre utsträckning än kvinnor. Forskarna poängterar att det handlar om nationella genomsnitt och inte kan visa orsakssamband.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/study-of-29-million-people-points-to-a-growing-partnership-squeeze-for-men-across-the-western-world/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "waifu-husbando-parasociala-band-2026",
+      "title": "Fiktiva kärleksband med \"waifu\" eller \"husbando\" är vanliga även bland dem som har en partner",
+      "category": "Forskning",
+      "date": "2026-12-19",
+      "location": "",
+      "summary": "En enkät bland 1 605 animefans visar att drygt en fjärdedel samtidigt befinner sig i en verklig kärleksrelation. De parasociala banden till fiktiva karaktärer hängde ihop med ensamhet och stark fantillhörighet snarare än problem i den egna relationen.",
+      "source": "PsyPost",
+      "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

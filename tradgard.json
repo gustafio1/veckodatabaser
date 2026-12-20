@@ -2,8 +2,8 @@
   "topic": "Trädgård",
   "description": "Forskning om odling, biologisk mångfald, jord, pollinatörer och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 93,
+  "last_updated": "2026-12-20",
+  "item_count": 98,
   "items": [
     {
       "id": "naturbaserad-rorelse-psykisk-halsa-2026",
@@ -1120,6 +1120,66 @@
       "url": "https://jordbruksverket.se/download/18.5c048a5e19e8612ab078ecd/1780565262188/Rapport2026-Sortblandningar-hinder-mojligheter_tga.pdf",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "kalifornien-stadstradgardar-biologisk-mangfald-mulching-2023",
+      "title": "Stadsträdgårdar kan gynna biologisk mångfald och matproduktion samtidigt, visar femårsstudie",
+      "category": "Forskning",
+      "date": "2023-02-01",
+      "location": "",
+      "summary": "En femårig studie av 28 stadsnära odlingsträdgårdar i Kalifornien visar att trädgårdarna kan stödja både biologisk mångfald och ekosystemtjänster som pollinering och skadedjursbekämpning. Att begränsa marktäckning (mulch) till enbart odlingsbäddarna visade sig kunna öka kolinlagringen i jorden utan att skada pollinatörer eller skadedjursbekämpning.",
+      "source": "Ecology Letters",
+      "url": "https://escholarship.org/content/qt5vz4z2x4/qt5vz4z2x4.pdf",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "berlin-munchen-kolonitradgardar-blomrikedom-pollinatorer-2024",
+      "title": "Blomrikedom viktigare än stadsmiljön för pollinatörer i tyska koloniträdgårdar",
+      "category": "Forskning",
+      "date": "2024-09-01",
+      "location": "",
+      "summary": "En tvåårsstudie av 33 koloniträdgårdar i Berlin och München fann att antalet blomarter i en trädgård var den starkaste förklaringen till hur många och hur olika pollinatörer som besökte den – viktigare än hur urbaniserat området runt omkring var. Kala jordfläckar visade sig gynna marklevande pollinatörer.",
+      "source": "Basic and Applied Ecology",
+      "url": "https://doaj.org/article/5693d04c66824a3aa262c49d120c1d0f",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "blommande-vaxter-markfauna-inte-alltid-mangfald-diversity-2024",
+      "title": "Fler blommande växter gav mer liv i jorden – men inte alltid mer biologisk mångfald totalt",
+      "category": "Forskning",
+      "date": "2024-06-01",
+      "location": "",
+      "summary": "En studie i tidskriften Diversity kopplar fler blommande växter i stadsnära gräsmarker till mer markfauna, men visar samtidigt att sådda blommor inte alltid ökar den totala biologiska mångfalden som väntat, troligen eftersom störning och höga blommande växter kan tära på jordens näring.",
+      "source": "Diversity (MDPI)",
+      "url": "https://www.mdpi.com/1424-2818/16/6/354",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "tradgardens-fysiska-egenskaper-socioekonomi-mangfald-oversikt-2026",
+      "title": "Forskningsöversikt kartlägger hur trädgårdens utformning och odlarens situation tillsammans formar mångfalden",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "En systematisk översikt i Frontiers in Horticulture kartlägger hur fysiska egenskaper i en trädgård, som växtval och struktur, samverkar med odlarnas socioekonomiska förutsättningar för att forma den biologiska mångfalden i urbana trädgårdar.",
+      "source": "Frontiers in Horticulture",
+      "url": "https://www.frontiersin.org/articles/10.3389/fhort.2025.1651999/full",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nordamerikanska-pollinatorer-utrotningsrisk-natureserve-pnas-2025",
+      "title": "Mer än var tredje bi i Nordamerika riskerar att försvinna, visar stor hotbildsanalys",
+      "category": "Forskning",
+      "date": "2025-03-24",
+      "location": "",
+      "summary": "En analys ledd av NatureServe och publicerad i PNAS bedömer att cirka 34,7 procent av Nordamerikas inhemska biarter löper förhöjd utrotningsrisk, vilket gör bin till den mest hotade pollinatörsgruppen bland de undersökta grupperna. Risken var som högst bland blad- och grävbin och koncentrerad till sydvästra USA.",
+      "source": "PNAS / NatureServe",
+      "url": "https://www.natureserve.org/news-releases/over-one-fifth-native-north-american-pollinators-elevated-risk-extinction",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

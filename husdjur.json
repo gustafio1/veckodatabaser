@@ -2,8 +2,8 @@
   "topic": "Husdjur",
   "description": "Forskning om hundar, katter, beteende och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 95,
+  "last_updated": "2026-12-20",
+  "item_count": 101,
   "items": [
     {
       "id": "lek-starker-band-hund-agare-2026",
@@ -1144,6 +1144,78 @@
       "url": "https://www.nationalgeographic.com/science/article/domesticated-cats-dna-genetics-pets-science",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "husdjur-agarens-dod-flytt-beteendeforandring-2026",
+      "title": "Hundar och katter visar tydliga beteendeförändringar när en närstående person dör eller flyttar",
+      "category": "Forskning",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "En enkätstudie i Applied Animal Behaviour Science visar att hundar och katter ofta sökte mer, gömde sig mer och blev mer sociala, samtidigt som de åt, sov och lekte mindre, efter att en omsorgsperson dött eller flyttat. Ägarna rapporterade att förändringarna varade i genomsnitt ungefär 6,5 månader.",
+      "source": "Applied Animal Behaviour Science / dvm360",
+      "url": "https://www.dvm360.com/view/pets-left-behind-cats-and-dogs-search-more-and-eat-less-after-losing-a-loved-one-surveys-find",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "hund-katt-barn-jamforelse-hjalpsamhet-2026",
+      "title": "Hundar mer benägna än katter att hjälpa sina ägare hitta tappade saker",
+      "category": "Forskning",
+      "date": "2026-03-01",
+      "location": "",
+      "summary": "I en jämförande studie fick forskare se om hund, katt eller ett barn spontant försökte leda en vuxen till ett föremål som personen letade efter. Hundar visade sig vara mer benägna än katter att spontant hjälpa till, vilket forskarna tolkar som skillnader i social kommunikation mellan arterna.",
+      "source": "Studie refererad av AOL",
+      "url": "https://www.aol.com/articles/study-finds-dogs-more-likely-155500602.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "aural-pet-verktyg-samtal-husdjur-valbefinnande-arizona-2026",
+      "title": "Nytt verktyg kodar hur vi pratar med våra husdjur – ska förklara kopplingen till vårt välbefinnande",
+      "category": "Forskning",
+      "date": "2026-08-31",
+      "location": "",
+      "summary": "Forskare vid University of Arizona har utvecklat AURAL-Pet, ett kodningssystem som analyserar vardagliga ljudinspelningar av hur människor pratar med sina hundar och katter. Verktyget mäter 30 olika variabler, som användning av smeknamn, och ska användas för att undersöka hur olika samtalsstilar hänger samman med psykisk hälsa och välbefinnande.",
+      "source": "University of Arizona",
+      "url": "https://news.arizona.edu/news/new-u-tool-decodes-pet-talk-and-may-help-explain-how-pets-affect-our-well-being",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "hund-katt-olosbar-uppgift-jamforelse-neapel-2026",
+      "title": "Hundar och katter löser olösbara problem lika ihärdigt – men ser på olika sätt till sin ägare",
+      "category": "Forskning",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Forskare vid Universitetet i Neapel Federico II lät 68 hundar och 65 katter möta ett olösbart problem och fann att båda arterna visade liknande ihärdighet och stressnivå, men att hundar vände sig till sin ägare snabbare och höll ögonkontakten längre, medan katterna arbetade mer självständigt.",
+      "source": "Applied Animal Behaviour Science",
+      "url": "https://www.sciencealert.com/scientists-gave-dogs-and-cats-an-impossible-task-and-their-reactions-say-it-all",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "klappa-husdjur-stress-buffert-open-university-2026",
+      "title": "Att klappa sitt husdjur förbättrar humöret – men skyddar inte mot stress, visar studie",
+      "category": "Forskning",
+      "date": "2026-06-16",
+      "location": "",
+      "summary": "En studie av 188 hund- och kattägare, som fick svara på frågor via mobilen tio gånger om dagen i fem dagar, visade att umgänge med husdjuret överlag gav bättre humör. Men interaktionen fungerade inte som skydd mot stress, och hos kattägare – där få deltog i undersökningen – hängde mer samvaro ibland ihop med starkare negativa känslor i stressade stunder.",
+      "source": "Frontiers in Psychology",
+      "url": "https://www.news-medical.net/news/20260616/Pet-interactions-improve-mood-but-do-not-buffer-daily-stress.aspx",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "manydogs-konsortium-hundkommunikation-queens-2026",
+      "title": "Internationellt forskarnätverk samlar data från över 700 hundar för att studera hund-människa-kommunikation",
+      "category": "Forskning",
+      "date": "2026-10-14",
+      "location": "",
+      "summary": "Forskare vid Queen's University bidrar med data från Kingston till ManyDogs, ett internationellt forskarkonsortium som samordnar studier med delade metoder över flera länder. Nätverket har hittills samlat in data från över 700 hundar vid 20 forskningscentra i Nord- och Sydamerika samt Europa för att studera hundars sociala kommunikation med människor.",
+      "source": "Queen's University Gazette",
+      "url": "https://www.queensu.ca/gazette/stories/inside-dynamics-dog-human-relationships",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

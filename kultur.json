@@ -2,8 +2,8 @@
   "topic": "Kultur",
   "description": "Nya kulturevenemang i Sverige – festivaler, konserter, utställningar och scenkonst. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 191,
+  "last_updated": "2026-12-20",
+  "item_count": 202,
   "items": [
     {
       "id": "sweden-rock-2026",
@@ -2359,6 +2359,138 @@
       "url": "https://via.tt.se/pressmeddelande/4681292/linkopings-kulturpriser-2026-babettes-kulturhus-far-sven-lyra-priset?publisherId=849190",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "grinchen-nya-cirkus-premiar-2026",
+      "title": "Nordisk scenpremiär för \"Grinchen\" på Nya Cirkus",
+      "category": "Premiär",
+      "date": "2026-12-16",
+      "location": "Stockholm",
+      "summary": "Den första nordiska scenuppsättningen av julklassikern \"Grinchen\" hade premiär på Nya Cirkus med Jan Åström i titelrollen. Föreställningen blandar teater, musikal och cirkus och spelas över jul och nyår.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/?p=29769",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "die-fledermaus-kungliga-operan-2026",
+      "title": "\"Die Fledermaus\" ges som konsertant föreställning på Kungliga Operan",
+      "category": "Scenkonst",
+      "date": "2026-12-21",
+      "location": "Stockholm",
+      "summary": "Kungliga Operan sätter upp Johann Strauss operett \"Die Fledermaus\" som konsertant föreställning på svenska, med föreställningar den 21 och 22 december.",
+      "source": "Kungliga Operan",
+      "url": "https://www.operan.se/en/productions/die-fledermaus",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "fabodjantan-dramaten-2026",
+      "title": "\"Fäbodjäntan\" sätts upp på Dramaten",
+      "category": "Premiär",
+      "date": "2026-12-13",
+      "location": "Stockholm",
+      "summary": "Dramaten sätter upp en nydramatisering av den svenska folkberättelsen \"Fäbodjäntan\", en produktion som uppmärksammats i SVT:s kulturbevakning inför julhelgerna.",
+      "source": "SVT",
+      "url": "https://www.svt.se/kultur/fabodjantan-satts-upp-pa-dramaten",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "tensta-gospel-choir-30-ar-2026",
+      "title": "Tensta Gospel Choir firar 30 år med jubileumskonsert",
+      "category": "Evenemang",
+      "date": "2026-12-18",
+      "location": "Stockholm",
+      "summary": "Tensta Gospel Choir firar sitt 30-årsjubileum med en konsert utan paus, en av flera konserter som lyfts fram i veckans Stockholmsprogram.",
+      "source": "Hurbra.se",
+      "url": "https://hurbra.se/konserter-sverige-vecka-51-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nils-holgersson-kulturhuset-stadsteatern-2026",
+      "title": "Dockteaterversion av \"Nils Holgersson\" har premiär på Kulturhuset Stadsteatern",
+      "category": "Premiär",
+      "date": "2026-12-06",
+      "location": "Stockholm",
+      "summary": "Kulturhuset Stadsteatern sätter upp Selma Lagerlöfs klassiska berättelse om Nils Holgersson som dockteater på lilla scenen, i dramatisering av Lucas Svensson och rekommenderad från sju års ålder.",
+      "source": "TT/Kulturhuset Stadsteatern",
+      "url": "https://via.tt.se/pressmeddelande/4640064/klart-for-start-premiaren-for-nils-holgersson-narmar-sig?publisherId=3237061",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "martin-frost-natur-kulturs-kulturpris-2026",
+      "title": "Martin Fröst får Natur & Kulturs kulturpris 2026",
+      "category": "Pris",
+      "date": "2026-04-16",
+      "location": "",
+      "summary": "Klarinettisten Martin Fröst tilldelas Natur & Kulturs kulturpris 2026, ett pris värt 500 000 kronor, för sin konstnärliga gärning.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-260416-frostkultur1-54833dcb/martin-frost-far-stort-kulturpris",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "etnografiska-museet-var-koloniala-historia-2026",
+      "title": "Etnografiska museet öppnar utställningen \"Vår koloniala historia\"",
+      "category": "Utställning",
+      "date": "2026-12-05",
+      "location": "Stockholm",
+      "summary": "Etnografiska museet öppnar utställningen \"Vår koloniala historia – 14 spår i museets samlingar\", som utforskar Sveriges koloniala förflutna genom föremål ur de egna samlingarna. Utställningen bygger på fjorton konkreta exempel som speglar olika delar av historien.",
+      "source": "TT/via.tt.se",
+      "url": "https://via.tt.se/pressmeddelande/4647314/ny-utstallning-utforskar-sveriges-koloniala-historia?lang=sv",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nyarskonserten-2027-schonbrunn-turne-sverige",
+      "title": "Schönbrunn Palace Orchestra turnerar med nyårskonserten i Sverige",
+      "category": "Evenemang",
+      "date": "2027-01-04",
+      "location": "Lund, Göteborg, Stockholm, Örebro, Vara",
+      "summary": "Schönbrunn Palace Orchestra gästar fem svenska städer i januari med en nyårskonsert i wienertradition, med stopp i Lund, Göteborg, Stockholm, Örebro och Vara. Turnén arrangeras av Julius Production och biljetter är redan släppta på samtliga konserthus.",
+      "source": "hurbra.se",
+      "url": "https://hurbra.se/nyarskonserten-wien-2027/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dramaten-varprogram-2027-atta-premiarer",
+      "title": "Dramaten presenterar vårprogrammet 2027 med åtta premiärer",
+      "category": "Scenkonst",
+      "date": "2027-01-30",
+      "location": "Stockholm",
+      "summary": "Dramaten har presenterat sitt vårprogram för 2027 med åtta premiärer, bland annat uruppsättningar av debuterande dramatiker och nya produktioner med Livia Millhagen, Alexandra Rapaport och Lena Endre. Säsongen inleds på Lilla scenen den 30 januari.",
+      "source": "hurbra.se",
+      "url": "https://hurbra.se/dramaten-varen-2027/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "la-birgit-pjas-birgit-nilsson-2027",
+      "title": "Ny pjäs om Birgit Nilssons liv får urpremiär på Kulturhuset Stadsteatern",
+      "category": "Scenkonst",
+      "date": "2027-01-29",
+      "location": "Stockholm",
+      "summary": "Pjäsen \"La Birgit\" om operasångerskan Birgit Nilssons många liv har urpremiär på Klarascenen, Kulturhuset Stadsteatern, den 29 januari 2027. Uppsättningen skildrar vägen från Skåne till världens operascener.",
+      "source": "TT/via.tt.se",
+      "url": "https://via.tt.se/pressmeddelande/4573389/pjas-om-birgit-nilssons-manga-liv?publisherId=3237061",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "malmohus-slott-jul-pa-slottet-2026",
+      "title": "Jul på slottet återvänder till Malmöhus slott",
+      "category": "Evenemang",
+      "date": "2026-11-29",
+      "location": "Malmö",
+      "summary": "Malmöhus slott fylls åter av julstämning när julmarknaden \"Jul på slottet\" håller öppet på borggården under första advent, med hantverk, mat och godsaker i Borgstugan.",
+      "source": "Malmö stad",
+      "url": "https://malmo.se/Aktuellt/Artiklar-Malmo-stad/2026-11-17-Jul-pa-Slottet-2026.html",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

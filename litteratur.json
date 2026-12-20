@@ -2,8 +2,8 @@
   "topic": "Litteratur",
   "description": "Boksläpp, litterära priser, författarnyheter och förlagsbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 141,
+  "last_updated": "2026-12-20",
+  "item_count": 151,
   "items": [
     {
       "id": "taiwan-travelogue-international-booker-2026",
@@ -1696,6 +1696,126 @@
       "url": "https://swedenherald.com/article/anna-hallberg-elected-new-member-of-the-swedish-academy",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "adlibris-julbutik-drottninggatan-2026",
+      "title": "Adlibris öppnar julbutik på Drottninggatan med författarsigneringar",
+      "category": "Nyhet",
+      "date": "2026-12-10",
+      "location": "Stockholm",
+      "summary": "Adlibris har öppnat en tillfällig julbutik på Drottninggatan i Stockholm, med sju bokningsfria författarsigneringar fram till julafton, bland annat Lars Kepler och Carola. Satsningen ses som ett test inför en permanent flaggskeppsbutik som planeras öppna våren 2027.",
+      "source": "hurbra.se",
+      "url": "https://hurbra.se/adlibris-drottninggatan-julbutik-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "goodreads-choice-awards-2026-vinnare",
+      "title": "Goodreads Choice Awards 2026 avgjort med rekordmånga röster",
+      "category": "Priser",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "Läsarnas egna bokpris Goodreads Choice Awards 2026 korade vinnare i 15 kategorier efter över nio miljoner avgivna röster, det högsta antalet sedan 2011. Caro Claire Burkes roman Yesteryear vann huvudkategorin Fiction.",
+      "source": "Book Riot",
+      "url": "https://bookriot.com/2026-goodreads-choice-awards-winners/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "bruno-k-oijer-vaxla-ringar-med-morkret-2026",
+      "title": "Bruno K. Öijer aktuell med sin första diktsamling på tio år",
+      "category": "Utgivning",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Bruno K. Öijer ger ut diktsamlingen \"Växla ringar med mörkret\", hans första på ett decennium. SVT:s recensent beskriver ett lågmält men skarpsynt verk som rör sig mellan barndom och död.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/recension-bruno-k-oijer-vaxla-ringar-med-morkret",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "gunnar-ekelof-opublicerade-dikter-samlade-dikter-iv-2026",
+      "title": "Tidigare opublicerade dikter av Gunnar Ekelöf ges ut i ny samlingsvolym",
+      "category": "Utgivning",
+      "date": "2026-12-14",
+      "location": "Uppsala",
+      "summary": "En ny volym i utgåvan av Gunnar Ekelöfs samlade dikter innehåller tidigare opublicerat material, till stor del hämtat från Ekelöf-arkivet i Uppsala. Bland dikterna finns flera tillfällesdikter som aldrig fick plats i poetens egna diktsamlingar.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/tidigare-outgivna-dikter-av-gunnar-ekelof-i-ny-samlingsvolym",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "karin-smirnoff-jana-kippo-fjarde-boken-2026",
+      "title": "Karin Smirnoff har börjat skriva en fjärde Jana Kippo-bok",
+      "category": "Nyhet",
+      "date": "2026-12-12",
+      "location": "",
+      "summary": "Karin Smirnoff har inlett arbetet med en fjärde del i sin uppmärksammade Jana Kippo-svit, med sikte på utgivning hösten 2027. Något officiellt besked från förlaget finns ännu inte.",
+      "source": "hurbra.se",
+      "url": "https://hurbra.se/jana-kippo-bok-4-karin-smirnoff/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "systrarna-pa-sophiahemmet-mest-sald-adlibris-2026",
+      "title": "\"Systrarna på Sophiahemmet\" årets mest sålda bok hos Adlibris",
+      "category": "Nyhet",
+      "date": "2026-12-13",
+      "location": "",
+      "summary": "Ruth Kvarnström-Jones roman toppar både Adlibris och Bokus skönlitterära årslistor för 2026, baserat på försäljning fram till den 13 december. Boken har även gjort bäst ifrån sig i Akademibokhandelns fysiska butiker.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/har-ar-de-mest-salda-bockerna-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "adlibrispriset-2026-nominerade",
+      "title": "\"Ultravåld\", Carola och Andreas Almgren nominerade till Adlibrispriset 2026",
+      "category": "Pris",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Adlibris har presenterat sina nomineringar för årets bokpris, med spännvidd från skönlitteratur till kändisbiografi. Carola och programledaren Andreas Almgren är bland de nominerade namnen i årets uppsättning.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4625895/ultravald-carola-och-andreas-almgren-de-ar-nominerade-till-adlibrispriset-2026?publisherId=3236733",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "adlibris-popup-drottninggatan-signeringar-2026",
+      "title": "Adlibris öppnar julpop-up på Drottninggatan med författarsigneringar",
+      "category": "Evenemang",
+      "date": "2026-12-10",
+      "location": "Stockholm",
+      "summary": "Inför öppningen av en ny flaggskeppsbutik i hörnet Drottninggatan/Kungsgatan driver Adlibris en jul-pop-up på platsen fram till julafton, med bland annat Carola och Lars Kepler på plats för signeringar.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4683595/adlibris-oppnar-pop-up-pa-drottninggatan-carola-och-lars-kepler-signerar?publisherId=3236733",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "katter-klassiker-adventskalendrar-black-week-2026",
+      "title": "TT: Svenskarna laddar för en \"analog jul\" med böcker under Black Week",
+      "category": "Branschnyhet",
+      "date": "2026-11-25",
+      "location": "",
+      "summary": "Adlibris Black Week-försäljning visar att böcker om katter, klassiker och adventskalendrar lockade flest köpare, med Syou Ishidas \"Katt på recept\" som bäst säljande titel följt av Guinness World Records 2027.",
+      "source": "TT (via.tt.se)",
+      "url": "https://via.tt.se/pressmeddelande/4661089/katter-klassiker-och-adventskalendrar-svenskarna-laddar-for-en-analog-jul-under-black-week?lang=sv",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "malin-persson-giolito-ny-roman-advokat-2026",
+      "title": "Malin Persson Giolito berättar om sin nya roman om advokaten hon ville bli",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Författaren och juristen Malin Persson Giolito berättar i en intervju om sin kommande roman, vars huvudperson är den advokat hon själv en gång drömde om att bli. Boken fortsätter hennes linje av juridiskt förankrade romaner.",
+      "source": "Realtid",
+      "url": "https://www.realtid.se/bors-finans/romanen-handlar-om-den-advokat-jag-ville-bli/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

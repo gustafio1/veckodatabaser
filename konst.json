@@ -2,8 +2,8 @@
   "topic": "Konst & design",
   "description": "Konstutställningar, design, arkitektur, auktioner och konstvärlden. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 140,
+  "last_updated": "2026-12-20",
+  "item_count": 144,
   "items": [
     {
       "id": "moderna-museet-nisabas-hus-maleri-2026",
@@ -1684,6 +1684,54 @@
       "url": "https://www.dezeen.com/2026/03/12/smiljan-radic-wins-pritzker-architecture-prize-2026/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "etnografiska-museet-kolonial-historia-2026",
+      "title": "Etnografiska museet öppnar utställning om Sveriges koloniala historia",
+      "category": "Utställning",
+      "date": "2026-12-05",
+      "location": "Stockholm",
+      "summary": "Utställningen \"Vår koloniala historia – 14 spår i museets samlingar\" granskar hur Sveriges kolonialt kopplade föremål hamnat i museets samlingar. Den öppnade den 5 december efter en pressvisning tidigare samma vecka.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4647314/ny-utstallning-utforskar-sveriges-koloniala-historia",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "kulturhuset-stadsteatern-embraced-2026",
+      "title": "Kulturhuset Stadsteatern visar samtidskonst i gruppen \"Embraced\"",
+      "category": "Utställning",
+      "date": "2026-12-17",
+      "location": "Stockholm",
+      "summary": "Utställningen \"Embraced\" samlar samtida verk av bland andra Frida Fjellman, Yasmina Karli Malmsten, Sanne Lovén Rolén och Anna Nyberg, och visas på Kulturhuset Stadsteatern fram till i början av januari.",
+      "source": "Visit Stockholm",
+      "url": "https://www.visitstockholm.com/events/embraced/2026-12-17/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "galleri-verso-strata-2026",
+      "title": "Galleri Verso avslutar höstprogrammet med utställningen \"Strata\"",
+      "category": "Utställning",
+      "date": "2026-12-04",
+      "location": "Stockholm",
+      "summary": "Galleri Verso visade i december gruppsamlingen \"Strata\", en av höstens sista utställningar innan galleriet tar juluppehåll.",
+      "source": "Visit Stockholm",
+      "url": "https://www.visitstockholm.com/events/exhibition-strata/2026-12-04/1300/1700/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "statens-arkitekturpris-2027-nomineringar-2026",
+      "title": "Nomineringarna öppnar för Statens arkitekturpris 2027",
+      "category": "Pris",
+      "date": "2026-12-04",
+      "location": "Norge",
+      "summary": "Norges kommunal- och distriktsminister bjöd in till att nominera projekt till Statens arkitekturpris 2027, en uppföljare till i år vunna av ombyggnadsprojektet Grande Panorama i Drøbak.",
+      "source": "Regjeringen.no",
+      "url": "https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

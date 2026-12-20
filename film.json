@@ -2,8 +2,8 @@
   "topic": "Film & TV",
   "description": "Biopremiärer, streaming, TV-serier, svensk film och filmfestivaler. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 144,
+  "last_updated": "2026-12-20",
+  "item_count": 154,
   "items": [
     {
       "id": "sju-biopremiarer-juli-2026",
@@ -1732,6 +1732,126 @@
       "url": "https://www.netflix.com/tudum/articles/pride-and-prejudice-photos-release-date-teaser-art",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "avengers-doomsday-svensk-biopremiar-2026",
+      "title": "\"Avengers: Doomsday\" har svensk biopremiär",
+      "category": "Biopremiär",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Den första nya Avengers-filmen på sju år fick svensk biopremiär onsdagen den 16 december, två dagar före det amerikanska släppet. Filmen saknar bred IMAX-visning i Sverige men erbjuds i särskilda Infinity Vision-format på minst tio orter.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/avengers-doomsday-har-slappt-forsta-biljetterna-i-sverige-men-vad-tusan-ar-infinity-vision",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "guldbaggen-2027-nomineringar",
+      "title": "Nomineringarna till Guldbaggegalan 2027 presenterade – \"Jävla karlar\" storfavorit",
+      "category": "Pris",
+      "date": "2026-12-15",
+      "location": "Stockholm",
+      "summary": "Jens Sjögrens \"Jävla karlar\" fick flest nomineringar med nio stycken, tätt följd av \"Arkipelag\" och \"Biodlaren\" med åtta var. Totalt är 23 svenska filmer nominerade, och galan hålls på Cirkus i Stockholm den 25 januari 2027 som SVT:s sista direktsända upplaga.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/alla-nominerade-guldbaggegalan-2027",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "aremorden-sasong-2-netflix-premiar-2026",
+      "title": "\"Åremorden\" är tillbaka med säsong 2 på Netflix",
+      "category": "Streaming",
+      "date": "2026-12-27",
+      "location": "",
+      "summary": "Den svenska Netflix-succén baserad på Viveca Stens kriminalromaner får en andra säsong i sex avsnitt, som utspelar sig ett år efter den första säsongens händelser. Carla Sehn och Kardo Razzazi återvänder i huvudrollerna, och Simon J. Berger ansluter till rollistan.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/svenska-netflix-succen-ar-tillbaka-aremorden-far-sasong-2-i-december",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dune-part-three-imax-biopremiar-2026",
+      "title": "\"Dune: Part Three\" tar hem svenska IMAX-dukarna inför julen",
+      "category": "Biopremiär",
+      "date": "2026-12-18",
+      "location": "Stockholm, Göteborg, Uppsala",
+      "summary": "Denis Villeneuves avslutande Dune-film får svensk biopremiär och säkrar ensamrätt på IMAX-salongerna i Stockholm, Göteborg och Uppsala i tre veckor, vilket innebär att konkurrenten \"Avengers: Doomsday\" går miste om det storformatet i Sverige.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/dune-3-imax-2026",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "jonssonligan-wall-enberg-recensioner-2026",
+      "title": "Ljumna recensioner för nya \"Jönssonligan\"-filmen fortsätter diskuteras",
+      "category": "Nyhet",
+      "date": "2026-12-14",
+      "location": "",
+      "summary": "Den åttonde filmen om Sveriges mest kända kuppmakare, med Johan Rabaeus som ny skurk vid namn Wall Enberg, fortsätter att delas av kritiker efter biopremiären i början av december. Flera recensenter efterlyser smartare och mer överraskande kupper i kommande filmer.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/jonssonligan-wall-enberg-ljumna-recensioner",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "arkipelag-oscar-kortlista-2027",
+      "title": "\"Arkipelag\" tar sig vidare i Oscarsracet till kortlistan",
+      "category": "Nyhet",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Alex Schulmans regidebut \"Arkipelag\", Sveriges officiella Oscarsbidrag, finns kvar bland de 15 filmer som gått vidare i kategorin bästa internationella film. Nomineringarna i samtliga kategorier väntas presenteras i januari 2027.",
+      "source": "TV4/Moviezine",
+      "url": "https://www.moviezine.se/nyheter/svenska-arkipelag-gar-vidare-i-oscarsracet-har-ar-arets-kortlistor",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "lapplandskriget-biopremiar-2027",
+      "title": "Krigsfilmen \"Lapplandskriget\" får svensk biopremiär i januari",
+      "category": "Premiär",
+      "date": "2027-01-08",
+      "location": "",
+      "summary": "Den finsk-producerade krigsfilmen \"Lapplandskriget\" får svensk biopremiär den 8 januari 2027, efter förhandsvisningar redan i december kring Finlands självständighetsdag. Filmen skildrar striderna i norra Finland mot slutet av andra världskriget.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/lapplandskriget-sverigepremiar-krigsfilm",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "hosten-med-goran-juldagspremiar-2026",
+      "title": "\"Hösten med Göran\" har biopremiär på juldagen",
+      "category": "Premiär",
+      "date": "2026-12-25",
+      "location": "",
+      "summary": "17 år efter \"Sommaren med Göran\" är Peter Magnusson och David Hellenius tillbaka i rollerna som Göran och Alex i uppföljaren \"Hösten med Göran\", som har biopremiär på juldagen. Magnusson har även skrivit manus till filmen.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/17-ar-efter-sommaren-med-goran-sa-blir-hosten-med-goran",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "shetland-sasong-11-svt-play-premiar-2027",
+      "title": "Brittiska kriminalserien \"Shetland\" är tillbaka med säsong 11",
+      "category": "Premiär",
+      "date": "2027-01-06",
+      "location": "",
+      "summary": "\"Shetland\" får svensk premiär på SVT Play med sin elfte säsong den 6 januari 2027. Det är ännu inte klart om samtliga avsnitt släpps direkt eller veckovis.",
+      "source": "SVT",
+      "url": "https://hurbra.se/shetland-sasong-11-svt-play/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "tove-och-mumin-svt-premiar-2026",
+      "title": "\"Tove och Mumin\" har premiär på SVT inför julen",
+      "category": "Premiär",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Animerade filmen \"Tove och Mumin\", om Tove Janssons liv och skapandet av muminvärlden, får premiär på SVT Play och SVT1 inför julhelgen.",
+      "source": "SVT/hurbra.se",
+      "url": "https://hurbra.se/tove-och-mumin-svt-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

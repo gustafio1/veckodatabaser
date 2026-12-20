@@ -2,8 +2,8 @@
   "topic": "Musik",
   "description": "Nya album, konserter, festivaler, svensk musik och musikbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 155,
+  "last_updated": "2026-12-20",
+  "item_count": 161,
   "items": [
     {
       "id": "madonna-confessions-ii-slapp-2026",
@@ -1864,6 +1864,78 @@
       "url": "https://hurbra.se/erik-gronwall-sommarturne-2027/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "u2-stockholm-2027-strawberry-arena",
+      "title": "U2 ger två konserter i Stockholm – enda nordiska stopp på Europaturnén",
+      "category": "Konsert",
+      "date": "2027-04-26",
+      "location": "Solna",
+      "summary": "U2 spelar på Strawberry Arena i Solna den 26 och 28 april 2027, och Stockholm blir därmed den enda nordiska staden på bandets kommande Europaturné. Nyheten väntas locka stort intresse bland svenska fans.",
+      "source": "Basket-Mag",
+      "url": "https://www.basket-mag.com/se/u2-konsert-stockholm-2027-biljetter-priser-datum/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "bryan-adams-sverigeturne-2027",
+      "title": "Bryan Adams inleder svensk turné i Malmö våren 2027",
+      "category": "Konsert",
+      "date": "2027-04-30",
+      "location": "Malmö",
+      "summary": "Bryan Adams svenska turnépremiär blir på Malmö Arena den 30 april 2027, och turnén avslutas i Avicii Arena i Stockholm den 5 maj. Det ordinarie biljettsläppet skedde i höstas, men turnén har fortsatt uppmärksammats i decembers konsertguider.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/bryan-adams-sverige-2027/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "sabaton-stora-sverigeturnen-2027",
+      "title": "Sabaton ger sig ut på bandets hittills största Sverigeturné",
+      "category": "Konsert",
+      "date": "2026-12-14",
+      "location": "Sverige",
+      "summary": "Det svenska metalbandet Sabaton annonserar \"Den stora Sverigeturnén\" med totalt 21 konserter runt om i landet, vilket gör den till bandets mest omfattande inhemska turné hittills.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-260612-sabaton1-6e8f1d06/sabaton-aker-pa-stor-sverigeturne",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "spotify-wrapped-2026-sverige",
+      "title": "Spotify Wrapped 2026: Zara Larsson och Veronica Maggio toppar svenska lyssnandet",
+      "category": "Branschnyhet",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "Spotifys årliga sammanställning visar att Zara Larsson ligger bakom tre av de fyra mest spelade låtarna i Sverige under 2026, medan Veronica Maggio är den främsta svenska artisten på den internationella listan som toppas av Drake.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/spotify-wrapped-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "victor-leksell-forsta-sommarturne-2027",
+      "title": "Victor Leksell gör sin första egna sommarturné",
+      "category": "Konsert",
+      "date": "2026-12-14",
+      "location": "Lysekil",
+      "summary": "Artisten Victor Leksell annonserar sin första stora egna sommarturné, som inleds i Lysekil den 17 juli 2027. Biljetterna släpptes den 17 december och turnén väntas bli en av nästa sommars mest efterfrågade.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-261214-victorleksell1-f98dacb5/victor-leksell-gor-forsta-egna-sommarturnen",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "p3-guld-2027-nomineringar-lykke-li",
+      "title": "Lykke Li flest nominerad när P3 Guld 2027 presenterades",
+      "category": "Pris",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "Lykke Li toppar nomineringarna till P3 Guld 2027 med fyra chanser att vinna, bland annat för albumet \"The Afterparty\" och låten \"Happiness Is So Sad\" tillsammans med Swedish House Mafia. Galan hålls på Cirkus i Stockholm den 15 januari 2027.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/embargo-nomineringarna-till-p3-guld-slappta-kan-bli-guldregn-over-lykke-li",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Fotografi",
   "description": "Nya kameror och objektiv, fototeknik, utställningar, tävlingar och fotografer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-13",
-  "item_count": 144,
+  "last_updated": "2026-12-20",
+  "item_count": 150,
   "items": [
     {
       "id": "canon-eos-r6-v-lanseras-2026",
@@ -1732,6 +1732,78 @@
       "url": "https://petapixel.com/2026/10/20/world-press-photo-adds-nature-and-sports-awards-for-2027-contest/",
       "added_on": "2026-12-13",
       "collected_week": "2026-W50"
+    },
+    {
+      "id": "hasselblad-xcd-65mm-f17-e-2026",
+      "title": "Hasselblad lanserar sitt ljusstarkaste XCD-objektiv någonsin",
+      "category": "Objektiv",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Hasselblad presenterar XCD 1,7/65E, ett standardobjektiv med bländare f/1,7, bolagets första XCD-objektiv med VCM-autofokus och en snabbare slutare i titan. Objektivet ersätter det åtta år gamla XCD 1,9/80 och är kompatibelt med bland annat X2D II 100C.",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/17/hasselblad-unveils-its-fastest-prime-yet-the-xcd-65mm-f-1-7-e/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "international-landscape-photographer-of-the-year-2026-vinnare",
+      "title": "Max Terwindt utsedd till International Landscape Photographer of the Year 2026",
+      "category": "Tävling",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Nederländske Max Terwindt tog hem huvudpriset i den trettonde upplagan av tävlingen för en portfölj om fyra bilder, bland nästan 3 750 bidrag. Österrikiska Judith Mijderwijk vann priset för bästa enskilda bild med motivet \"Deep Inside the Glacier\".",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/09/50-awe-inspiring-photos-from-the-2026-international-landscape-photographer-of-the-year/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "fujifilm-gfx-180mp-utveckling-2026",
+      "title": "Fujifilm bekräftar utveckling av 180-megapixelkamera i GFX-serien",
+      "category": "Teknik",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "I samband med lanseringen av X-T6 vid Paris X Summit visade Fujifilm en kort teaser som bekräftar att man utvecklar en mellanformatssensor på 180 megapixel för nästa generations GFX-kamera. Varken modellnamn, specifikationer eller lanseringsdatum har offentliggjorts.",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/02/fujifilm-is-developing-a-180-megapixel-gfx-camera/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "nikon-z70-leveransforsening-2026",
+      "title": "Nikon varnar för leveransförseningar av Z70 efter rekordstor efterfrågan",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Nikon Japan meddelar att förbeställningarna av APS-C-flaggskeppet Z70, både som kamerahus och i kit med 16-50mm f/2,8, överstiger den planerade produktionen. Bolaget har ännu inte angett när leveranserna väntas återgå till det normala.",
+      "source": "Nikon Rumors",
+      "url": "https://nikonrumors.com/2026/12/10/nikon-japan-nikon-z70-deliveries-may-take-longer-than-expected-due-to-an-overwhelming-number-of-orders.aspx/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "petapixel-awards-2026-sony-a7r-vi",
+      "title": "Sony Alpha 7R VI koras till PetaPixels Camera of the Year 2026",
+      "category": "Pris",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "I den sjätte upplagan av PetaPixel Awards, avgjord genom redaktionens rangordnade röstning utan tillverkarbidrag, vann Sony a7R VI årets kamerapris medan Sony FX5 tog hem den nya kategorin Video Camera of the Year. Sony utsågs även till årets kamerabolag.",
+      "source": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/09/the-petapixel-awards-the-best-of-photo-and-video-gear-of-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
+    },
+    {
+      "id": "dpreview-awards-2026-sigma-50-120mm",
+      "title": "Ett objektiv för 799 dollar vinner DPReviews Product of the Year för första gången",
+      "category": "Pris",
+      "date": "2026-12-07",
+      "location": "",
+      "summary": "Sigmas APS-C-telezoom 50-120mm F2,8 DC OS blir den första linsen någonsin att vinna DPReviews övergripande pris för årets produkt, efter att ha tagit hem priset för bästa zoomobjektiv. Sony a7 V och OM System Pen fick hedersomnämnanden i huvudkategorin.",
+      "source": "DPReview",
+      "url": "https://www.dpreview.com/articles/dpreview-awards-2026/",
+      "added_on": "2026-12-20",
+      "collected_week": "2026-W51"
     }
   ]
 }

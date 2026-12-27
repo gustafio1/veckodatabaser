@@ -2,8 +2,8 @@
   "topic": "Ekonomi & börs",
   "description": "Forskning om börs, makroekonomi, räntor och hushållens ekonomi. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 155,
+  "last_updated": "2026-12-27",
+  "item_count": 161,
   "items": [
     {
       "id": "skuldkvot-mot-aktievardering-debt-equity-spread-2026",
@@ -1864,6 +1864,78 @@
       "url": "https://www.borskollen.se/podcasts/makropodd/hushallens-ekonomi-hur-tufft-blir-2027",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "omxs30-stark-infor-julhelgen-2026",
+      "title": "Stockholmsbörsen stärktes inför julhelgen – OMXS30 upp mot nya nivåer",
+      "category": "Börs",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "OMXS30 stängde på drygt 3 365 punkter den 23 december, en uppgång på knappt 1,4 procent på dagen och omkring 2,5 procent över de tre senaste handelsdagarna. Börsen gick därmed in i julhelgen i gott skick efter en skakigare inledning på december.",
+      "source": "Nasdaq / Investing.com (indexdata)",
+      "url": "https://www.investing.com/indices/omx-stockholm-30-historical-data",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "riksbanken-protokoll-rantebana-december-2026",
+      "title": "Riksbankens protokoll: Thedéen räknar med räntehöjning under 2027",
+      "category": "Makro",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Riksbankens protokoll från decembermötet visar att riksbankschef Erik Thedéen väntar sig en höjning till 2,25 procent någon gång under 2027, medan vice riksbankschef Aino Bunge bedömer minst en höjning som trolig om konjunkturen håller i sig. Räntebanan pekar mot ett snitt på cirka 2,2 procent för 2027.",
+      "source": "Finanstid",
+      "url": "https://finanstid.se/riksbanken-protokoll-december-2026-bolan",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "elpriser-vinter-2026-2027-prognoser",
+      "title": "Höga elpriser väntas i söder i vinter – stora skillnader mellan elområden",
+      "category": "Hushållsekonomi",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Prognoser för vintern 2026/2027 pekar mot fortsatt höga elpriser i södra Sverige (SE3, SE4) på grund av vattenbrist i Norge och höga europeiska gaspriser, medan norra Sverige (SE1, SE2) ligger klart lägre. Analytiker är oense om hur mycket priserna stiger och om toppen redan passerats i december.",
+      "source": "Tibber",
+      "url": "https://tibber.com/se/magazine/power-hacks/elpriser-host-vinter",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "julhandel-rekord-104-miljarder-kronor-2026",
+      "title": "Julhandeln 2026 väntas slå rekord – 104,5 miljarder kronor i december",
+      "category": "Hushållsekonomi",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Handelsforskningsinstitutet HUI räknar med att decemberhandeln i år landar på cirka 104,5 miljarder kronor, vilket motsvarar ungefär 20 900 kronor per hushåll. Lägre matmoms, låg inflation och stigande reallöner lyfts fram som förklaringar till den starka köpkraften.",
+      "source": "SVT Nyheter",
+      "url": "https://www.svt.se/nyheter/ekonomi/nya-rekord-vantas-for-arets-julhandel",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "ai-bubbla-kreditoro-openai-december-2026",
+      "title": "Ny kreditoro kring AI-bolagens finansiering sätter press på börsen",
+      "category": "Börs",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "Flera analytiker pekar i december på växande stress i AI-sektorns finansiering, bland annat uppgifter om att långivare till stora AI-bolag vill ha snabbare återbetalning än normalt. Bedömningar om hur allvarlig risken är går dock isär – vissa varnar för kraftiga börsfall, andra menar att värderingarna fortfarande är rimliga jämfört med it-bubblan.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/12/14/fears-of-an-ai-bubble-have-waned-but-not-gone-away-as-2027-nears",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "maklarstatistik-bostadsrattspriser-riket-december-2026",
+      "title": "Bostadsrättspriserna i riket upp 6 procent på ett år",
+      "category": "Hushållsekonomi",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Svensk Mäklarstatistiks senaste uppdatering visar att kvadratmeterpriset för bostadsrätter i hela landet låg på drygt 48 700 kronor, en uppgång på 6 procent på tolv månader och 4,3 procent på tre månader. Villapriserna låg i stort sett still under samma period.",
+      "source": "Svensk Mäklarstatistik",
+      "url": "https://www.maklarstatistik.se/omrade/riket/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

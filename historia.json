@@ -2,8 +2,8 @@
   "topic": "Historia",
   "description": "Historisk forskning, arkeologiska fynd, svensk historia, böcker och jubileer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 147,
+  "last_updated": "2026-12-27",
+  "item_count": 152,
   "items": [
     {
       "id": "herlaugshaugen-skeppsgrav-2026",
@@ -1768,6 +1768,66 @@
       "url": "https://www.history.com/articles/archaeology-discoveries-2026",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "sahure-pyramid-gravkammare-abusir-2026",
+      "title": "Faraon Sahures ursprungliga gravkammare funnen i pyramiden i Abusir",
+      "category": "Fynd",
+      "date": "2026-12-14",
+      "location": "Abusir, Egypten",
+      "summary": "Ett tysk-egyptiskt team under Mohamed Ismail Khaled har nått ett rum bortom det som sedan 1837 ansetts vara Sahures gravkammare och funnit resterna av faraonens basaltsarkofag. Fyndet rättar en nästan 190 år gammal felaktig tolkning av pyramidens inre.",
+      "source": "Archaeology Magazine",
+      "url": "https://archaeology.org/news/2026/12/14/old-kingdom-pharaohs-tomb-explored-in-abusir/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "jerusalem-vattenkanal-forsta-tempel-2026",
+      "title": "2 800 år gammal kunglig vattenkanal löser gammal gåta i Jerusalem",
+      "category": "Fynd",
+      "date": "2026-12-17",
+      "location": "Jerusalem",
+      "summary": "Israels antikvitetsmyndighet har frilagt 156 meter av en regnvattenkanal från förstatempelperioden vid Davids stad, troligen kopplad till en damm söderut. Fyndet bekräftar en identifiering som brittiske upptäckaren Charles Warren gjorde redan 1867.",
+      "source": "The Times of Israel",
+      "url": "https://www.timesofisrael.com/ancient-water-channel-shows-advanced-urban-planning-in-jerusalem-2800-years-ago/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "susya-menoralodd-synagoga-2026",
+      "title": "Menoraprytt blylod hittat vid antik synagoga i Susya inför Chanukka",
+      "category": "Fynd",
+      "date": "2026-12-07",
+      "location": "Södra Hebronbergen",
+      "summary": "Skolelever som deltog i en arkeologisk utgrävning hittade ett cirka 1 700 år gammalt blylod stämplat med en menorasymbol nära den antika synagogan i Susya. En numismatiker menar att loddets vikt följer periodens måttstandard.",
+      "source": "JNS",
+      "url": "https://www.jns.org/news/israel-news/1-700-year-old-weight-with-menorah-symbol-found-on-eve-of-chanukah",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "jordandalen-hasmoneiskt-mynt-2026",
+      "title": "Hasmoneiskt mynt från kung Alexander Jannaios hittat i Jordandalen",
+      "category": "Fynd",
+      "date": "2026-12-04",
+      "location": "Jordandalen, Västbanken",
+      "summary": "Ett mynt präglat under den judiske kungen Alexander Jannaios, som regerade omkring 103–76 f.Kr., har hittats vid Rogem al-Tsiyah i Nahal Tirzah. Myntets motiv återfinns även på dagens israeliska tvåshekelmynt.",
+      "source": "Live Science",
+      "url": "https://www.livescience.com/archaeology/2-100-year-old-coin-hoard-dating-to-dynasty-of-jewish-kings-discovered-in-jordan-valley",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "grekland-arkeologiska-fynd-2026-oversikt",
+      "title": "Grekland sammanfattar årets tio största arkeologiska fynd",
+      "category": "Översikt",
+      "date": "2026-12-19",
+      "location": "Grekland",
+      "summary": "Greek Reporter listar 2026 års mest betydelsefulla grekiska fynd, bland annat bosättningen Arsinoe vid Angelokastro och en mykensk grav nära Psachna på Euboia, som båda kastar nytt ljus över antikens och bronsålderns Grekland.",
+      "source": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/19/archaeological-discoveries-greece-2026-2/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

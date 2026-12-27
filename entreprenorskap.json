@@ -2,8 +2,8 @@
   "topic": "Entreprenörskap",
   "description": "Forskning om startups, finansiering, grundare och innovation. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 151,
+  "last_updated": "2026-12-27",
+  "item_count": 156,
   "items": [
     {
       "id": "grundaregenskaper-startupframgang-2026",
@@ -1816,6 +1816,66 @@
       "url": "https://startupgenome.com/report/the-global-startup-ecosystem-report-2026/state-of-the-global-startup-economy",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "exa-serie-d-500miljoner-7miljarder-2026",
+      "title": "AI-sökbolaget Exa tredubblar värderingen till 7 miljarder dollar på sju månader",
+      "category": "Finansiering",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Exa, som bygger sökinfrastruktur för AI-agenter, tog in 500 miljoner dollar i en Series D ledd av Menlo Ventures, vilket värderar bolaget till 7 miljarder dollar. Det är tre gånger så högt som värderingen för sju månader sedan, ett tecken på hur snabbt kapital nu strömmar till AI-sökbolag.",
+      "source": "VentureBurn",
+      "url": "https://ventureburn.com/exa-raises-500-million-series-d-ai-agent-search/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "ramp-3miljarder-78miljarder-vardering-2026",
+      "title": "Fintechbolaget Ramp tar in 3 miljarder dollar och dubblar värderingen till 78 miljarder",
+      "category": "Finansiering",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Finansplattformen Ramp reste 3 miljarder dollar i en runda ledd av Coatue, vilket nästan dubblerade värderingen till 78 miljarder dollar på bara sex månader. Bolaget uppger att kapitalet ska gå till att bygga ut AI-verktyg i sin ekonomiplattform och väntas nå 2,5 miljarder dollar i årsintäkter vid årsskiftet.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "biq-materials-sadd-156miljoner-kronor-2026",
+      "title": "Svenska BIQ Materials tar in 15,6 miljoner kronor i såddrunda",
+      "category": "Finansiering",
+      "date": "2026-12-11",
+      "location": "Sverige",
+      "summary": "Materialteknikbolaget BIQ Materials, verksamt inom bioteknik och cleantech, säkrade en tidig såddrunda på 15,6 miljoner kronor med svenska investerare. Rundan är ytterligare ett exempel på fortsatt, om än försiktigt, investerarintresse för svenska deep tech- och materialbolag mot slutet av 2026.",
+      "source": "Nordic9",
+      "url": "https://nordic9.com/news/biq-materials-raised-a-sek-156m-early-stage-s/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "techstars-grundare-mentorer-konsdiversitet-investerare-2026",
+      "title": "Könsdiversitet lockar bara investerare när grundare och mentorer matchar varandra",
+      "category": "Forskning",
+      "date": "2026-03-23",
+      "location": "",
+      "summary": "En studie av Dana Kanze och Alessandro Piazza, publicerad i Organization Science och byggd på 984 Techstars-team, visar att könsblandade grundarteam inte i sig engagerar fler investerare. Fördelen uppstår först när grundarteamets könsdiversitet matchar mentorteamets - är det en obalans på endera sidan försvinner investerareffekten.",
+      "source": "Rice University",
+      "url": "https://news.rice.edu/news/2026/does-gender-diversity-attract-investors-new-study-says-it-depends",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "riskkapitalister-konsfordomar-enkat-2026",
+      "title": "Var tredje riskkapitalist vid tidig fas visar könsfördomar i anonym enkät",
+      "category": "Forskning",
+      "date": "2026-04-29",
+      "location": "",
+      "summary": "En enkätstudie bland 361 internationella riskkapitalister, publicerad i tidskriften Venture Capital, använde en teknik för känsliga frågor som skyddar anonymiteten och fann att fördomar mot kvinnliga grundare är vanligast bland investerare i tidiga skeden. Samtidigt visar forskarna att könsblandade grundarteam ofta ger högre avkastning i förhållande till insatt kapital, trots att de får mindre finansiering.",
+      "source": "IMD",
+      "url": "https://www.imd.org/ibyimd/innovation/the-cost-of-venture-capitalisms-inherent-gender-and-other-biases/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

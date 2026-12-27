@@ -2,8 +2,8 @@
   "topic": "Mindfulness",
   "description": "Forskning om meditation, metoder, appar, retreater och mindfulness i vardagen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 134,
+  "last_updated": "2026-12-27",
+  "item_count": 139,
   "items": [
     {
       "id": "sju-dagars-meditation-forandrar-hjarnan-2026",
@@ -1612,6 +1612,66 @@
       "url": "https://www.mountsinai.org/about/newsroom/2025/new-research-reveals-that-meditation-induces-changes-in-deep-brain-areas-associated-with-memory-and-emotional-regulation",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "medito-app-laga-engagemang-akut-stress-2026",
+      "title": "Gratisappen Medito används mest vid akut stress – kronisk stress gör det svårare att hålla igång",
+      "category": "App",
+      "date": "2026-06-01",
+      "location": "",
+      "summary": "En longitudinell studie av den kostnadsfria meditationsappen Medito visar att användandet generellt är lågt, att akut stress ofta utlöser användning medan kronisk stress snarare stör den.",
+      "source": "JMIR mHealth and uHealth",
+      "url": "https://mhealth.jmir.org/2026/1/e79366",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "mindfulnessapp-anhorigvardare-demens-2026",
+      "title": "Skräddarsydd mindfulnessapp minskade stress hos anhörigvårdare redan efter några veckor",
+      "category": "App",
+      "date": "2026-07-01",
+      "location": "",
+      "summary": "En analys av en tolv veckor lång studie visar att anhörigvårdare till personer med demens fick mätbart minskad stress och ökad mindfulness redan tre till fyra veckor in i ett skräddarsytt appbaserat program.",
+      "source": "JMIR Aging",
+      "url": "https://www.eurekalert.org/news-releases/1137155",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "healthy-minds-program-jamfors-traditionell-app-2026",
+      "title": "Healthy Minds Program ger liknande effekt som traditionell mindfulnessträning i app",
+      "category": "App",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "En randomiserad studie visar att appen Healthy Minds Program gav ungefär samma nytta som traditionell appbaserad mindfulnessträning, utan tydliga extra fördelar för engagemang eller kortsiktig effekt.",
+      "source": "JMIR Mental Health",
+      "url": "https://mental.jmir.org/2026/1/e98056",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "headspace-somn-rct-kalifornien-2026",
+      "title": "Headspace-appen gav bättre sömnkvalitet men inte bättre sömneffektivitet i ny studie",
+      "category": "App",
+      "date": "2026-02-04",
+      "location": "",
+      "summary": "En randomiserad kontrollerad studie av 135 universitetsanställda i Kalifornien visar att Headspace-appen förbättrade upplevd sömnkvalitet, trötthet och sömnlängd, men inte sömneffektiviteten.",
+      "source": "Journal of Medical Internet Research",
+      "url": "https://www.jmir.org/2026/1/e56287",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "mindfulnessens-komponenter-kritisk-oversikt-2026",
+      "title": "Vilken del av mindfulnessträningen gör egentligen nytta? Ny översikt ifrågasätter själva meditationen",
+      "category": "Forskning",
+      "date": "2026-01-01",
+      "location": "",
+      "summary": "En kritisk översiktsartikel argumenterar för att andra delar av mindfulnessprogram, som psykoedukation och informell övning i vardagen, kan vara minst lika viktiga som den formella meditationen i sig.",
+      "source": "Healthcare (MDPI)",
+      "url": "https://www.mdpi.com/2227-9032/14/2/196",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

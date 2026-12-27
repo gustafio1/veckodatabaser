@@ -2,8 +2,8 @@
   "topic": "Relationer",
   "description": "Forskning om kärlek, familj, dejting och social gemenskap. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 138,
+  "last_updated": "2026-12-27",
+  "item_count": 143,
   "items": [
     {
       "id": "oarlighet-parforhallanden-forskning-2026",
@@ -1660,6 +1660,66 @@
       "url": "https://www.psypost.org/having-a-waifu-or-husbando-is-not-just-for-single-people-study-of-1605-anime-fans-suggests/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "kanna-sig-forstadd-paverkar-engagemang-mer-2026",
+      "title": "Att känna sig förstådd av sin partner spår engagemang bättre än allmän lycka",
+      "category": "Kärlek",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "En studie av 305 universitetsstudenter i kärleksrelationer visar att upplevelsen av att bli förstådd av sin partner förutsäger relationsengagemang bättre än generell relationslycka, särskilt i nyare relationer.",
+      "source": "PsyPost / Psychological Reports",
+      "url": "https://www.psypost.org/feeling-understood-drives-romantic-commitment-more-than-general-happiness/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "dejting-eniga-positiva-drag-oense-dealbreakers-2026",
+      "title": "Dejtare är överens om vad som är attraktivt – men oense om dealbreakers",
+      "category": "Dejting",
+      "date": "2026-12-03",
+      "location": "",
+      "summary": "En studie i European Journal of Social Psychology visar att människor i hög grad håller med varandra om vilka egenskaper som är tilltalande hos en partner, men är betydligt mer oense om vad som räknas som en dealbreaker.",
+      "source": "GCN / European Journal of Social Psychology",
+      "url": "https://gcn.com/study-finds-daters-agree-good-traits/23724/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "matchgroup-singlar-tror-pa-evig-karlek-2026",
+      "title": "Fler singlar tror att romantisk kärlek kan hålla för evigt",
+      "category": "Samhälle",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Match Groups årliga Singles in America-undersökning visar att 76 procent av amerikanska singlar tror att romantisk kärlek kan vara för evigt, en ökning jämfört med året innan.",
+      "source": "Match Group / Singles in America",
+      "url": "https://www.datingnews.com/industry-trends/match-study-finds-76-percent-of-u-s-singles-believe-love-can-last-forever/amp/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "dating-situationships-arsenkat-2026",
+      "title": "Var femte dejtare beskriver sitt kärleksliv under året som en \"situationship\"",
+      "category": "Dejting",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Dating.coms årsenkät för 2026 visar att 19 procent av de tillfrågade beskriver sin dejtingupplevelse under året som en situationship – det vanligaste svaret i undersökningen.",
+      "source": "Dating.com",
+      "url": "https://www.datingnews.com/daters-pulse/2027-dating-outlook-survey/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "forneka-skuld-battre-aktenskap-fsu-2026",
+      "title": "Att inte alltid ta på sig skulden kan göra äktenskapet friskare",
+      "category": "Familj",
+      "date": "2026-12-19",
+      "location": "",
+      "summary": "En studie från Florida State University kopplar en makes tendens att inte alltid ta på sig ansvaret för konflikter till bättre äktenskaplig kvalitet, särskilt när maken samtidigt visar hög relationsmedvetenhet.",
+      "source": "PsyPost / Florida State University",
+      "url": "https://www.psypost.org/defending-yourself-against-false-blame-is-linked-to-healthier-marriages/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

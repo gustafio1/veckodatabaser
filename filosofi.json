@@ -2,8 +2,8 @@
   "topic": "Filosofi",
   "description": "Nya filosofiböcker, debatt, forskning, evenemang och klassiker i nytt ljus. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 145,
+  "last_updated": "2026-12-27",
+  "item_count": 149,
   "items": [
     {
       "id": "routledge-basta-filosofibockerna-2026",
@@ -1744,6 +1744,54 @@
       "url": "https://www.cambridge.org/gb/node/10716",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "philosophy-now-africana-philosophy-recension-2026",
+      "title": "Recension: \"Africana Philosophy\" av Adamson och Jeffers",
+      "category": "Bok",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "I Philosophy Now nummer 177 recenserar Chad Trainer Peter Adamsons och Chike Jeffers sjunde volym i serien om filosofins historia, som behandlar filosofi hos folk spridda genom slavhandeln och dess relation till begreppet \"afrikansk filosofi\".",
+      "source": "Philosophy Now",
+      "url": "https://philosophynow.org/issues/177/Africana_Philosophy_by_Peter_Adamson_and_Chike_Jeffers",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "philosophy-now-gary-cox-reality-of-others-recension-2026",
+      "title": "Recension: Gary Cox ifrågasätter Sartres \"helvetet är andra människor\"",
+      "category": "Bok",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "I Philosophy Now nummer 177 tar Doug Phillips ställning för Sartre mot Gary Cox bok \"The Reality of Others: Is Hell Other People?\" och menar att bokens egentliga värde ligger i skildringen av våra förvecklingar med andra snarare än i avvisandet av Sartres tes.",
+      "source": "Philosophy Now",
+      "url": "https://philosophynow.org/issues/177/The_Reality_of_Others_Is_Hell_Other_People_by_Gary_Cox",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "matthew-stewart-everything-you-need-to-know-2026",
+      "title": "Ny bok ger en lättillgänglig genomgång av filosofins historia",
+      "category": "Bok",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Matthew Stewarts \"Everything You Need to Know\" beskrivs av Kirkus Reviews som en tillgänglig och avslappnad snabbkurs genom filosofins historia för en bredare läsekrets.",
+      "source": "Kirkus Reviews",
+      "url": "https://www.kirkusreviews.com/book-reviews/matthew-stewart/everything-you-need-to-know/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "nigel-warburton-basta-filosofibockerna-2026",
+      "title": "Nigel Warburton listar årets bästa filosofiböcker 2026",
+      "category": "Bok",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "I en uppdaterad lista hos Five Books lyfter filosofen och podcastaren Nigel Warburton fram sina favoriter bland årets filosofiböcker, bland annat Susan Neimans \"Call It Evil\" som han kallar en verkligt intressant och kontroversiell bok.",
+      "source": "Five Books",
+      "url": "https://fivebooks.com/best-books/the-best-philosophy-books-of-2026-nigel-warburton/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

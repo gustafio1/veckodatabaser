@@ -2,8 +2,8 @@
   "topic": "Katolska kyrkans sociala lära",
   "description": "Den katolska kyrkans sociala lära – principerna och temana som vägleder ett rättvist samhälle. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 193,
+  "last_updated": "2026-12-27",
+  "item_count": 197,
   "items": [
     {
       "id": "liv-och-vardighet",
@@ -2320,6 +2320,54 @@
       "url": "https://www.vaticannews.va/en/pope/news/2026-11/pope-integral-human-development-inseparable-from-evangelization.html",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "varldsdagen-for-fred-2027-budskap-publicerat-2026",
+      "title": "Leo XIV:s fredsbudskap 2027 publicerat: \"Avväpna tekniken, tjäna freden\"",
+      "category": "Dokument",
+      "date": "2026-12-16",
+      "location": "Vatikanstaten",
+      "summary": "Hela budskapet inför den 60:e Världsdagen för fred offentliggjordes med temat att politiken måste axla ett förebyggande ansvar för att avväpna ny teknik, särskilt risken att överlåta militära beslut till artificiell intelligens.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-12/world-peace-day-pope-message-cooperation-domination-logic-press.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-fangvardspastoral-motu-proprio-2026",
+      "title": "Leo XIV omorganiserar kyrkans fångvårdspastoral",
+      "category": "Dokument",
+      "date": "2026-11-25",
+      "location": "Vatikanstaten",
+      "summary": "Genom motu propriot \"In carcere eram, et venistis ad me\" upplöste påven den tidigare internationella kommissionen för fångvårdspastoral och inrättade en ny tjänst under Dicasteriet för integral mänsklig utveckling, som ett uttryck för sociallärans syn på alla människors okränkbara värdighet.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/vatican-city/news/2026-11/pope-leo-xiv-motu-proprio-prison-ministry-coordination-service.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-ekonomin-manniskans-tjanst-naringsliv-2026",
+      "title": "Ekonomin måste tjäna människan, säger Leo XIV till närings- och fackliga ledare",
+      "category": "Princip",
+      "date": "2026-11-10",
+      "location": "Vatikanstaten",
+      "summary": "I ett tal till företrädare för näringsliv och fackföreningar upprepade påven ett av sociallärans grundteman: att ekonomin ska stå i den enskilda människans tjänst, inte tvärtom.",
+      "source": "Catholic Culture",
+      "url": "https://www.catholicculture.org/news/headlines/index.cfm?storyid=71219",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-juldag-ai-manniskovardighet-ekonomi-2026",
+      "title": "Leo XIV:s julbudskap lyfter AI:s utmaningar för människovärdet",
+      "category": "Nyhet",
+      "date": "2026-12-25",
+      "location": "Vatikanstaten",
+      "summary": "I sin juldagspredikan varnade påven för att låta ekonomiska intressen gå före människans värdighet och pekade särskilt på den brådskande frågan om artificiell intelligens, i linje med encyklikan Magnifica Humanitas.",
+      "source": "AP / NY1",
+      "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/25/pope-leo-xiv-highlights-challenges-of-ai-in-christmas-appeal-for-human-dignity",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

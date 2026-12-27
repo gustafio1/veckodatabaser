@@ -2,8 +2,8 @@
   "topic": "Kyrkohistoria",
   "description": "Kyrkohistorisk forskning, jubileer, kristen arkeologi, böcker och kulturarv. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 138,
+  "last_updated": "2026-12-27",
+  "item_count": 143,
   "items": [
     {
       "id": "iznik-nicaeakyrkans-lamningar-utgravda-2026",
@@ -1660,6 +1660,66 @@
       "url": "https://sv.wikipedia.org/wiki/Westfaliska_freden",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "uppenbarelseboken-papyrus-98-omdatering-2026",
+      "title": "Ovanligt tidig avskrift av Uppenbarelseboken omdaterad",
+      "category": "Fynd",
+      "date": "2026-12-18",
+      "location": "Egypten",
+      "summary": "Manuskriptforskaren Lincoln Blumell har omdaterat ett fragment av Papyrus 98, det äldsta kända handskriften av Uppenbarelseboken, till mitten eller andra hälften av 100-talet, med hjälp av en daterbar egendomshandling på fragmentets baksida.",
+      "source": "National Geographic",
+      "url": "https://www.nationalgeographic.com/newsletters/article/biblical-archaeology-discoveries-2026-stones-bones",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "cisterna-di-latina-kyrka-paulus-resa-2026",
+      "title": "1500 år gammal kyrka kopplad till Paulus resa till Rom funnen i Italien",
+      "category": "Fynd",
+      "date": "2026-12-16",
+      "location": "Cisterna di Latina, Italien",
+      "summary": "Utgrävningar vid Cisterna di Latina har lagt fram resterna av en tidigkristen kyrka som forskare kopplar till traditionen om aposteln Paulus resa till Rom. Kyrkan övergavs troligen under 600-talet i samband med langobardiska härjningar.",
+      "source": "OrthoChristian",
+      "url": "https://orthochristian.com/182226.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bysantinsk-kyrkomosaik-syrien-krigsrester-2026",
+      "title": "Bysantinsk kyrkomosaik grävs fram ur krigets spillror i Syrien",
+      "category": "Fynd",
+      "date": "2026-12-25",
+      "location": "al-Ghassaniyah, Syrien",
+      "summary": "Vid röjning av ett byggnadsras i byn al-Ghassaniyah i Idlibprovinsen hittades ett geometriskt mosaikgolv som tros ha tillhört en äldre kyrka. Fyndet gjordes samtidigt som byns kristna invånare långsamt återvänder efter inbördeskriget.",
+      "source": "Greek Reporter",
+      "url": "https://greekreporter.com/2026/12/25/byzantine-church-mosaic-emerges-war-debris-syria/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "pilgrimsmarke-maria-finland-fornvannen-2026",
+      "title": "Medeltida pilgrimsmärke med Mariamotiv publicerat i Fornvännen",
+      "category": "Fynd",
+      "date": "2026-06-05",
+      "location": "Masku, Finland",
+      "summary": "I Fornvännen 2026:2 beskrivs ett litet medeltida pilgrimsmärke föreställande jungfru Maria, funnet i sydvästra Finland och knutet till regionens kontakter med det livländska området vid Östersjön under medeltiden.",
+      "source": "Fornvännen",
+      "url": "https://publicera.kb.se/fornvannen/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "konciliet-i-konstantinopel-381-trosbekannelsen",
+      "title": "Konciliet i Konstantinopel 381 fullbordade den nicensk-konstantinopolitanska trosbekännelsen",
+      "category": "Princip",
+      "date": "2026-12-27",
+      "location": "Konstantinopel",
+      "summary": "Det första konciliet i Konstantinopel 381 bekräftade och utvidgade Nicaeas trosbekännelse från 325, bland annat med läran om den helige Ande, och gav kristenheten den trosbekännelse som alltjämt reciteras i de flesta kyrkors gudstjänster.",
+      "source": "Kyrkohistoriskt översiktsmaterial",
+      "url": "https://sv.wikipedia.org/wiki/Konstantinopel_I",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

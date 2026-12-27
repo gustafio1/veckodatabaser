@@ -2,8 +2,8 @@
   "topic": "Religion – Nyheter",
   "description": "Religiösa nyheter från Vatikanen, kyrkor och trossamfund världen över. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 216,
+  "last_updated": "2026-12-27",
+  "item_count": 221,
   "items": [
     {
       "id": "leo-xiv-tyska-studenter-2026",
@@ -2596,6 +2596,66 @@
       "url": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-3-2026/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "leo-xiv-julnatt-predikan-2026",
+      "title": "Leo XIV: julens budskap påminner oss om att vi inte längre är ensamma",
+      "category": "Nyhet",
+      "date": "2026-12-24",
+      "location": "Vatikanstaten",
+      "summary": "Vid midnattsmässan i Peterskyrkan uppmanade påven de kristna att möta Jesusbarnet och tjäna honom i den delade mänskligheten. Omkring 6000 personer deltog i firandet.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-christs-birth-answers-longing-of-every-age-christmas-mass.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-juldag-ai-maktlogik-2026",
+      "title": "Leo XIV varnar för AI och maktens logik i juldagspredikan",
+      "category": "Nyhet",
+      "date": "2026-12-25",
+      "location": "Vatikanstaten",
+      "summary": "I sin juldagspredikan sade påven att Kristus föddes fri från varje logik av makt och nyttotänkande, och ägnade en del av predikan åt utmaningarna som artificiell intelligens innebär för mänsklig värdighet.",
+      "source": "EWTN News",
+      "url": "https://www.ewtnnews.com/vatican/pope-leo-xiv-at-christmas-christ-is-free-from-every-logic-of-power",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-sju-nya-kardinaler-2026",
+      "title": "Leo XIV utser sina första sju kardinaler",
+      "category": "Nyhet",
+      "date": "2026-12-13",
+      "location": "Vatikanstaten",
+      "summary": "Påven tillkännagav att han vid en konsistorium den 22–25 februari 2027 kommer att utse sju nya kardinaler, bland andra ärkebiskoparna av New York, Paris och Addis Abeba. Det blir hans pontifikats tredje konsistorium.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-leo-xiv-announces-7-new-cardinals.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "leo-xiv-kroatien-slovenien-resa-2027",
+      "title": "Leo XIV ska besöka Kroatien och Slovenien i maj 2027",
+      "category": "Nyhet",
+      "date": "2026-12-07",
+      "location": "Kroatien och Slovenien",
+      "summary": "Vatikanen meddelade att påven reser till Kroatien 15–16 maj och vidare till Slovenien 16–17 maj 2027, hans första bekräftade utlandsresa för året. Det blir första påvebesöket i Kroatien sedan Benedikt XVI 2011.",
+      "source": "Vatican News",
+      "url": "https://www.vaticannews.va/en/pope/news/2026-12/pope-to-visit-croatia-and-slovenia-in-may-2027.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "kardinal-ouellet-friad-overgrepp-intervju-2026",
+      "title": "Kardinal Ouellet om de falska övergreppsanklagelserna: 'förnedrande'",
+      "category": "Nyhet",
+      "date": "2026-12-05",
+      "location": "Kanada",
+      "summary": "I en intervju med EWTN berättade kardinal Marc Ouellet om hur det kändes att falskt anklagas för sexuella övergrepp, efter att en domstol friat honom och tilldömt honom skadestånd som han skänkte till organisationer som arbetar mot övergrepp på urfolk.",
+      "source": "EWTN News",
+      "url": "https://www.ewtnnews.com/world/americas/falsely-accused-of-sexual-abuse-cardinal-ouellet-says-experience-was-humiliating",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

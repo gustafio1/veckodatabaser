@@ -69,8 +69,8 @@ const DB = /*__DATA__*/{
   "topic": "Programmering",
   "description": "Nyheter för utvecklare: språk, ramverk, verktyg, AI-kodning och öppen källkod. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 165,
+  "last_updated": "2026-12-27",
+  "item_count": 172,
   "items": [
     {
       "id": "typescript-7-nativ-kompilator-2026",
@@ -2051,6 +2051,90 @@ const DB = /*__DATA__*/{
       "url": "https://siliconangle.com/2026/12/10/most-new-open-source-framework-flaws-also-hit-versions-with-no-fix-coming-herodevs-finds/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "ruby-4-1-zjit-produktionsklar-2026-12",
+      "title": "Ruby 4.1 gör JIT-kompilatorn ZJIT produktionsklar",
+      "category": "Release",
+      "date": "2026-12-25",
+      "location": "",
+      "summary": "Ruby 4.1 förklarar den nya JIT-kompilatorn ZJIT produktionsklar och sänker samtidigt minnesanvändningen jämfört med Ruby 4.0. Släppet breddar också stödet för postkvantkryptografi i standardbiblioteket och förbättrar skräpsamling per ractor.",
+      "source": "Phoronix",
+      "url": "https://phoronix.com/news/Ruby-4.1-Released",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "github-copilot-decision-models-forhandsvisning-2026-12",
+      "title": "GitHub Copilot lanserar \"decision models\" i offentlig förhandsvisning",
+      "category": "AI-kodning",
+      "date": "2026-12-12",
+      "location": "",
+      "summary": "GitHub inför en ny typ av modeller i Copilot SDK och samtliga Copilot-klienter som besvarar strukturerade ja/nej-, flervals- och poängfrågor med sannolikheter i en enda anropsomgång. Tanken är att utvecklare som bygger agentiska flöden ska slippa lägga en hel chattrunda på enkla beslut.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/github-copilot-adds-decision-models-in-public-preview-0ecde84f",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "github-copilot-gpt-ada-privat-forhandsvisning-2026-12",
+      "title": "GitHub öppnar privat förhandsvisning av GPT-Ada i Copilot",
+      "category": "AI-kodning",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "GitHub släpper OpenAIs GPT-Ada i en begränsad privat förhandsvisning för utvalda Copilot Business- och Enterprise-kunder. Modellen riktas mot komplexa, långvariga kodningsjobb som stora refaktoreringar, migreringar och svår felsökning.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/github-copilot-opens-gpt-ada-private-preview-to-select-custo-a4795b5f",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "pytorch-2-16-mooncake-tls-metal-2026-12",
+      "title": "PyTorch 2.16 lägger till Mooncake-transport och TLS-stöd",
+      "category": "Verktyg",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "PyTorch 2.16 bygger på över 3 200 commits från runt 600 bidragsgivare och introducerar en ny Mooncake-transportbackend samt frivillig TLS-kryptering för TCPStore och NCCL över TCP. Versionen innehåller även förbättringar för FSDP2 vid träning av blandade expertmodeller och nativa Metal-kärnor för Apple Silicon.",
+      "source": "Let's Data Science",
+      "url": "https://letsdatascience.com/news/pytorch-216-adds-mooncake-transport-tls-options-and-native-m-63523b69",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "nodejs-december-2026-sakerhetsrelease-http2-2026-12",
+      "title": "Node.js täpper till allvarlig HTTP/2-säkerhetslucka",
+      "category": "Säkerhet",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Node.js-projektet släppte samordnade säkerhetsuppdateringar för 26.x-, 24.x- och 22.x-grenarna som åtgärdar flera CVE:er. Allvarligast är en use-after-free-brist i HTTP/2 som en anonym klient kan utlösa med en enda reset-ram mot servrar som använder respondWithFD(), vilket kan krascha processen.",
+      "source": "Node.js-projektet",
+      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "php-8-6-1-sakerhetsrelease-15-brister-2026-12",
+      "title": "PHP täpper till 15 säkerhetsbrister i alla underhållna grenar",
+      "category": "Säkerhet",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "PHP-projektet släppte samtidigt 8.6.1, 8.5.14, 8.4.29, 8.3.38 och 8.2.37 för att åtgärda 15 sårbarheter, varav fem klassas som kritiska. Felen rör bland annat MySQLnd, Apache-modulen, OPcache, SOAP och PHP-FPM, men kräver enligt projektet oftast en ovanlig konfiguration för att kunna utnyttjas.",
+      "source": "Phoronix",
+      "url": "https://phoronix.com/news/PHP-8.6.1-Released",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "kotlin-2-5-0-wasm-stabilt-java-28-2026-12",
+      "title": "Kotlin 2.5.0 gör Kotlin/Wasm stabilt och stödjer Java 28",
+      "category": "Språk",
+      "date": "2026-12-02",
+      "location": "",
+      "summary": "Kotlin 2.5.0 flyttar Kotlin/Wasm från experimentellt till stabilt läge och lägger till stöd för Java 28. Släppet introducerar även Swift-export i betaversion, ett nytt publiceringsformat för Kotlin Multiplatform-bibliotek och ett es2020-mål för Kotlin/JS.",
+      "source": "JetBrains (kotlinlang.org)",
+      "url": "https://kotlinlang.org/docs/whatsnew25.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }/*__END_DATA__*/;

@@ -2,8 +2,8 @@
   "topic": "Rymden",
   "description": "Raketuppskjutningar, rymdsonder, astronomiska upptäckter och rymdindustri. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 164,
+  "last_updated": "2026-12-27",
+  "item_count": 172,
   "items": [
     {
       "id": "ariane-6-amazon-leo-tyngsta-lasten-2026",
@@ -1972,6 +1972,102 @@
       "url": "https://newspaceeconomy.ca/2026/12/17/exoplanets-discovered/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "iss-kylpump-rymdpromenad-julafton-2026-12",
+      "title": "Kylsystemsfel på ISS tvingade fram akut rymdpromenad på julafton",
+      "category": "Rymdstation",
+      "date": "2026-12-24",
+      "location": "",
+      "summary": "Sedan en av rymdstationen ISS två externa kylkretsar oväntat slutade fungera den 21 december genomförde astronauterna Anil Menon och Joshua Kutryk en rymdpromenad på julafton för att förbereda bytet av den trasiga pumpmodulen. Arbetet försvårades av en fastklämd kopplingsdetalj, och NASA planerade fler rymdpromenader för att slutföra reparationen.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "esa-rom-ministermote-bemannad-rymdfard-2026-12",
+      "title": "ESA:s medlemsländer tar första steget mot egen bemannad rymdfärd",
+      "category": "Rymdindustri",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Vid ESA:s ministermöte i Rom i mitten av december enades medlemsländerna om att börja förbereda en oberoende europeisk förmåga att transportera astronauter till och från omloppsbana. Beslutet innebär omfördelade medel för tidigt utvecklingsarbete, medan de stora investeringsbesluten väntas vid nästa ministerrådsmöte 2028.",
+      "source": "ESA",
+      "url": "https://www.esa.int/Newsroom/Press_Releases/Key_outcomes_of_the_347th_ESA_Council_meeting",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "amator-exoplanet-tic229759104b-2026-12",
+      "title": "Amatörastronom upptäckte jordstor exoplanet i TESS-data",
+      "category": "Upptäckt",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Italienaren Federico Velardo identifierade en liten ljusdämpning i data från rymdteleskopet TESS och hittade på så sätt en jordstor exoplanet, TIC 229759104 b, som kretsar runt en röd dvärgstjärna på under 18 timmar. Planeten klassificerades officiellt den 17 december och ligger alldeles för nära sin stjärna för att vara beboelig.",
+      "source": "NotebookCheck",
+      "url": "https://www.notebookcheck.com/Amateurastronom-entdeckt-erdgrossen-Exoplaneten.1486389.0.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "amazon-leo-relativity-terran-r-2026-12",
+      "title": "Amazon Leo tecknar jätteavtal med Relativity Space om 28 raketuppskjutningar",
+      "category": "Rymdindustri",
+      "date": "2026-12-10",
+      "location": "",
+      "summary": "Amazons satellitverksamhet Leo har bokat minst 28 uppskjutningar med Relativity Space ännu oflugna raket Terran R, med option på upp till 70 flygningar totalt. Uppskjutningarna ska hjälpa till att sätta upp Amazons planerade flotta på över 7 000 bredbandssatelliter, med första flygningarna väntade 2028.",
+      "source": "Amazon",
+      "url": "https://aboutamazon.com/news/amazon-leo/amazon-leo-relativity-space-terran-r-launches",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "rocket-lab-loxsat-electron-uppskjutning-2026-12",
+      "title": "Rocket Lab sköt upp testsond för flytande syre åt Nasa",
+      "category": "Uppskjutning",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "Rocket Lab genomförde uppdraget 'LOX'd and Loaded' från Nya Zeeland och satte in sin egen Photon-farkost LOXSAT i en bana 450 kilometer över jorden. Uppdraget, beställt av företaget Eta Space genom ett Nasa-kontrakt, ska testa hantering av flytande syre i rymden efter att ha försenats av dåligt väder.",
+      "source": "Rocket Lab",
+      "url": "https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "metop-sgb1-ariane6-uppskjutning-uppskjuten-2027-2026-12",
+      "title": "Väderfel och tekniskt fel sköt upp uppskjutningen av Metop-SG-B1 till 2027",
+      "category": "Uppskjutning",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "Arianespaces uppskjutning av den europeiska väder- och klimatsatelliten Metop-SG-B1 med en Ariane 6-raket fick avbrytas upprepade gånger i december på grund av ogynnsamma vindar och ett tekniskt fel i markutrustningen. Uppdraget sköts till följd av detta upp till tidigast januari 2027.",
+      "source": "New Space Economy",
+      "url": "https://newspaceeconomy.ca/2026/12/18/arianespace-va272-metop-sgb1-launch-postponed/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "mitsubishi-electric-starlab-investering-2026-12",
+      "title": "Mitsubishi Electric investerar i den kommersiella rymdstationen Starlab",
+      "category": "Rymdindustri",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "Mitsubishi Electric meddelade i slutet av december att man går in som strategisk partner och investerare i den amerikanska rymdstationsjoint venturen Starlab Space, som utvecklas för att efterträda ISS. Bolaget vill delta i framtida fraktflygningar, tankning, inspektion och reparationer för kommersiella rymdstationer.",
+      "source": "Mitsubishi Electric",
+      "url": "https://www.mitsubishielectric.com/en/pr/2026/1223_ds",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "curiosity-rekord-langsta-marsyteuppdraget-2026-12",
+      "title": "Curiosity slog rekordet för längsta pågående uppdrag på Mars yta",
+      "category": "Sond",
+      "date": "2026-12-23",
+      "location": "",
+      "summary": "Nasas rover Curiosity passerade den 23 december sin 5 112:e marsdag i aktiv tjänst och gick därmed om Opportunitys tidigare rekord på 5 111 dagars kommunikation, vilket gör Curiosity till det längst verksamma uppdraget på en annan planets yta. Rekordet firades med en ny självporträttbild sammansatt av bilder tagna tidigare i december.",
+      "source": "NASA",
+      "url": "https://nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

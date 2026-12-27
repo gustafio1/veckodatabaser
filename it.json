@@ -2,8 +2,8 @@
   "topic": "IT – Nya produkter",
   "description": "Nya IT- och teknikprodukter: hårdvara, mjukvara, AI och gaming. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 244,
+  "last_updated": "2026-12-27",
+  "item_count": 252,
   "items": [
     {
       "id": "nvidia-rtx-spark-2026",
@@ -2932,6 +2932,102 @@
       "url": "https://www.noobfeed.com/hardware/next-gen-cpu-gpu-nova-lake-zen-6",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "openai-gpt-6-3-astra-2026-12",
+      "title": "OpenAI lanserar flaggskeppsmodellen GPT-6.3 Astra",
+      "category": "AI-modell",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "OpenAI presenterade GPT-6.3 Astra, en ny toppmodell som vd Sam Altman beskriver som ett steg mot mer generella AI-system efter kritiken mot föregångaren GPT-6.2. Modellen är tillgänglig för utvecklare via OpenAI:s API till oförändrat pris.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/11/openai-launches-new-frontier-model-gpt-6-3-ceo-sam-altman-says-it-is-not/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-gpt-ada-2026-12",
+      "title": "OpenAI släpper säkerhetsmodellen GPT-6.2 Cyber och den inbjudningsbaserade GPT-Ada",
+      "category": "AI-modell",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "OpenAI presenterade två nya modeller samma vecka: GPT-6.2 Cyber med fokus på cybersäkerhet och GPT-Ada, den första modellen i det inbjudningsbaserade programmet Voyager. Släppen tar företagets totala antal modellversioner under året till över 50.",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "google-gemini-live-duplex-1-2026-12",
+      "title": "Google lanserar Gemini Live 1 och Gemini Live Duplex 1 för röstsamtal i realtid",
+      "category": "AI-modell",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Google släppte två nya röst-AI-modeller där Gemini Live Duplex 1 är bolagets första modell som kan lyssna, se och tala samtidigt i ett obrutet samtalsflöde. Live 1 rullas ut i Gemini-appen för mobil, medan Duplex 1 än så länge bara finns för utvecklare via API.",
+      "source": "9to5Google",
+      "url": "https://9to5google.com/2026/12/16/gemini-live-duplex-1/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "meta-muse-ai-agent-indien-2026-12",
+      "title": "Meta lanserar AI-agenten Muse i Indien för shopping och resebokningar",
+      "category": "AI",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Meta rullade ut sin personliga AI-agent Muse till Indiens omkring 500 miljoner WhatsApp-användare, först för iOS med stöd för Android senare. Agenten kan boka resor, handla och skicka mejl åt användaren, och lanseringen kom bara dagar efter att Meta stängde ute konkurrerande AI-agenter från WhatsApp.",
+      "source": "Stock Analysis",
+      "url": "https://stockanalysis.com/news/meta-muse-ai-agent-india-launch/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "cisco-asa-ftd-kritisk-sarbarhet-2026-12",
+      "title": "Cisco varnar för maximalt allvarlig sårbarhet i ASA- och FTD-brandväggar som utnyttjas aktivt",
+      "category": "Säkerhet",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Cisco bekräftade att en sårbarhet med toppbetyget CVSS 10.0 i VPN-webbservern för ASA- och FTD-brandväggar utnyttjas aktivt av angripare för att köra kod med root-behörighet utan autentisering. CISA satte den 19 december som frist för amerikanska myndigheter att åtgärda bristen, och omkring 132 000 exponerade enheter hittades globalt.",
+      "source": "BleepingComputer",
+      "url": "https://bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "apple-siri-ai-anvandningsgrans-ios-27-3-2026-12",
+      "title": "Apple skär kraftigt i gratisanvändarnas dagliga Siri AI-förfrågningar",
+      "category": "Mjukvara",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "I betan av iOS 27.3 sänker Apple den dagliga gränsen för avancerade Siri AI-förfrågningar för användare utan iCloud+ från 320 till bara 20 per dag, en minskning på omkring 94 procent. Högre iCloud+-nivåer får större kvoter, men bara det dyraste 12TB-abonnemanget slår den tidigare gränsen.",
+      "source": "iTechPost",
+      "url": "https://www.itechpost.com/articles/238115/20261221/siri-starts-rationing-its-smartest-features-hassan-taher-thinks-users-deserve-see-numbers.htm",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "samsung-galaxy-s26-defence-edition-2026-12",
+      "title": "Samsung visar stridsanpassad Galaxy S26 Defence Edition för europeiska försvarsmakter",
+      "category": "Hårdvara",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Samsung presenterade en specialversion av Galaxy S26 riktad till europeiska försvarsmakter, med funktioner som nattsynsläge, ett regnläge som blockerar oavsiktliga tryck på skärmen och ett hårdvarubaserat flygplansläge som stänger av all trådlös kommunikation. Telefonen säljs inte i vanlig handel utan erbjuds via ackrediterade försvarsintegratörer.",
+      "source": "TechRadar",
+      "url": "https://techradar.com/phones/samsung-galaxy-phones/samsung-launches-the-combat-ready-galaxy-s26-defence-edition-complete-with-night-vision-goggle-mode-rain-mode-and-more",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "nintendo-switch-2-duskbloods-limited-edition-2026-12",
+      "title": "Nintendo avslöjar Switch 2-specialutgåva baserad på The Duskbloods",
+      "category": "Hårdvara",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Nintendo meddelade en specialdesignad Limited Edition av Switch 2-konsolen med motiv från det kommande actionspelet The Duskbloods, som ges ut den 18 mars 2027. Specialutgåvan riktar sig till samlare och fans inför spelets lansering.",
+      "source": "Nintendo",
+      "url": "https://www.nintendo.co.jp/corporate/release/en/2026/261211.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Vetenskap",
   "description": "Ny forskning inom fysik, medicin, biologi, klimat och nya upptäckter. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 190,
+  "last_updated": "2026-12-27",
+  "item_count": 198,
   "items": [
     {
       "id": "kvantljud-kommunikation-2026",
@@ -2284,6 +2284,102 @@
       "url": "https://carbonbrief.org/sea-level-rise-at-least-one-third-of-land-on-tropical-atolls-to-become-unsafe-by-2100",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "energy-singularity-hh70-plasmarekord-2026-12",
+      "title": "Kinesisk fusionsreaktor slår 23 år gammalt rekord för stabil plasma",
+      "category": "Fysik",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "Shanghaibaserade Energy Singularity höll plasma stabilt i nästan fem och en halv timme i sin tokamak HH70, vilket bolaget beskriver som det längsta sammanhängande plasmaskottet som uppmätts. Resultatet är ännu inte oberoende granskat men ses som ett steg mot kommersiell fusionskraft.",
+      "source": "Singularity Hub",
+      "url": "https://singularityhub.com/2026/12/21/chinese-fusion-startup-breaks-23-year-old-record-for-longest-plasma-run/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "kvasarer-bortslungade-svarta-hal-2026-12",
+      "title": "Studie av 100 000 kvasarer ger belägg för bortslungade supermassiva svarta hål",
+      "category": "Astronomi",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Forskare vid Eötvös Loránd-universitetet analyserade nära 105 000 kvasarer och fann ett statistiskt samband mellan svarta hålens hastighet och hur stoftskymda de verkar, ett mönster som stämmer med teorier om att supermassiva svarta hål ibland slungas ut ur sina galaxkärnor efter sammanslagningar. Resultatet är statistiskt och bekräftar inget enskilt fall, men kan hjälpa forskare uppskatta hur ofta sådana händelser sker.",
+      "source": "Universe Magazine",
+      "url": "https://universemagazine.com/en/supermassive-black-holes-can-sometimes-be-ejected-from-the-centers-of-galaxies/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "ljusknutar-holografi-prl-2026-12",
+      "title": "Fysiker knöt lysande ljus till tredimensionella knutar",
+      "category": "Fysik",
+      "date": "2026-12-01",
+      "location": "",
+      "summary": "Forskare vid Zhejiang Normal University använde hologram och en rumslig ljusmodulator för att forma laserljus till en självlysande treflikad knut, till skillnad från tidigare optiska knutar som varit mörka strukturer. Tekniken användes även för att styra levande jästceller längs en spiralformad ljusbana, vilket pekar mot tillämpningar inom optisk manipulation av partiklar.",
+      "source": "ScienceAlert",
+      "url": "https://www.sciencealert.com/physicists-have-used-holograms-to-tie-glowing-knots-in-light",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "arktis-rapportkort-2026-rekordvarm-2026-12",
+      "title": "Arktis rapportkort 2026: sjätte varmaste året och rekordlåg havsis",
+      "category": "Klimat",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Den årliga amerikanska Arctic Report Card visar att 2026 var det sjätte varmaste året som uppmätts i Arktis och att havsisens maximala utbredning i mars var den lägsta sedan satellitmätningarna inleddes 1979. Grönlands inlandsis tappade massa för trettionde året i rad, samtidigt som extrema skogsbränder fortsatte att drabba kanadensiska och ryska arktiska områden.",
+      "source": "Eos (American Geophysical Union)",
+      "url": "https://eos.org/articles/the-2026-arctic-report-card-shows-regional-contrasts-and-grim-milestones",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "il1-lungcancer-forstadier-mdanderson-2026-12",
+      "title": "Inflammationsväg kan driva lungcancer från förstadium till invasiv sjukdom",
+      "category": "Medicin",
+      "date": "2026-12-10",
+      "location": "",
+      "summary": "Forskare vid MD Anderson och Mount Sinai har i en studie publicerad i Nature Medicine pekat ut signalmolekylen interleukin-1 som en möjlig drivkraft när godartade lungförändringar utvecklas till cancer. I en tidig fas 2-studie med IL-1-hämmaren canakinumab minskade tumörstorleken hos tio av femton högriskpatienter under uppföljningen.",
+      "source": "MD Anderson Cancer Center",
+      "url": "https://www.mdanderson.org/newsroom/targeting-inflammatory-pathway-shows-early-promise-in-preventing.h00-159860868.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "hajar-immungener-mhc-studie-2026-12",
+      "title": "Hajars immunförsvarsgener kan ge ledtrådar om anpassning och sjukdomsmotstånd",
+      "category": "Biologi",
+      "date": "2026-12-21",
+      "location": "",
+      "summary": "Forskare vid Florida Institute of Technology och Texas A&M har kartlagt MHC-gener, centrala för immunförsvaret, hos fyra hajarter för att undersöka hur populationer anpassar sig genetiskt till sin lokala miljö. Resultaten ska användas för att jämföra hajpopulationer på olika platser och kan på sikt bidra till bevarandearbete för hotade arter.",
+      "source": "EurekAlert",
+      "url": "https://www.eurekalert.org/news-releases/1156919",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "vividavenatrix-pandonyx-mongoliet-2026-12",
+      "title": "Ny fågellik rovdinosaurie med ovanligt korta armar hittad i Mongoliet",
+      "category": "Paleontologi",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Ett internationellt forskarlag lett från Johns Hopkins har beskrivit Vividavenatrix pandonyx, en 85–100 miljoner år gammal troodontid i hästens storlek vars klor fortfarande hade sina keratinhöljen bevarade. Det ovanligt kompletta fyndet utmanar tidigare antaganden om hur armlängd hängde ihop med kroppsbyggnad hos fågellika dinosaurier.",
+      "source": "WYPR",
+      "url": "https://www.wypr.org/wypr-news/2026-12-22/marylands-johns-hopkins-finds-new-dino-thats-challenging-previous-theories",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "vild-kakao-klimattalig-amazonas-2026-12",
+      "title": "Vild kakao i Amazonas kan ge klimattåligare choklad",
+      "category": "Klimat",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Forskare vid Göttingens universitet har analyserat genetiken hos vilda kakaoträd i Amazonas och hittat genvarianter kopplade till tolerans mot torka, hetta och näringsfattig jord. Upptäckten öppnar för att varianterna kan användas i växtförädling för att göra framtidens kakaoodlingar mer motståndskraftiga mot klimatförändringar.",
+      "source": "The Brighter Side of News",
+      "url": "https://www.thebrighterside.news/post/wild-amazon-cacao-could-help-protect-chocolate-from-climate-change/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

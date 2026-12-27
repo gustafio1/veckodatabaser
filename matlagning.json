@@ -2,8 +2,8 @@
   "topic": "Matlagning",
   "description": "Livsmedelsvetenskap, tekniker, jäsning och smakforskning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 94,
+  "last_updated": "2026-12-27",
+  "item_count": 100,
   "items": [
     {
       "id": "tillagningsmetoder-mineraler-lever-2026",
@@ -1132,6 +1132,78 @@
       "url": "https://biomechanics.stanford.edu/paper/bioRxiv26b.pdf",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "vildjast-patagonien-hybridol-krydda-arom-2026",
+      "title": "Vild jäst från Patagonien ger öl en ny kryddig arom",
+      "category": "Jäsning",
+      "date": "2026-11-10",
+      "location": "",
+      "summary": "Svenska och chilenska forskare korsade en vildjäst från Patagonien med en vanlig ale-jäst och fick fram en hybrid som ger lageröl en kryddig smakprofil som inte funnits tidigare.",
+      "source": "Stockholms universitet",
+      "url": "https://www.dagensps.se/teknik/ol-forsta-nya-smaken-pa-500-ar/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "nofima-fermenterade-gronsaker-smakprov-konsument-2026",
+      "title": "Smakprov kan sänka tröskeln för fermenterade grönsaker",
+      "category": "Jäsning",
+      "date": "2026-11-20",
+      "location": "",
+      "summary": "Fokusgrupper i en norsk studie visade att konsumenter är nyfikna på men osäkra kring fermenterade grönsaker, och att smakprover i butik kan hjälpa dem att våga prova. Hälsoeffekterna är ännu bara delvis dokumenterade.",
+      "source": "Nofima",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19135362/smaksprover-kan-apne-dorer-for-fermenterte-gronnsaker?publisherId=9232871",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bakteriefermentering-bonsmak-vaxtprotein-osu-2026",
+      "title": "Bakteriefermentering kan ta bort den bönsmak som stör i växtbaserad mat",
+      "category": "Livsmedelsvetenskap",
+      "date": "2026-02-18",
+      "location": "",
+      "summary": "Forskare vid Ohio State University visar hur fermentering med utvalda bakteriestammar kan minska de gröna, böniga och svavliga smaker som ofta gör växtbaserat protein mindre tilltalande.",
+      "source": "Ohio State University",
+      "url": "https://news.osu.edu/researchers-want-a-better-whiff-of-plant-based-proteins/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "fermenteringsdervat-smakamne-gras-godkannande-2026",
+      "title": "Jästframställt smakämne får amerikanskt godkännande utan invändningar",
+      "category": "Teknik",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Enligt en branschsammanställning har amerikanska livsmedelsmyndigheten gett klartecken för ett fermenteringsframställt sötningsämne, samtidigt som ett nytt AI-verktyg lanserats för att optimera smak, konsistens och kostnad i receptutveckling.",
+      "source": "New Food Magazine",
+      "url": "https://www.newfoodmagazine.com/news/the-week-in-food-innovation-5-11-december-2026/2318030.article",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "chalmers-mind-mikrobstammbank-fermentering-2026",
+      "title": "Chalmers bygger mikrobstammbank för traditionell fermentering",
+      "category": "Forskning",
+      "date": "2026-10-01",
+      "location": "",
+      "summary": "Ett nytt forskningsprojekt i Västra Götaland ska samla in och bevara traditionella fermenteringskulturer och ta fram ett digitalt beslutsstöd som ska hjälpa livsmedelsproducenter att arbeta med jäsning.",
+      "source": "Chalmers tekniska högskola",
+      "url": "https://research.chalmers.se/en/project/12777",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "svenskt-vin-kaviar-smakkemi-saltlakrits-2026",
+      "title": "Oväntad saltlakritston uppstår när svenskt vin möter kaviar",
+      "category": "Smakforskning",
+      "date": "2026-09-05",
+      "location": "",
+      "summary": "Forskare från tre lärosäten har under två år studerat vad som händer kemiskt och sensoriskt när svenskt vin kombineras med kaviar, och fann bland annat att kombinationen kan framkalla en ton av saltlakrits.",
+      "source": "SVT / Högskolan Kristianstad",
+      "url": "https://www.svt.se/nyheter/lokalt/helsingborg/ny-forskning-vad-hander-i-munnen-nar-svenskt-vin-moter-kaviar",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

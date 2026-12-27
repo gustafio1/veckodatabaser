@@ -2,8 +2,8 @@
   "topic": "Trädgård",
   "description": "Forskning om odling, biologisk mångfald, jord, pollinatörer och hälsa. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 98,
+  "last_updated": "2026-12-27",
+  "item_count": 103,
   "items": [
     {
       "id": "naturbaserad-rorelse-psykisk-halsa-2026",
@@ -1180,6 +1180,66 @@
       "url": "https://www.natureserve.org/news-releases/over-one-fifth-native-north-american-pollinators-elevated-risk-extinction",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "lund-aeng-pollinerande-insekter-lundastudie-2026",
+      "title": "Mångfald av blommande arter i trädgårdsängen gynnar pollinerare mest",
+      "category": "Pollinatörer",
+      "date": "2026-05-20",
+      "location": "Lund",
+      "summary": "En lundastudie visar att det som gjorde störst skillnad för mängden pollinerande insekter i trädgården var att ha en äng med många olika blommande arter, snarare än bara en gräsmatta eller enstaka rabatter.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/ja-det-du-gor-i-din-tradgard-att-hjalpa-bina-funkar-visar-ny-lundastudie",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "lund-blommor-bin-biologisk-mangfald-2026",
+      "title": "Rätt blommor i trädgården gynnar både bin och biologisk mångfald",
+      "category": "Biologisk mångfald",
+      "date": "2026-06-03",
+      "location": "Lund",
+      "summary": "Forskare vid Lunds universitet pekar ut vilka typer av blommor som ger mest nytta för både bin och den bredare biologiska mångfalden i villaträdgårdar och koloniområden.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/blommorna-som-gynnar-bade-bin-och-biologisk-mangfald",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "lund-tradgardstips-vildvaxter-pollinering-2026",
+      "title": "Fem enkla trädgårdstips kan göra stor skillnad för pollinatörer",
+      "category": "Pollinatörer",
+      "date": "2026-07-29",
+      "location": "Lund",
+      "summary": "En forskare vid Lunds universitet rekommenderar att inte klippa gräsmattan för hårt, eftersom omkring 90 procent av alla vilda blomväxter är beroende av insekters hjälp för att pollineras.",
+      "source": "Lunds universitet",
+      "url": "https://www.lu.se/artikel/tradgardstips-fem-enkla-satt-att-bidra-till-biologisk-mangfald",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "tradgardar-grannskap-pollinatorer-oversikt-eos-2026",
+      "title": "Forskningsöversikt: trädgårdens utformning styr hur bra den är för pollinatörer",
+      "category": "Pollinatörer",
+      "date": "2026-03-14",
+      "location": "",
+      "summary": "En genomgång av trädgårdsstudier visar att pollinatörer gynnas av stor artrikedom bland växter, vedartad vegetation, trädgårdens storlek och solexponering, men missgynnas när trädgården ligger isolerad från naturmiljöer.",
+      "source": "Eos",
+      "url": "https://eos.org/articles/gardens-are-good-for-the-neighborhood",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "vaxtval-trafikerade-pollinatorer-botany-2026",
+      "title": "Växtvalet avgör mer för pollinatörer än den totala artrikedomen",
+      "category": "Pollinatörer",
+      "date": "2026-02-11",
+      "location": "",
+      "summary": "Forskning citerad i en europeisk studie visar att blommor kan skilja sig ungefär hundra gånger i hur attraktiva de är för insekter, vilket gör att vilka arter man väljer spelar större roll än hur många arter man har.",
+      "source": "Botany One",
+      "url": "https://www.botany.one/garden-choices-shape-urban-pollinator-havens/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

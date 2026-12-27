@@ -2,8 +2,8 @@
   "topic": "Schack",
   "description": "Stora turneringar, elitspelare, onlineschack, svenskt schack och talanger. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 143,
+  "last_updated": "2026-12-27",
+  "item_count": 148,
   "items": [
     {
       "id": "sindarov-vinner-kandidatturneringen-2026",
@@ -1706,6 +1706,66 @@
       "url": "https://en.chessbase.com/post/istanbul-prepares-for-a-spectacular-end-to-the-chess-year",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "sindarov-vm-titel-geneve-2026",
+      "title": "Javokhir Sindarov kronades till ny världsmästare i schack",
+      "category": "Mästerskap",
+      "date": "2026-12-10",
+      "location": "Genève",
+      "summary": "Uzbekiske Javokhir Sindarov, 21 år, besegrade regerande mästaren Gukesh Dommaraju med 7,5–5,5 och blev den förste uzbekiske spelaren att ta hem den odelade världstiteln. Matchen avgjordes redan i det trettonde partiet, det snabbaste VM-avgörandet sedan Carlsens seger över Nepomnjasjtjij 2021.",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "abdusattorov-london-chess-classic-forsvar-2026",
+      "title": "Abdusattorov försvarade sin titel i London Chess Classic",
+      "category": "Turnering",
+      "date": "2026-12-05",
+      "location": "London",
+      "summary": "Nodirbek Abdusattorov vann London Chess Classic för andra året i rad och slutade obesegrad med sju poäng på nio partier. Han är den förste spelaren sedan Magnus Carlsen 2010 som lyckats försvara titeln i turneringen.",
+      "source": "kun.uz",
+      "url": "https://kun.uz/en/news/2026/12/05/nodirbek-abdusattorov-wins-london-chess-classic-for-second-consecutive-year-63652",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "vachier-lagrave-titled-tuesday-december-2026",
+      "title": "Vachier-Lagrave vann stjärnspäckad decemberupplaga av Titled Tuesday",
+      "category": "Onlineschack",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Fransmannen Maxime Vachier-Lagrave tog hem decemberns stora Titled Tuesday-turnering med bara två remier under de avgörande ronderna. Med 353 deltagare var det ett av de största fälten i turneringsformatets historia.",
+      "source": "Chess.com",
+      "url": "https://www.chess.com/news/view/vachier-lagrave-wins-star-studded-december-titled-tuesday",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "yakubboev-mohammadi-freestyle-kval-2027",
+      "title": "Yakubboev och Mohammadi klara för Freestyle-VM 2027",
+      "category": "Talang",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "Nodirbek Yakubboev och Melika Mohammadi säkrade varsin plats i 2027 års Freestyle Chess-VM genom att vinna slutspelen i årets Freestyle Friday-serie. Yakubboev tog sig igenom slutspelet via segrar över bland andra Hans Niemann och Ian Nepomnjasjtjij.",
+      "source": "Chess.com",
+      "url": "https://chess.com/news/view/yakubboev-mohammadi-win-freestyle-friday-championship",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "hastings-congress-100-ars-jubileum-2026",
+      "title": "Hastings Congress firar 100 år när turneringen inleds mellan jul och nyår",
+      "category": "Turnering",
+      "date": "2026-12-28",
+      "location": "Hastings, Storbritannien",
+      "summary": "Den anrika Hastings-turneringen spelar sin hundrade vinterupplaga från den 28 december, med en klassisk Mastersturnering tillsammans med snabb- och blixtschackstävlingar. Festligheterna kring jubileet skuggas dock av osäker sponsring inför kommande år.",
+      "source": "Wikipedia / Hastings Chess Club",
+      "url": "https://en.wikipedia.org/wiki/Hastings_International_Chess_Congress",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Cykling",
   "description": "Proffscykling, svenska cyklister, motionslopp, mountainbike och utrustning. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 148,
+  "last_updated": "2026-12-27",
+  "item_count": 153,
   "items": [
     {
       "id": "pogacar-gula-trojan-etapp-3-2026",
@@ -1768,6 +1768,66 @@
       "url": "https://procyclinguk.com/?p=33424294739",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "shimano-vd-yozo-shimano-dod-2026",
+      "title": "Shimanos vd och styrelseordförande Yozo Shimano har avlidit",
+      "category": "Nyhet",
+      "date": "2026-12-03",
+      "location": "Japan",
+      "summary": "Cykelkomponentjätten Shimano meddelade att bolagets vd och styrelseordförande Yozo Shimano avlidit, 78 år gammal. Han hade en central roll i att utveckla flera av företagets mountainbike- och transmissionsserier.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/cycling-tech-components/shimano-announce-the-death-of-their-chairman-and-ceo-yozo-shimano/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "picnic-postnl-forlorar-worldtour-licens-2027",
+      "title": "Picnic PostNL förlorade sina WorldTour-licenser för 2027 – överklagar till CAS",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "UCI nekade det nederländska stallet Picnic PostNL förnyad WorldTour-licens för både herr- och damlaget inför 2027. Laget meddelade att man omedelbart avser överklaga beslutet till idrottens skiljedomstol CAS.",
+      "source": "Cyclingweekly",
+      "url": "https://www.cyclingweekly.com/racing/picnic-postnl-out-of-mens-and-womens-worldtours",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "pogacar-stoppad-av-polis-coll-de-rates-2026",
+      "title": "Pogačar stoppades av spansk polis – satte ändå nytt Strava-rekord på Coll de Rates",
+      "category": "Nyhet",
+      "date": "2026-12-19",
+      "location": "Alicante",
+      "summary": "Tadej Pogačar och lagkamraten Isaac del Toro stoppades av spansk polis för hög fart under en träningstur i bergen utanför Alicante. Trots stoppet satte Pogačar nytt personligt Strava-rekord på den kända klättringen Coll de Rates.",
+      "source": "Cyclingnews",
+      "url": "https://www.cyclingnews.com/pro-cycling/tadej-pogacar-stopped-by-police-on-coll-de-rates-after-setting-new-strava-record/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "totalenergies-fdj-united-ny-troja-2027",
+      "title": "TotalEnergies-FDJ United visade ny vit lagtröja inför 2027",
+      "category": "Nyhet",
+      "date": "2026-12-19",
+      "location": "Poitiers",
+      "summary": "Det franska World Tour-stallet presenterade en ny lagtröja där vitt ersätter den traditionella blåa färgen, i samband med att TotalEnergies blir ny huvudsponsor från januari 2027. Lanseringen skedde vid ett fanevent i Poitiers.",
+      "source": "Escape Collective",
+      "url": "https://escapecollective.com/totalenergies-fdj-united-rings-in-new-era-with-white-kit/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "giant-revolt-advanced-sl-test-2026",
+      "title": "Giant Revolt Advanced SL testad – lätt och terrängvänlig gravelcykel",
+      "category": "Utrustning",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Den tyska tidningen BIKE testade högklassiga Giant Revolt Advanced SL och beskrev den som ovanligt lätt och smidig i terräng samtidigt som den var bekväm vid längre körpass. Cykeln vägde 7,26 kilo i testversionen och kostar runt 100 000 kronor.",
+      "source": "BIKE Magazin",
+      "url": "https://www.bike-magazin.de/en/bicycles/gravel-bikes/giant-revolt-advanced-sl-best-in-test-a-true-graceful-rider/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

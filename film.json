@@ -2,8 +2,8 @@
   "topic": "Film & TV",
   "description": "Biopremiärer, streaming, TV-serier, svensk film och filmfestivaler. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 154,
+  "last_updated": "2026-12-27",
+  "item_count": 164,
   "items": [
     {
       "id": "sju-biopremiarer-juli-2026",
@@ -1852,6 +1852,126 @@
       "url": "https://hurbra.se/tove-och-mumin-svt-2026/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "werwulf-svensk-biopremiar-2027",
+      "title": "Robert Eggers skräckfilm \"Werwulf\" får svensk biopremiär i januari",
+      "category": "Premiär",
+      "date": "2027-01-08",
+      "location": "",
+      "summary": "Flera svenska biografer visar filmen i förhandsvisningar redan på nyårsdagen, inför den breda premiären den 8 januari.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/werwulf-svensk-biopremiar/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "the-fix-liam-neeson-svensk-biopremiar-2027",
+      "title": "Liam Neeson-thrillern \"The Fix\" klar för svensk biopremiär i januari",
+      "category": "Premiär",
+      "date": "2027-01-29",
+      "location": "",
+      "summary": "Actionthrillern, där Neeson jagar försvunna miljoner, har bekräftats för svensk bio sista veckan i januari.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/liam-neeson-jagar-forsvunna-miljoner-i-ny-actionthriller-pa-bio-i-januari",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "the-debut-svensk-biopremiar-2027",
+      "title": "\"The Debut\" får biopremiär över hela Sverige i mitten av januari",
+      "category": "Premiär",
+      "date": "2027-01-15",
+      "location": "",
+      "summary": "Filmen släpps på biografer landet runt den 15 januari, enligt Moviezines genomgång av vinterns premiärer.",
+      "source": "Moviezine",
+      "url": "https://www.moviezine.se/nyheter/the-debut-svensk-biopremiar",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "guldbaggegalan-2027-sista-svt-direktsandning",
+      "title": "Guldbaggegalan 2027 blir den sista som SVT direktsänder",
+      "category": "Pris",
+      "date": "2026-12-17",
+      "location": "Stockholm",
+      "summary": "Galan den 25 januari på Cirkus blir sista gången SVT sänder prisutdelningen live, vilket väcker frågor om hur Guldbaggen kommer att visas i framtiden.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/guldbaggegalan-2027/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "mysteriet-i-northumbria-svt-play-premiar-2026",
+      "title": "Brittiska kriminalserien \"Mysteriet i Northumbria\" fick svensk premiär på SVT Play",
+      "category": "Premiär",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Samtliga åtta avsnitt av serien publicerades på en gång på SVT Play i december, en ny brittisk deckare i samma genre som tidigare SVT-succéer.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/?p=62293",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "farskt-vatten-till-blommorna-biopremiar-2026",
+      "title": "Jean-Pierre Jeunets \"Färskt vatten till blommorna\" har biopremiär på juldagen",
+      "category": "Premiär",
+      "date": "2026-12-25",
+      "location": "",
+      "summary": "Regissören Jean-Pierre Jeunet, känd för \"Amélie från Montmartre\", är tillbaka med filmatiseringen av Valérie Perrins roman \"Färskt vatten till blommorna\". Leïla Bekhti, Matthias Schoenaerts och Melvil Poupaud spelar i berättelsen om en kyrkogårdsvaktmästares stillsamma liv i en liten fransk stad.",
+      "source": "MovieZine",
+      "url": "https://www.moviezine.se/nyheter/amelie-regissoren-ar-tillbaka-med-en-ny-fransk-biosucce",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "angry-birds-movie-3-svensk-tal-premiar-2026",
+      "title": "\"The Angry Birds Movie 3\" har biopremiär med svenskt tal till julen",
+      "category": "Premiär",
+      "date": "2026-12-25",
+      "location": "",
+      "summary": "Den animerade familjefilmen \"The Angry Birds Movie 3\" får svensk biopremiär med svenskt tal under juldagarna. Filmen är den tredje delen i den populära spelbaserade filmserien och riktar sig särskilt till barnfamiljer under jullovet.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/bio-juldagen-2026/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "tantara-netflix-sydkoreansk-serie-2026",
+      "title": "Sydkoreanska serien \"Tantara\" släpps i tre delar på Netflix under december",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Netflix testar ett ovanligt premiärupplägg för den sydkoreanska serien \"Tantara\", vars 22 avsnitt delas upp i tre separata släpp den 11, 18 och 25 december. Strategin är ett exempel på hur streamingtjänster experimenterar med utgivningstakt för att hålla kvar tittarnas intresse över tid.",
+      "source": "Moviezine/Serienjunkies",
+      "url": "https://www.serienjunkies.de/news/serien/internationale-serienstarts-im-dezember-2026-ted-the-animated-series-the-other-bennett-sister-frisco-king-94634648.html",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "svenska-animerade-kortfilmer-oscar-kortlista-2026",
+      "title": "Tre svenska animerade kortfilmer tar plats på Oscars kortlistor",
+      "category": "Nyhet",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "Niki Lindroth von Bahrs \"The End\", Anna Mantzaris \"Please\" och Oscar Jacobsons \"The Undying Pain of Existence\" finns alla med på Oscarsakademins kortlista för bästa animerade kortfilm. Att tre svenska bidrag tar sig så långt samtidigt ses som ovanligt starkt för den svenska animationsbranschen.",
+      "source": "MovieZine",
+      "url": "https://www.moviezine.se/nyheter/svenska-arkipelag-gar-vidare-i-oscarsracet-har-ar-arets-kortlistor",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "nonni-ardal-hammarstrom-rising-star-award-2026",
+      "title": "Nonni Ardal Hammarström tilldelas TV4:s Rising Star Award",
+      "category": "Pris",
+      "date": "2026-11-20",
+      "location": "Stockholm",
+      "summary": "Skådespelaren Nonni Ardal Hammarström får TV4:s Rising Star Award 2026 vid Stockholms filmfestival. Priset, som delats ut sedan 2008, uppmärksammar lovande svenska skådespelartalanger.",
+      "source": "MovieZine",
+      "url": "https://www.moviezine.se/nyheter/nonni-ardal-hammarstrom-tilldelas-2026-ars-rising-star-award",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

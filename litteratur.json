@@ -2,8 +2,8 @@
   "topic": "Litteratur",
   "description": "Boksläpp, litterära priser, författarnyheter och förlagsbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 151,
+  "last_updated": "2026-12-27",
+  "item_count": 162,
   "items": [
     {
       "id": "taiwan-travelogue-international-booker-2026",
@@ -1816,6 +1816,138 @@
       "url": "https://www.realtid.se/bors-finans/romanen-handlar-om-den-advokat-jag-ville-bli/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "natur-kultur-stipendium-15-forfattare-2026",
+      "title": "15 författare och översättare delar på Natur & Kulturs stipendium",
+      "category": "Pris",
+      "date": "2026-12-22",
+      "location": "",
+      "summary": "Natur & Kultur delar ut sammanlagt 1,5 miljoner kronor i stipendier till 15 författare, poeter och översättare som uppmuntran till fortsatt litterärt arbete. Bland mottagarna finns finlandssvenska poeten Ralf Andtbacka, översättaren Ninni Holmqvist och romanförfattaren Anneli Jordahl.",
+      "source": "TT/Via TT",
+      "url": "https://via.tt.se/pressmeddelande/4689540/15-miljoner-kronor-som-uppmuntran-till-fortsatt-litterart-arbete?publisherId=3236311",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "svenska-forlag-ai-detektorer-manus-2026",
+      "title": "Svenska bokförlag tvekar inför AI-kontroll av manus",
+      "category": "Nyhet",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "En rundfrågning bland svenska förlag visar att de flesta, däribland Norstedts, hellre låter mänskliga läsare än AI-detektorer granska inkomna manus. Polaris förlagschef Jonas Axelsson varnar för att AI-skrivna manus riskerar att urholka förtroendet mellan författare och förlag.",
+      "source": "SVT Kulturnyheterna",
+      "url": "https://www.svt.se/kultur/svenska-bokforlag-tvekar-infor-ai-kontroll-av-manus",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "forlaggareforeningen-ai-bolag-pirat-2026",
+      "title": "Förläggareföreningen överväger rättsliga åtgärder mot AI-bolag",
+      "category": "Nyhet",
+      "date": "2026-12-14",
+      "location": "",
+      "summary": "Svenska Förläggareföreningen uppger att man överväger juridiska steg mot AI-företag som tränat sina språkmodeller på piratkopierade svenska böcker. Frågan om upphovsrätt för skönlitteratur i AI-databaser har blivit en allt hetare stridsfråga inom branschen.",
+      "source": "SVT Kulturnyheterna",
+      "url": "https://www.svt.se/kultur/forlaggareforeningen-svenska-bocker-i-ai-databaser",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "ai-genererade-bokomslag-kritik-bergting-2026",
+      "title": "Illustratörer kritiska när förlag väljer AI-genererade bokomslag",
+      "category": "Nyhet",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Allt fler förlag använder AI-genererade omslagsbilder i stället för att anlita illustratörer, en utveckling som konstnären Peter Bergting riktar skarp kritik mot. Debatten speglar en bredare oro inom bokbranschen för hur AI-verktyg påverkar skapande yrken.",
+      "source": "SVT Kulturnyheterna",
+      "url": "https://www.svt.se/kultur/forfattaren-ai-illustrationer-kommer-bli-vanligare",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "cappelen-damm-ai-skandal-norge-reaktion-sverige-2026",
+      "title": "AI-skandalen hos Cappelen Damm väcker frågan: kan det hända i Sverige?",
+      "category": "Nyhet",
+      "date": "2026-12-12",
+      "location": "",
+      "summary": "Sedan en bok stoppats efter avslöjanden om dold AI-användning hos norska Cappelen Damm diskuterar svenska förlag hur de skyddar sig mot liknande skandaler. Norstedts förlagschef Håkan Bravinger säger att förlaget sannolikt redan fått in manus där AI använts i olika utsträckning.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-260612-aiskrivande1-9cae6722/bok-stoppas-i-ai-skandal-sa-skyddar-forlagen-sig",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "selma-lagerlof-litteraturpris-karolina-ramqvist-2026",
+      "title": "Karolina Ramqvist tilldelas Selma Lagerlöf-priset efter sitt Augustprisår",
+      "category": "Pris",
+      "date": "2026-12-05",
+      "location": "Sunne",
+      "summary": "Stiftelsen i Sunne utser Karolina Ramqvist till mottagare av Selma Lagerlöf-priset 2026, samma år som hon också vann Augustpriset för romanen Nattsäsong. Hyllningarna understryker ett starkt författarår för Ramqvist.",
+      "source": "Sweden Herald",
+      "url": "https://swedenherald.com/article/karolina-ramqvist-to-receive-selma-lagerlof-literature-prize-in-2026",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "andrev-walden-oheligt-hantverk-recension-2026",
+      "title": "Andrev Waldens andra roman \"Oheligt hantverk\" recenseras av SVT",
+      "category": "Recension",
+      "date": "2026-12-18",
+      "location": "",
+      "summary": "Skräckromanen, som rör sig mellan tre tidsplan kring dödens väntrum, får en delad recension där kritikern tycker att samtidsskildringen är svagast i boken.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/recension-oheligt-hantverk-av-andrev-walden",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "klas-ostergren-klenoden-recension-2026",
+      "title": "Klas Östergrens roman \"Klenoden\" får stark recension i SVT",
+      "category": "Recension",
+      "date": "2026-12-19",
+      "location": "",
+      "summary": "SVT:s kritiker beskriver boken som en stark roman om ett svagt samhälle och lyfter fram författarens säkra grepp om tidsandan.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/klas-ostergrens-nya-bok-ar-en-stark-roman-om-ett-svagt-samhalle",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "ellerstroms-flyttar-tryckning-anne-carson-2026",
+      "title": "Ellerströms överväger att flytta tryckningen av Anne Carsons böcker till Sverige",
+      "category": "Förlag",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Förlaget, som gett ut fyra titlar av nobelpristagaren, vill snabba upp leveranserna efter det kraftigt ökade intresset och undersöker nu att flytta delar av tryckningen från Estland.",
+      "source": "SVT Kultur",
+      "url": "https://www.svt.se/kultur/stor-press-pa-forlagen-efter-anne-carsons-nobelbesked",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bokaret-2026-kvarnstrom-jones-tredje-aret",
+      "title": "Ruth Kvarnström-Jones skriver årets mest sålda roman för tredje året i rad",
+      "category": "Nyhet",
+      "date": "2026-12-20",
+      "location": "",
+      "summary": "Enligt sammanställningen Bokåret 2026 toppar författaren försäljningslistan igen, medan Tone Schunnessons \"Ultravåld\" och Lina Wolffs \"Liken vi begravde\" också finns med bland de mest sålda.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4690944/bokaret-2026-ruth-kvarnstrom-jones-skriver-arets-mest-salda-roman-for-tredje-aret-i-rad",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "forlaggarna-bokbranschen-omsattning-26-miljarder-2026",
+      "title": "Bokbranschen omsatte 26 miljarder kronor – fysiska bokhandlar tappar till e-handeln",
+      "category": "Förlag",
+      "date": "2026-12-14",
+      "location": "",
+      "summary": "Förläggarnas branschrapport visar fortsatt stark omsättning för bokbranschen totalt, men en förskjutning där e-handeln tar allt större andel av försäljningen från de fysiska butikerna.",
+      "source": "Dagens PS",
+      "url": "https://www.dagensps.se/foretag/ingen-krisbransch-forsaljningen-okar-forlagen-gar-med-vinst/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

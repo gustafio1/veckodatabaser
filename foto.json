@@ -2,8 +2,8 @@
   "topic": "Fotografi",
   "description": "Nya kameror och objektiv, fototeknik, utställningar, tävlingar och fotografer. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 150,
+  "last_updated": "2026-12-27",
+  "item_count": 155,
   "items": [
     {
       "id": "canon-eos-r6-v-lanseras-2026",
@@ -1804,6 +1804,66 @@
       "url": "https://www.dpreview.com/articles/dpreview-awards-2026/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "sony-a7r-vi-eisa-pris-2026",
+      "title": "Sony Alpha 7R VI vann EISA:s pris för årets professionella kamera",
+      "category": "Pris",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Juryn lyfter fram att kameran presterar nära toppmodellen A1 II men till ett betydligt lägre pris, vilket gjorde den till EISA:s val som bästa proffskamera för året.",
+      "source": "EISA / DigitalCameraWorld",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/this-compact-mirrorless-camera-won-7-awards-in-2026-take-a-look-at-this-years-award-winning-cameras-from-full-frame-to-aps-c",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "canon-eos-r6-mark-iii-tipa-pris-2026",
+      "title": "Canon EOS R6 Mark III tog hem TIPA-priset för bästa hybrid-systemkamera",
+      "category": "Pris",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Kameran belönades även med läsarpriset Camera GP, och befäster sin plats som en av årets mest populära fullformatskameror för både foto och video.",
+      "source": "DigitalCameraWorld",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/this-compact-mirrorless-camera-won-7-awards-in-2026-take-a-look-at-this-years-award-winning-cameras-from-full-frame-to-aps-c",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "canon-eos-r1-nikon-zr-red-dot-award-2026",
+      "title": "Canon EOS R1 och Nikon ZR fick Red Dot-priset Best of the Best",
+      "category": "Pris",
+      "date": "2026-12-05",
+      "location": "",
+      "summary": "Båda flaggskeppskamerorna belönades i designtävlingens högsta klass, medan Nikon Z5 II samtidigt vann TIPA:s pris för bästa avancerade systemkamera i fullformat.",
+      "source": "DigitalCameraWorld",
+      "url": "https://www.digitalcameraworld.com/cameras/mirrorless-cameras/this-compact-mirrorless-camera-won-7-awards-in-2026-take-a-look-at-this-years-award-winning-cameras-from-full-frame-to-aps-c",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "erik-johansson-skaraborgian-aret-2026",
+      "title": "Fotografen Erik Johansson utsedd till Årets Skaraborgian 2026",
+      "category": "Nyhet",
+      "date": "2026-12-10",
+      "location": "Götene",
+      "summary": "Skaraborgs Akademi hedrade den internationellt kände bildmanipulatören för hans konstnärskap och för Svenstorp Art Center, galleriet han öppnat på sin barndomsgård.",
+      "source": "erikjo.com",
+      "url": "https://www.erikjo.com/news",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "erik-johansson-gabriel-isak-kliger-gallery-lund-2026",
+      "title": "Erik Johansson och Gabriel Isak ställer ut tillsammans på Kliger Gallery i Lund",
+      "category": "Utställning",
+      "date": "2026-10-17",
+      "location": "Lund",
+      "summary": "Utställningen \"Landscapes Within\" parar de två svenska bildkonstnärernas drömlika fotografi och pågår fram till slutet av januari 2027.",
+      "source": "erikjo.com",
+      "url": "https://www.erikjo.com/news",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "topic": "Kultur",
   "description": "Nya kulturevenemang i Sverige – festivaler, konserter, utställningar och scenkonst. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 202,
+  "last_updated": "2026-12-27",
+  "item_count": 212,
   "items": [
     {
       "id": "sweden-rock-2026",
@@ -2491,6 +2491,126 @@
       "url": "https://malmo.se/Aktuellt/Artiklar-Malmo-stad/2026-11-17-Jul-pa-Slottet-2026.html",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "goteborg-21-hojdpunkter-2027",
+      "title": "Göteborg & Co presenterar 21 kulturhöjdpunkter för 2027",
+      "category": "Nyhet",
+      "date": "2026-12-14",
+      "location": "Göteborg",
+      "summary": "Göteborg & Co listar 21 kulturella och evenemangsmässiga höjdpunkter för staden under 2027, bland annat filmfestivalens 50-årsjubileum och en nyöppnad konsthall. Listan ger en bred bild av Göteborgs kulturutbud inför det kommande året.",
+      "source": "TT/Via TT",
+      "url": "https://via.tt.se/pressmeddelande/4686583/21-hojdpunkter-i-goteborg-2027?lang=sv",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "goteborgs-konsthall-slakthuset-2027",
+      "title": "Göteborgs Konsthall återöppnar på Slakthuset med urpremiär av Jane Jin Kaisen",
+      "category": "Nyhet",
+      "date": "2027-03-20",
+      "location": "Göteborg",
+      "summary": "Göteborgs Konsthall flyttar till nya lokaler på Slakthuset och slår upp portarna den 20 mars 2027 med en premiärutställning av konstnären Jane Jin Kaisen. Flytten markerar ett nytt kapitel för konsthallens verksamhet i staden.",
+      "source": "Mynewsdesk/Göteborgskonsthall",
+      "url": "https://www.mynewsdesk.com/se/goteborgskonsthall/pressreleases/goeteborgs-konsthall-opens-at-slakthuset-on-20-march-2027-3448973",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "lars-lerin-det-morka-ljuset-elverket-2026",
+      "title": "Lars Lerin tar publiken in i sin värld med upplevelsen \"Det mörka ljuset\"",
+      "category": "Utställning",
+      "date": "2026-12-18",
+      "location": "Stockholm",
+      "summary": "En immersiv ljud- och bildupplevelse om konstnären Lars Lerins liv och konstnärskap har premiär på Elverket i Stockholm och visas till den 4 april 2027. Genom måleri, arkivmaterial, musik och Lerins egen röst skildras hans resa mellan ensamhet och gemenskap, regisserad av Sara Broos.",
+      "source": "Visit Stockholm",
+      "url": "https://www.visitstockholm.com/events/det-morka-ljuset-lars-lerin/next/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "judiska-museet-stockholm-40-ar-2027",
+      "title": "Judiska museet i Stockholm firar 40 år med fri entré",
+      "category": "Nyhet",
+      "date": "2027-01-02",
+      "location": "Stockholm",
+      "summary": "Judiska museet i Stockholm fyller 40 år 2027 och bjuder på fri entré från den 2 januari. En ny utställning som uppmärksammar jubileet väntas senare under våren.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-261216-judiskamuseet1-978ac4d1/judiska-museet-jubilerar-bjuder-pa-arsentren",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "notknapparen-kungliga-baletten-cirkus-2026",
+      "title": "Kungliga Baletten tar julklassikern \"Nötknäpparen\" till Cirkus",
+      "category": "Premiär",
+      "date": "2026-12-02",
+      "location": "Stockholm",
+      "summary": "Kungliga Baletten ger en nypremiär av julklassikern \"Nötknäpparen\" på Cirkus i Stockholm, med föreställningar fram till den 9 januari 2027. Uppsättningen har blivit en årlig jultradition för familjer i huvudstaden.",
+      "source": "TT/Via TT",
+      "url": "https://via.tt.se/pressmeddelande/4662590/kungliga-baletten-tar-jultraditionen-notknapparen-till-cirkus?lang=sv",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "kfuk-ett-dromspel-fri-scen-urpremiar-2027",
+      "title": "\"K.f.U.K – ett drömspel\" får urpremiär på Fri Scen i januari",
+      "category": "Urpremiär",
+      "date": "2027-01-09",
+      "location": "Stockholm",
+      "summary": "Föreställningen har urpremiär på Fri Scen inom Kulturhuset Stadsteatern och fortsätter satsningen på ny, experimentell scenkonst i lokalen.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4618233/fri-scen-januari-februari-2027",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "riksteatern-varrepertoar-2027-mansgrisar-heliga-birgitta",
+      "title": "Riksteaterns vårrepertoar 2027 tar upp mansgrisar, Heliga Birgitta och framtidstro",
+      "category": "Nyhet",
+      "date": "2026-12-17",
+      "location": "",
+      "summary": "Riksteatern presenterade sitt vårprogram med flera nya produktioner som turnerar landet runt, med ämnen som spänner från samtidskritik till helgonberättelser.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4633463/mansgrisar-heliga-birgitta-och-framtidstro-i-riksteaterns-varrepertoar-for-2027",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "sveriges-kulturkanon-blir-teater-2027",
+      "title": "Sveriges kulturkanon blir teaterföreställning med urpremiär i mars",
+      "category": "Nyhet",
+      "date": "2026-12-15",
+      "location": "",
+      "summary": "Ett pressmeddelande avslöjar att den omdiskuterade kulturkanonen ska dramatiseras för scenen, med urpremiär aviserad till den 4 mars 2027.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4654354/sveriges-kulturkanon-blir-teater",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "lucia-storkyrkan-stockholm-2026",
+      "title": "Lucia firades med traditionellt luciatåg i Storkyrkan",
+      "category": "Evenemang",
+      "date": "2026-12-13",
+      "location": "Stockholm",
+      "summary": "Storkyrkan höll sitt återkommande luciafirande med tåg och körsång, en av Stockholms mest välbesökta decemberhögtider.",
+      "source": "Time Out Stockholm",
+      "url": "https://www.timeout.com/stockholm/things-to-do/31-things-to-do-in-stockholm-in-december-2026",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bare-state-goteborgsoperan-2027",
+      "title": "Dansföreställningen \"Bare State\" sätts upp på Göteborgsoperan",
+      "category": "Premiär",
+      "date": "2027-01-29",
+      "location": "Göteborg",
+      "summary": "Göteborgsoperan lägger till dansverket i sitt vinterprogram, enligt internationella scenkonstkalendern Operabase.",
+      "source": "Operabase",
+      "url": "https://www.operabase.com/dance/2027/sv",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

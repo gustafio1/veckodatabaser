@@ -2,8 +2,8 @@
   "topic": "Konst & design",
   "description": "Konstutställningar, design, arkitektur, auktioner och konstvärlden. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 144,
+  "last_updated": "2026-12-27",
+  "item_count": 148,
   "items": [
     {
       "id": "moderna-museet-nisabas-hus-maleri-2026",
@@ -1732,6 +1732,54 @@
       "url": "https://www.regjeringen.no/no/aktuelt/na-gar-startskuddet-for-statens-arkitekturpris-2027/id3195721/",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "nationalmuseum-kage-hamada-keramik-2026",
+      "title": "Nationalmuseum visar keramik av Wilhelm Kåge och Shōji Hamada tillsammans",
+      "category": "Utställning",
+      "date": "2026-12-05",
+      "location": "Stockholm",
+      "summary": "Utställningen parar den svenske och den japanske keramikern, förenade av sin kärlek till form, lera och glasyr, och pågår till slutet av februari 2027.",
+      "source": "Nationalmuseum",
+      "url": "https://www.nationalmuseum.se/en/exhibitions/upcoming-exhibitions/sergel",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "sveriges-arkitekter-framtidsloften-2026",
+      "title": "Sveriges Arkitekter pekade ut branschens framtidslöften",
+      "category": "Pris",
+      "date": "2026-12-16",
+      "location": "",
+      "summary": "I ett pressmeddelande lyfte Sveriges Arkitekter fram en ny generation arkitekter som organisationen bedömer kommer att forma branschen framöver.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4687021/de-ar-arkitektbranschens-framtidsloften",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "guldstolen-2026-snickeri-malmo",
+      "title": "Ombyggt snickeri i Malmö vann interiörpriset Guldstolen",
+      "category": "Pris",
+      "date": "2026-12-10",
+      "location": "Malmö",
+      "summary": "Juryn belönade ombyggnaden för dess genomtänkta återbruk av det gamla snickeriets material och motiverade priset med att återbruk bör vara en självklar del av god interiörarkitektur.",
+      "source": "TT",
+      "url": "https://via.tt.se/pressmeddelande/4298603/ombyggt-snickeri-i-malmo-vinner-interiorpriset-guldstolen",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "utmarkt-svensk-form-2026-tretton-vinnare",
+      "title": "Svensk Form utsåg tretton vinnare av Utmärkt Svensk Form 2026",
+      "category": "Pris",
+      "date": "2026-12-11",
+      "location": "",
+      "summary": "Årets vinnare spänner över mode, belysning, möbler, offentliga interiörer, tv-spel, bokdesign och transport, och visar bredden i svensk formgivning just nu.",
+      "source": "Scandinavian Design",
+      "url": "https://scandinaviandesign.com/?p=94688",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }

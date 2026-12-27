@@ -2,8 +2,8 @@
   "topic": "Musik",
   "description": "Nya album, konserter, festivaler, svensk musik och musikbranschen. Uppdateras varje vecka.",
   "schema_version": 1,
-  "last_updated": "2026-12-20",
-  "item_count": 161,
+  "last_updated": "2026-12-27",
+  "item_count": 172,
   "items": [
     {
       "id": "madonna-confessions-ii-slapp-2026",
@@ -1936,6 +1936,138 @@
       "url": "https://www.svt.se/kultur/embargo-nomineringarna-till-p3-guld-slappta-kan-bli-guldregn-over-lykke-li",
       "added_on": "2026-12-20",
       "collected_week": "2026-W51"
+    },
+    {
+      "id": "phoebe-bridgers-avicii-arena-forsta-egna-2026",
+      "title": "Phoebe Bridgers gav sin första egna konsert i Sverige på Avicii Arena",
+      "category": "Konsert",
+      "date": "2026-12-12",
+      "location": "Stockholm",
+      "summary": "Den amerikanska stjärnan spelade sin fonfria \"Lost Tour\"-show inför en fullsatt Avicii Arena, hennes första egna huvudkonsert i Sverige. Isaac Wood stod för förbandet.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-260605-phoebebridgers1-143ac6a2/phoebe-bridgers-spelar-i-sverige-i-host",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "sweden-rock-2027-forsta-bandvagen",
+      "title": "Sweden Rock 2027 presenterade första bandvågen med Mötley Crüe och Queens of the Stone Age",
+      "category": "Festival",
+      "date": "2026-12-15",
+      "location": "Norje, Sölvesborg",
+      "summary": "Festivalen, som går av stapeln 9–12 juni 2027, släppte en första våg på 52 akter, däribland Alice Cooper, Europe och Arch Enemy. Fler namn väntas presenteras under våren.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/sweden-rock-2027-52-band-klara/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "goteborg-brinner-2027-huvudartister",
+      "title": "Göteborg Brinner presenterade sina två första huvudartister för 2027",
+      "category": "Festival",
+      "date": "2026-12-16",
+      "location": "Göteborg",
+      "summary": "Metalfestivalen, grundad av In Flames, tog första steget mot nästa upplaga genom att offentliggöra sina två inledande huvudnamn för 2027 års program.",
+      "source": "Metal Injection",
+      "url": "https://metalinjection.net/?p=682733",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "warner-music-nordics-ant-wan-katalogkop-2026",
+      "title": "Warner Music Nordics köpte in- och förlagskatalogen från rapparen Ant Wan",
+      "category": "Musikbransch",
+      "date": "2026-12-09",
+      "location": "",
+      "summary": "Affären, som slöts av Warner Music Nordics och Warner Chappell Music Scandinavia, innebär att bolaget nu äger både inspelnings- och förlagsrättigheterna till den svenske rapparens musik.",
+      "source": "Music Business Worldwide",
+      "url": "https://musicbusinessworldwide.com/warner-music-group-acquires-recorded-music-and-publishing-catalogs-of-swedish-rapper-ant-wan",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "spotify-loud-and-clear-svenska-royalties-2025",
+      "title": "Svenska artister fick nära två miljarder kronor i Spotify-royalties under 2025",
+      "category": "Musikbransch",
+      "date": "2026-12-10",
+      "location": "",
+      "summary": "Enligt Spotifys årliga Loud & Clear-rapport stod oberoende artister och bolag för nästan hälften av alla svenska royaltyintäkter från tjänsten under året.",
+      "source": "Spotify Newsroom",
+      "url": "https://newsroom.spotify.com/?p=40168",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "sverige-storsta-nettoexportoren-musik-2026",
+      "title": "Sverige gick om USA som världens största nettoexportör av musik",
+      "category": "Musikbransch",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "En rapport av musikekonomen Will Page visar att Sverige, trots sin lilla befolkning, nu exporterar mer musik än något annat land räknat netto, tack vare framgångsrika låtskrivare och artister.",
+      "source": "Music Business Worldwide",
+      "url": "https://www.musicbusinessworldwide.com/regions/europe/sweden/page/2/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "weeping-willows-julturne-malmo-live-2026",
+      "title": "Weeping Willows avslutar julturnén på Malmö Live",
+      "category": "Konsert",
+      "date": "2026-12-21",
+      "location": "Malmö",
+      "summary": "Det svenska popbandet Weeping Willows ger sig ut på en julturné under december 2026 som avslutas med en konsert på Malmö Live den 21 december. Turnén har blivit en återkommande juntradition för bandets fans.",
+      "source": "Malmö Live",
+      "url": "https://malmolive.se/en/program/weeping-willows-christmas-2026",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bo-kaspers-orkester-cirkus-stockholm-2026",
+      "title": "Bo Kaspers Orkester spelar tre kvällar på Cirkus",
+      "category": "Konsert",
+      "date": "2026-12-10",
+      "location": "Stockholm",
+      "summary": "Bo Kaspers Orkester ger tre konserter på Cirkus i Stockholm den 10–12 december 2026. Konserterna ingår i bandets återkommande vinterspelningar i huvudstaden.",
+      "source": "Hurbra",
+      "url": "https://hurbra.se/?p=61139",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "victor-leksell-10-av-10-singel-2027",
+      "title": "Victor Leksell släpper nya singeln \"10 av 10\"",
+      "category": "Nyhet",
+      "date": "2027-01-08",
+      "location": "",
+      "summary": "Victor Leksell släpper singeln \"10 av 10\" den 8 januari 2027, samtidigt som biljetterna till hans sommarturné redan satt fart i försäljning. Låten väntas bli en försmak på kommande material från artisten.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-261214-victorleksell1-f98dacb5/victor-leksell-gor-forsta-egna-sommarturnen",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "hastpojken-20-ar-nytt-album-2027",
+      "title": "Hästpojken firar 20 år som band med nytt album och turné",
+      "category": "Nyhet",
+      "date": "2026-11-19",
+      "location": "",
+      "summary": "Bandet Hästpojken firar sitt 20-årsjubileum med ett nytt album och en följande turné under 2027. Jubileet uppmärksammar bandets långa karriär inom den svenska musikscenen.",
+      "source": "TV4 Nyheterna",
+      "url": "https://www.tv4.se/artikel/tt-261119-hastpojken1-c05b2b3b/hastpojken-firar-20-med-nytt-album",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
+    },
+    {
+      "id": "bombus-no-magic-album-2027",
+      "title": "Rockbandet Bombus aviserar nytt album \"No Magic\"",
+      "category": "Nyhet",
+      "date": "2026-12-08",
+      "location": "",
+      "summary": "Det svenska rockbandet Bombus meddelar att nästa studioalbum, \"No Magic\", kommer i början av 2027. Bandet har tidigare blivit kända för sitt tunga, stoner rock-influerade sound.",
+      "source": "Doomed Nation",
+      "url": "https://doomed-nation.com/swedish-rockers-bombus-to-release-new-album-no-magic-in-early-2027/",
+      "added_on": "2026-12-27",
+      "collected_week": "2026-W52"
     }
   ]
 }
